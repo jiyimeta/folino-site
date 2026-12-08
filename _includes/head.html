@@ -9,6 +9,9 @@
 {%- assign page_description = home.description -%}
 {%- if page.kind == 'faq' -%}
   {%- assign page_title = home.nav.faq | append: ' | folino' -%}
+{%- elsif page.kind == 'guide' -%}
+  {%- assign page_title = page.title | append: ' | folino' -%}
+  {%- assign page_description = page.description -%}
 {%- elsif page.kind == 'privacy' or page.kind == 'terms' -%}
   {%- if page.kind == 'terms' -%}
     {%- assign page_title = t.terms_link | append: ' | folino' -%}

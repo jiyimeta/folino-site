@@ -1,0 +1,15 @@
+---
+layout: base
+---
+{%- comment -%}
+  A script guide: the written contract of one kind of script folino runs (stem separation), one page
+  per language of `locales` in _data/folino.yml. The text is Markdown in scripts/<guide>/v<N>/<locale>.md, and its
+  URLs are published: the app's "Open the Spec" button opens them, and the skeleton scripts name them in a comment,
+  so a version's address never changes. It is the policy layout with room for code blocks, which scroll sideways
+  rather than wrap, because they are meant to be copied.
+{%- endcomment -%}
+<article class="prose prose--guide">
+  <div class="container container--guide">
+    {{ content }}
+  </div>
+</article>

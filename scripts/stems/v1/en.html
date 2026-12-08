@@ -1,0 +1,18 @@
+---
+# The text is _src/en.md (see the README); `escape` lists the <...> tokens in its prose that
+# Markdown would take for HTML tags, which this page writes as entities before rendering.
+layout: guide
+locale: en
+kind: guide
+guide: stems/v1
+title: "Stem separation scripts (Mac)"
+description: "The contract for stem separation scripts in folino for Mac: where scripts go and what they are called, the arguments, the output, progress, cancellation, exit status, PATH, and a skeleton to start from."
+escape: []
+permalink: /scripts/stems/v1/
+---
+{%- capture guide_md -%}{%- include_relative _src/en.md -%}{%- endcapture -%}
+{%- for token in page.escape -%}
+  {%- assign entity = token | replace: '<', '&lt;' | replace: '>', '&gt;' -%}
+  {%- assign guide_md = guide_md | replace: token, entity -%}
+{%- endfor -%}
+{{ guide_md | markdownify }}
