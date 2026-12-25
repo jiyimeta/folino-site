@@ -6,11 +6,11 @@ permalink: /privacy-policy/nl/
 ---
 # Privacybeleid van folino
 
-Laatst bijgewerkt: 20 november 2026
+Laatst bijgewerkt: 26 december 2026
 
 Dit Privacybeleid beschrijft hoe folino, de bladmuziekapp die door Harmolo (hierna "wij" of "ons") wordt aangeboden, informatie verwerkt op iPhone, iPad, Mac, Android en Windows. Op de andere apps van Harmolo is het [Privacybeleid van Harmolo](https://harmolo.com/privacy-policy/nl/) van toepassing.
 
-folino werkt zonder account. Voor het lezen, afspelen, bewerken en annoteren van partituren hoef je niet in te loggen, en je partituren blijven op je apparaat tenzij je inlogt. Wat hieronder onder "Account, synchronisatie en gedeelde groepen" wordt beschreven, gebeurt alleen als je ervoor kiest in te loggen.
+folino werkt zonder account. Voor het lezen, afspelen, bewerken en annoteren van partituren hoef je niet in te loggen, en je partituren blijven op je apparaat tenzij je inlogt of de AI-agent gebruikt. Wat hieronder onder "Account, synchronisatie en gedeelde groepen" wordt beschreven, gebeurt alleen als je ervoor kiest in te loggen.
 
 ## Informatie die wij verzamelen en het doel ervan
 
@@ -44,6 +44,11 @@ folino werkt zonder account. Voor het lezen, afspelen, bewerken en annoteren van
 
    Wij gebruiken deze informatie uitsluitend om deze functies te leveren: inloggen, synchroniseren, delen met je groepen, het toepassen van een abonnementsplan en het afhandelen van meldingen. De gegevens worden opgeslagen bij onze cloudaanbieder en zijn niet end-to-end versleuteld, zodat ze voor ons als exploitant van de dienst toegankelijk zijn; wij verschaffen ons alleen toegang tot de gegevens wanneer dat nodig is om de dienst te exploiteren, op een melding te reageren of aan de wet te voldoen.
 
+5. **AI-agent** (Mac, Windows, alleen als je die instelt)
+   Met het AI-agentpaneel kun je een AI-agent die je al gebruikt — Claude Code van Anthropic of Codex van OpenAI — je partituren laten lezen en bewerken. Het doet niets totdat je het instelt, en voordat een agent voor het eerst wordt gebruikt, vraagt folino je om toestemming om je gegevens naar die agent te sturen. Wanneer je de agent gebruikt, worden je berichten, de lijst met partituren in je bibliotheek, de inhoud van de partituur waarmee het paneel werkt en van de andere partituren die de agent leest (ook groepspartituren), en de pagina's van bijgevoegde bestanden die de agent bekijkt, door het programma van die agent onder je eigen account naar Anthropic of OpenAI gestuurd; de voorwaarden en het privacybeleid van dat bedrijf zijn van toepassing. Niets hiervan loopt via onze servers, en wij ontvangen het niet. Je kunt je toestemming intrekken in "Settings → Agent" (Instellingen → Agent).
+
+   Een AI-agent die je zelf met folino verbindt, bijvoorbeeld vanuit een terminal, leest de geopende partituur. Andere partituren in je bibliotheek leest die alleen zolang "Allow reading other scores in the library" is ingeschakeld in "Settings → Agent" (Instellingen → Agent); dit staat standaard uit.
+
 folino toont geen advertenties. Wij verkopen geen persoonsgegevens en gebruiken ze niet voor tracking via apps of websites van andere bedrijven.
 
 ## Dienstverleners en verstrekking van persoonsgegevens aan derden
@@ -59,6 +64,8 @@ Wij verstrekken geen persoonsgegevens aan derden, behalve zoals beschreven in di
 - **GitHub** — folino downloadt aanvullende instrumentklanken, en het model waarmee het een opname in afzonderlijke sporen (stems) scheidt, van GitHub, dat standaard verzoekgegevens zoals je netwerkadres ontvangt.
 
 Inhoud die je aan een gedeelde groep toevoegt, wordt uit de aard der zaak gedeeld met de leden van die groep.
+
+Als je de AI-agent gebruikt, worden de gegevens die hierboven onder "AI-agent" zijn beschreven onder je eigen account naar Anthropic of OpenAI gestuurd. Zij zijn niet onze dienstverleners, en hun eigen privacybeleid is van toepassing.
 
 Je gegevens kunnen worden opgeslagen en verwerkt in andere landen dan je eigen land, waaronder Japan, Singapore en de Verenigde Staten.
 

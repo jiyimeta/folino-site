@@ -6,11 +6,11 @@ permalink: /privacy-policy/pt-BR/
 ---
 # Política de Privacidade do folino
 
-Última atualização: 20 de novembro de 2026
+Última atualização: 26 de dezembro de 2026
 
 Esta Política de Privacidade descreve como o folino, o aplicativo de partituras fornecido pela Harmolo (doravante "nós"), trata as informações no iPhone, iPad, Mac, Android e Windows. Os demais aplicativos da Harmolo são regidos pela [Política de Privacidade da Harmolo](https://harmolo.com/privacy-policy/pt-BR/).
 
-O folino funciona sem conta. Ler, reproduzir, editar e anotar partituras não exige login, e suas partituras permanecem no seu dispositivo a menos que você faça login. O que está descrito abaixo em "Conta, sincronização e grupos compartilhados" só acontece se você optar por fazer login.
+O folino funciona sem conta. Ler, reproduzir, editar e anotar partituras não exige login, e suas partituras permanecem no seu dispositivo a menos que você faça login ou use o Agente de IA. O que está descrito abaixo em "Conta, sincronização e grupos compartilhados" só acontece se você optar por fazer login.
 
 ## Informações que coletamos e finalidade de uso
 
@@ -44,6 +44,11 @@ O folino funciona sem conta. Ler, reproduzir, editar e anotar partituras não ex
 
    Usamos essas informações somente para fornecer esses recursos: login, sincronização, compartilhamento com seus grupos, aplicação de um plano de assinatura e tratamento de denúncias. Os dados são armazenados em nosso provedor de nuvem e não são criptografados de ponta a ponta, portanto ficam acessíveis para nós como operador do serviço; só os acessamos quando necessário para operar o serviço, responder a uma denúncia ou cumprir a lei.
 
+5. **Agente de IA** (Mac, Windows, somente se você o configurar)
+   O painel do Agente de IA permite que você peça a um agente de IA que você já usa — o Claude Code, da Anthropic, ou o Codex, da OpenAI — para ler e editar suas partituras. Ele não faz nada até você configurá-lo e, antes de cada agente ser usado pela primeira vez, o folino pede sua permissão para enviar seus dados a ele. Quando você o usa, suas mensagens, a lista de partituras da sua biblioteca, o conteúdo da partitura em que o painel trabalha e das outras partituras que o agente lê (inclusive as de grupos) e as páginas dos arquivos anexados que o agente consulta são enviados pelo programa desse agente à Anthropic ou à OpenAI, com a sua própria conta, e os termos e a política de privacidade dessa empresa se aplicam. Nada disso passa pelos nossos servidores, e nós não o recebemos. Você pode retirar sua permissão em "Settings → Agent" (Configurações → Agent).
+
+   Um agente de IA que você mesmo conecta ao folino, por exemplo a partir de um terminal, lê a partitura aberta. Ele só lê outras partituras da sua biblioteca enquanto "Allow reading other scores in the library" estiver ativado em "Settings → Agent" (Configurações → Agent); por padrão, está desativado.
+
 O folino não exibe anúncios. Não vendemos informações pessoais nem as usamos para rastreamento entre aplicativos ou sites de outras empresas.
 
 ## Prestadores de serviços e compartilhamento de informações pessoais com terceiros
@@ -59,6 +64,8 @@ Não compartilhamos informações pessoais com terceiros, exceto conforme descri
 - **GitHub** — o folino baixa sons de instrumentos adicionais, bem como o modelo que usa para separar uma gravação em faixas (stems), do GitHub, que recebe informações padrão da solicitação, como seu endereço de rede.
 
 O conteúdo que você adiciona a um grupo compartilhado é, por natureza, compartilhado com os membros desse grupo.
+
+Se você usar o Agente de IA, os dados descritos acima em "Agente de IA" são enviados à Anthropic ou à OpenAI com a sua própria conta. Elas não são nossos prestadores de serviços, e as próprias políticas de privacidade delas se aplicam.
 
 Seus dados podem ser armazenados e tratados em países diferentes do seu, incluindo Japão, Singapura e Estados Unidos.
 
