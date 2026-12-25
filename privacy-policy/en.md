@@ -6,11 +6,11 @@ permalink: /privacy-policy/en/
 ---
 # folino Privacy Policy
 
-Last updated: November 20, 2026
+Last updated: December 26, 2026
 
 This Privacy Policy describes how folino, the sheet-music app provided by Harmolo (hereinafter referred to as “we” or “our”), handles information on iPhone, iPad, Mac, Android and Windows. Harmolo's other apps are covered by the [Harmolo Privacy Policy](https://harmolo.com/privacy-policy/en/).
 
-folino works without an account. Reading, playing, editing and annotating scores need no sign-in, and your scores stay on your device unless you sign in. What is described under “Account, Sync and Shared Groups” below happens only if you choose to sign in.
+folino works without an account. Reading, playing, editing and annotating scores need no sign-in, and your scores stay on your device unless you sign in or choose to send one to us (see “Scores You Send to Improve PDF Parsing” below). What is described under “Account, Sync and Shared Groups” below happens only if you choose to sign in.
 
 ## Information We Collect and Purpose of Use
 
@@ -44,13 +44,19 @@ folino works without an account. Reading, playing, editing and annotating scores
 
    We use this information only to provide these features: signing in, syncing, sharing with your groups, applying a subscription plan, and handling reports. The data is stored with our cloud provider and is not end-to-end encrypted, so it is accessible to us as the operator of the service; we access it only when needed to operate the service, respond to a report, or comply with the law.
 
+5. **Scores You Send to Improve PDF Parsing** (iPhone, iPad, Mac; only if you choose to send one)
+   When folino parses a PDF poorly, you can send that PDF to us from the score's PDF menu or settings, with or without an account. Nothing is sent until you have seen what will be sent and tap Send. We receive the PDF, the score folino parsed from it (if there is one) and whether you edited it afterwards, the app version and build, the type of device and its OS version, the app's language, and anything you write in the note. No account information is attached, even if you are signed in. To limit how many scores one installation can send per day, a random identifier created only for this feature is sent with it; we keep it only as a one-way hash, deleted automatically once a day has passed since the last send, and it is not linked to your account or to the device identifier above.
+
+   We look at the scores you send and use them to evaluate and improve how folino parses PDFs, including training the models it uses for this. We do not share them with others or publish them. Please send only a PDF you are allowed to share with us.
+   {: #pdf-parsing-feedback}
+
 folino shows no ads. We do not sell personal information, and we do not use it for tracking across other companies' apps or websites.
 
 ## Service Providers and Sharing of Personal Information
 
 We do not share personal information with third parties, except as described in this policy or as required by law. The following providers process data on our behalf:
 
-- **Google (Firebase)** — account sign-in (Firebase Authentication), cloud storage of synced and shared data (Cloud Firestore, Cloud Storage, Realtime Database), server functions, app integrity checks (Firebase App Check), configuration, crash reporting (Firebase Crashlytics) and usage analytics (Google Analytics for Firebase; on Windows, Google Analytics).
+- **Google (Firebase)** — account sign-in (Firebase Authentication), cloud storage of synced and shared data and of the scores you send to improve PDF parsing (Cloud Firestore, Cloud Storage, Realtime Database), server functions, app integrity checks (Firebase App Check), configuration, crash reporting (Firebase Crashlytics) and usage analytics (Google Analytics for Firebase; on Windows, Google Analytics).
 - **Sentry** — crash reporting on Windows.
 - **Cloudflare** — cloud storage of the audio files attached to scores (Cloudflare R2).
 - **Resend** — delivery of sign-in e-mails.
@@ -70,6 +76,7 @@ Your data may be stored and processed in countries other than your own, includin
 - **Deleting your account.** Settings → Account → Delete Account… deletes your account together with the scores, annotations, edit history, profile and photos stored for it, and removes you from your groups (a group you were the last member of is deleted). Scores you added to a group that continues to exist remain available to its other members, and copies already downloaded to other members' devices cannot be recalled. Data on your own device is not deleted by deleting your account.
 - **Uninstalling folino on Windows** removes what folino keeps in its own storage on that PC, such as your library and settings. If you are signed in, your sign-in is kept in Windows Credential Manager on that PC only and stays there after uninstalling; sign out in folino before uninstalling, or remove it in Credential Manager.
 - **Subscription records.** Deleting your folino account does not cancel your subscription with the store; cancel it in the App Store, Google Play or Microsoft account subscription settings. When you delete your account, we remove the purchase token and the record’s link to your account. The subscription record itself, without the link to you, is kept as the record of a store purchase, for accounting and refunds and so that Restore Purchases can later re-attach an active subscription to a new account.
+- **Scores you send to improve PDF parsing** are kept for up to 3 years from when you send them, and then deleted. To have one deleted sooner, e-mail us at the address below with the submission number shown after sending.
 - You can also request access to, correction of, or deletion of data associated with your use of folino by contacting us at the e-mail address below.
 
 ## Changes to This Policy

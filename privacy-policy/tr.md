@@ -6,11 +6,11 @@ permalink: /privacy-policy/tr/
 ---
 # folino Gizlilik Politikası
 
-Son güncelleme: 20 Kasım 2026
+Son güncelleme: 26 Aralık 2026
 
 Bu Gizlilik Politikası, Harmolo (bundan böyle "biz") tarafından sağlanan nota uygulaması folino'nun iPhone, iPad, Mac, Android ve Windows'ta bilgileri nasıl işlediğini açıklar. Harmolo'nun diğer uygulamaları [Harmolo Gizlilik Politikası](https://harmolo.com/privacy-policy/tr/) kapsamındadır.
 
-folino hesap olmadan çalışır. Partisyonları görüntülemek, oynatmak, düzenlemek ve bunlara ek açıklama eklemek için oturum açmanız gerekmez; oturum açmadığınız sürece partisyonlarınız cihazınızda kalır. Aşağıda "Hesap, Eşzamanlama ve Paylaşılan Gruplar" başlığı altında açıklananlar yalnızca oturum açmayı seçmeniz durumunda gerçekleşir.
+folino hesap olmadan çalışır. Partisyonları görüntülemek, oynatmak, düzenlemek ve bunlara ek açıklama eklemek için oturum açmanız gerekmez; oturum açmadığınız veya bize bir tane göndermeyi seçmediğiniz sürece (aşağıdaki "PDF Analizini Geliştirmek İçin Gönderdiğiniz Partisyonlar" başlığına bakın) partisyonlarınız cihazınızda kalır. Aşağıda "Hesap, Eşzamanlama ve Paylaşılan Gruplar" başlığı altında açıklananlar yalnızca oturum açmayı seçmeniz durumunda gerçekleşir.
 
 ## Topladığımız Bilgiler ve Kullanım Amacı
 
@@ -44,13 +44,19 @@ folino hesap olmadan çalışır. Partisyonları görüntülemek, oynatmak, düz
 
    Bu bilgileri yalnızca şu özellikleri sağlamak için kullanırız: oturum açma, eşzamanlama, gruplarınızla paylaşım, abonelik planının uygulanması ve şikâyetlerin ele alınması. Veriler bulut sağlayıcımızda saklanır ve uçtan uca şifrelenmez; bu nedenle hizmetin işletmecisi olarak bizim tarafımızdan erişilebilir durumdadır. Verilere yalnızca hizmeti işletmek, bir şikâyete yanıt vermek veya yasalara uymak için gerekli olduğunda erişiriz.
 
+5. **PDF Analizini Geliştirmek İçin Gönderdiğiniz Partisyonlar** (iPhone, iPad, Mac; yalnızca göndermeyi seçerseniz)
+   folino bir PDF'yi kötü analiz ettiğinde, hesabınız olsun ya da olmasın, o PDF'yi partisyonun PDF menüsünden veya ayarlardan bize gönderebilirsiniz. Neyin gönderileceğini görüp "Send" (Gönder) düğmesine dokunana kadar hiçbir şey gönderilmez. PDF'yi, folino'nun ondan analiz ederek çıkardığı partisyonu (varsa) ve bunu daha sonra düzenleyip düzenlemediğinizi, uygulama sürümünü ve derlemesini, cihaz türünü ve işletim sistemi sürümünü, uygulamanın dilini ve not alanına yazdığınız her şeyi alırız. Oturum açmış olsanız bile hiçbir hesap bilgisi eklenmez. Bir kurulumun günde kaç partisyon gönderebileceğini sınırlamak için, yalnızca bu özellik için oluşturulan rastgele bir tanımlayıcı da birlikte gönderilir; bunu yalnızca tek yönlü bir özet (hash) olarak saklarız, son gönderimden bir gün geçtiğinde otomatik olarak silinir ve hesabınızla veya yukarıdaki cihaz tanımlayıcısıyla ilişkilendirilmez.
+
+   Gönderdiğiniz partisyonları inceler ve folino'nun PDF'leri nasıl analiz ettiğini değerlendirmek ve geliştirmek için, bu amaçla kullandığı modellerin eğitilmesi de dahil olmak üzere kullanırız. Bunları başkalarıyla paylaşmaz veya yayımlamayız. Lütfen yalnızca bizimle paylaşmanıza izin verilen bir PDF gönderin.
+   {: #pdf-parsing-feedback}
+
 folino reklam göstermez. Kişisel bilgileri satmayız ve diğer şirketlerin uygulamaları veya web siteleri genelinde takip amacıyla kullanmayız.
 
 ## Hizmet Sağlayıcılar ve Kişisel Bilgilerin Üçüncü Taraflarla Paylaşılması
 
 Bu politikada açıklanan durumlar veya yasaların gerektirdiği durumlar dışında, kişisel bilgileri üçüncü taraflarla paylaşmayız. Aşağıdaki sağlayıcılar verileri bizim adımıza işler:
 
-- **Google (Firebase)** — hesapla oturum açma (Firebase Authentication), eşzamanlanan ve paylaşılan verilerin bulutta saklanması (Cloud Firestore, Cloud Storage, Realtime Database), sunucu işlevleri, uygulama bütünlüğü denetimleri (Firebase App Check), yapılandırma, çökme raporlama (Firebase Crashlytics) ve kullanım analizi (Google Analytics for Firebase; Windows'ta Google Analytics).
+- **Google (Firebase)** — hesapla oturum açma (Firebase Authentication), eşzamanlanan ve paylaşılan verilerin ve PDF analizini geliştirmek için gönderdiğiniz partisyonların bulutta saklanması (Cloud Firestore, Cloud Storage, Realtime Database), sunucu işlevleri, uygulama bütünlüğü denetimleri (Firebase App Check), yapılandırma, çökme raporlama (Firebase Crashlytics) ve kullanım analizi (Google Analytics for Firebase; Windows'ta Google Analytics).
 - **Sentry** — Windows'ta çökme raporlama.
 - **Cloudflare** — partisyonlara eklenen ses dosyalarının bulutta saklanması (Cloudflare R2).
 - **Resend** — oturum açma e-postalarının teslimi.
@@ -70,6 +76,7 @@ Verileriniz, Japonya, Singapur ve Amerika Birleşik Devletleri dahil olmak üzer
 - **Hesabınızı silme.** "Settings → Account → Delete Account…" (Ayarlar → Hesap → Hesabı Sil…) işlemi, hesabınızı onun için saklanan partisyonlar, ek açıklamalar, düzenleme geçmişi, profil ve fotoğraflarla birlikte siler ve sizi gruplarınızdan çıkarır (son üyesi olduğunuz bir grup silinir). Varlığını sürdüren bir gruba eklediğiniz partisyonlar, grubun diğer üyeleri için kullanılabilir olmaya devam eder ve diğer üyelerin cihazlarına önceden indirilmiş kopyalar geri alınamaz. Hesabınızı silmek, kendi cihazınızdaki verileri silmez.
 - **folino'yu Windows'ta kaldırmak**, folino'nun o bilgisayardaki kendi depolama alanında tuttuğu kitaplığınız ve ayarlarınız gibi verileri siler. Oturum açtıysanız oturum açma bilgileriniz yalnızca o bilgisayardaki Windows Kimlik Bilgileri Yöneticisi'nde tutulur ve kaldırma işleminden sonra da orada kalır; kaldırmadan önce folino'da oturumu kapatın veya bu bilgileri Kimlik Bilgileri Yöneticisi'nden silin.
 - **Abonelik kayıtları.** folino hesabınızı silmek mağazadaki aboneliğinizi iptal etmez; aboneliği App Store, Google Play veya Microsoft hesabı abonelik ayarlarından iptal edin. Hesabınızı sildiğinizde satın alma belirtecini ve kaydın hesabınızla bağlantısını kaldırırız. Abonelik kaydının kendisi, sizinle bağlantısı olmadan, mağazadan yapılan bir satın almanın kaydı olarak muhasebe ve iadeler için ve daha sonra "Satın Alımları Geri Yükle" (Restore Purchases) işleminin etkin bir aboneliği yeni bir hesaba yeniden bağlayabilmesi için saklanır.
+- **PDF analizini geliştirmek için gönderdiğiniz partisyonlar**, gönderildikleri tarihten itibaren en fazla 3 yıl saklanır ve ardından silinir. Birinin daha önce silinmesini istiyorsanız, gönderimden sonra gösterilen başvuru numarasıyla birlikte aşağıdaki e-posta adresinden bize yazın.
 - Ayrıca, folino'yu kullanımınızla ilişkili verilere erişim sağlanmasını, bu verilerin düzeltilmesini veya silinmesini, aşağıdaki e-posta adresinden bizimle iletişime geçerek talep edebilirsiniz.
 
 ## Bu Politikadaki Değişiklikler

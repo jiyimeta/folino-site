@@ -6,11 +6,11 @@ permalink: /privacy-policy/fr/
 ---
 # Politique de confidentialité de folino
 
-Dernière mise à jour : 20 novembre 2026
+Dernière mise à jour : 26 décembre 2026
 
 La présente Politique de confidentialité décrit la manière dont folino, l'application de partitions fournie par Harmolo (ci-après « nous »), traite les informations sur iPhone, iPad, Mac, Android et Windows. Les autres applications de Harmolo sont couvertes par la [Politique de confidentialité de Harmolo](https://harmolo.com/privacy-policy/fr/).
 
-folino fonctionne sans compte. La consultation, la lecture audio, la modification et l'annotation de partitions ne nécessitent aucune connexion, et vos partitions restent sur votre appareil tant que vous ne vous connectez pas. Ce qui est décrit ci-dessous sous « Compte, synchronisation et groupes partagés » n'a lieu que si vous choisissez de vous connecter.
+folino fonctionne sans compte. La consultation, la lecture audio, la modification et l'annotation de partitions ne nécessitent aucune connexion, et vos partitions restent sur votre appareil tant que vous ne vous connectez pas ou ne choisissez pas de nous en envoyer une (voir « Partitions que vous envoyez pour améliorer l'analyse des PDF » ci-dessous). Ce qui est décrit ci-dessous sous « Compte, synchronisation et groupes partagés » n'a lieu que si vous choisissez de vous connecter.
 
 ## Informations que nous collectons et finalité d'utilisation
 
@@ -44,13 +44,19 @@ folino fonctionne sans compte. La consultation, la lecture audio, la modificatio
 
    Nous utilisons ces informations uniquement pour fournir ces fonctions : la connexion, la synchronisation, le partage avec vos groupes, l'application d'une formule d'abonnement et le traitement des signalements. Les données sont stockées chez notre fournisseur de cloud et ne sont pas chiffrées de bout en bout, de sorte qu'elles nous sont accessibles en tant qu'exploitant du service ; nous n'y accédons que lorsque cela est nécessaire pour exploiter le service, répondre à un signalement ou respecter la loi.
 
+5. **Partitions que vous envoyez pour améliorer l'analyse des PDF** (iPhone, iPad, Mac ; uniquement si vous choisissez d'en envoyer une)
+   Lorsque folino analyse mal un PDF, vous pouvez nous envoyer ce PDF depuis le menu PDF de la partition ou depuis les réglages, avec ou sans compte. Rien n'est envoyé tant que vous n'avez pas vu ce qui sera envoyé et touché « Send » (Envoyer). Nous recevons le PDF, la partition que folino a obtenue en l'analysant (le cas échéant) et le fait que vous l'ayez modifiée ou non par la suite, la version et le build de l'application, le type d'appareil et la version de son système d'exploitation, la langue de l'application et tout ce que vous écrivez dans la note. Aucune information de compte n'y est jointe, même si vous êtes connecté. Pour limiter le nombre de partitions qu'une installation peut envoyer par jour, un identifiant aléatoire créé uniquement pour cette fonction est envoyé avec elle ; nous ne le conservons que sous la forme d'un hachage à sens unique, supprimé automatiquement une fois qu'un jour s'est écoulé depuis le dernier envoi, et il n'est associé ni à votre compte ni à l'identifiant de l'appareil mentionné ci-dessus.
+
+   Nous examinons les partitions que vous envoyez et les utilisons pour évaluer et améliorer la manière dont folino analyse les PDF, y compris pour entraîner les modèles qu'il utilise à cette fin. Nous ne les communiquons pas à des tiers et ne les publions pas. Veuillez n'envoyer qu'un PDF que vous êtes autorisé à partager avec nous.
+   {: #pdf-parsing-feedback}
+
 folino n'affiche aucune publicité. Nous ne vendons pas de renseignements personnels et ne les utilisons pas à des fins de suivi à travers les applications ou les sites web d'autres entreprises.
 
 ## Prestataires de services et communication de renseignements personnels à des tiers
 
 Nous ne communiquons pas de renseignements personnels à des tiers, sauf dans les cas décrits dans la présente Politique ou lorsque la loi l'exige. Les prestataires suivants traitent des données pour notre compte :
 
-- **Google (Firebase)** — connexion au compte (Firebase Authentication), stockage dans le cloud des données synchronisées et partagées (Cloud Firestore, Cloud Storage, Realtime Database), fonctions serveur, vérifications de l'intégrité de l'application (Firebase App Check), configuration, rapports de plantage (Firebase Crashlytics) et analyse d'utilisation (Google Analytics for Firebase ; sous Windows, Google Analytics).
+- **Google (Firebase)** — connexion au compte (Firebase Authentication), stockage dans le cloud des données synchronisées et partagées et des partitions que vous envoyez pour améliorer l'analyse des PDF (Cloud Firestore, Cloud Storage, Realtime Database), fonctions serveur, vérifications de l'intégrité de l'application (Firebase App Check), configuration, rapports de plantage (Firebase Crashlytics) et analyse d'utilisation (Google Analytics for Firebase ; sous Windows, Google Analytics).
 - **Sentry** — rapports de plantage sous Windows.
 - **Cloudflare** — stockage dans le cloud des fichiers audio joints aux partitions (Cloudflare R2).
 - **Resend** — envoi des e-mails de connexion.
@@ -70,6 +76,7 @@ Vos données peuvent être stockées et traitées dans des pays autres que le v�
 - **Suppression de votre compte.** « Settings → Account → Delete Account… » (Réglages → Compte → Supprimer le compte…) supprime votre compte ainsi que les partitions, annotations, historique des modifications, profil et photos stockés pour celui-ci, et vous retire de vos groupes (un groupe dont vous étiez le dernier membre est supprimé). Les partitions que vous avez ajoutées à un groupe qui continue d'exister restent disponibles pour ses autres membres, et les copies déjà téléchargées sur les appareils d'autres membres ne peuvent pas être retirées. La suppression de votre compte ne supprime pas les données présentes sur votre propre appareil.
 - **La désinstallation de folino sous Windows** supprime ce que folino conserve dans son propre espace de stockage sur ce PC, comme votre bibliothèque et vos réglages. Si vous êtes connecté, vos informations de connexion sont conservées uniquement dans le Gestionnaire d'identification de Windows sur ce PC et y restent après la désinstallation ; déconnectez-vous dans folino avant de le désinstaller, ou supprimez-les dans le Gestionnaire d'identification.
 - **Enregistrements d'abonnement.** La suppression de votre compte folino ne résilie pas votre abonnement auprès de la boutique ; résiliez-le dans les réglages d'abonnement de l'App Store, de Google Play ou du compte Microsoft. Lorsque vous supprimez votre compte, nous supprimons le jeton d'achat et le lien entre l'enregistrement et votre compte. L'enregistrement d'abonnement lui-même, sans le lien avec vous, est conservé comme trace d'un achat en boutique, à des fins comptables et de remboursement, et pour qu'une restauration des achats (Restore Purchases) ultérieure puisse rattacher un abonnement actif à un nouveau compte.
+- **Les partitions que vous envoyez pour améliorer l'analyse des PDF** sont conservées jusqu'à 3 ans à compter de leur envoi, puis supprimées. Pour en faire supprimer une plus tôt, écrivez-nous à l'adresse e-mail ci-dessous en indiquant le numéro de référence affiché une fois l'envoi effectué.
 - Vous pouvez également demander l'accès aux données liées à votre utilisation de folino, leur rectification ou leur suppression, en nous contactant à l'adresse e-mail ci-dessous.
 
 ## Modifications de la présente Politique

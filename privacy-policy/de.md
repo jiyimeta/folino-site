@@ -6,11 +6,11 @@ permalink: /privacy-policy/de/
 ---
 # folino Datenschutzerklärung
 
-Zuletzt aktualisiert: 20. November 2026
+Zuletzt aktualisiert: 26. Dezember 2026
 
 Diese Datenschutzerklärung beschreibt, wie folino, die von Harmolo (nachfolgend „wir“ oder „uns“) bereitgestellte Noten-App, Informationen auf iPhone, iPad, Mac, Android und Windows verarbeitet. Für die anderen Apps von Harmolo gilt die [Datenschutzerklärung von Harmolo](https://harmolo.com/privacy-policy/de/).
 
-folino funktioniert ohne Konto. Das Lesen, Abspielen und Bearbeiten von Partituren sowie das Hinzufügen von Anmerkungen erfordern keine Anmeldung, und Ihre Partituren verbleiben auf Ihrem Gerät, sofern Sie sich nicht anmelden. Die unten unter „Konto, Synchronisierung und geteilte Gruppen“ beschriebenen Vorgänge finden nur statt, wenn Sie sich für eine Anmeldung entscheiden.
+folino funktioniert ohne Konto. Das Lesen, Abspielen und Bearbeiten von Partituren sowie das Hinzufügen von Anmerkungen erfordern keine Anmeldung, und Ihre Partituren verbleiben auf Ihrem Gerät, sofern Sie sich nicht anmelden oder sich dafür entscheiden, uns eine zu senden (siehe „Partituren, die Sie zur Verbesserung der PDF-Analyse senden“ unten). Die unten unter „Konto, Synchronisierung und geteilte Gruppen“ beschriebenen Vorgänge finden nur statt, wenn Sie sich für eine Anmeldung entscheiden.
 
 ## Informationen, die wir erfassen, und Verwendungszweck
 
@@ -44,13 +44,19 @@ folino funktioniert ohne Konto. Das Lesen, Abspielen und Bearbeiten von Partitur
 
    Wir verwenden diese Informationen ausschließlich zur Bereitstellung dieser Funktionen: Anmeldung, Synchronisierung, Teilen mit Ihren Gruppen, Anwendung eines Abonnementplans und Bearbeitung von Meldungen. Die Daten werden bei unserem Cloud-Anbieter gespeichert und sind nicht Ende-zu-Ende-verschlüsselt, sodass sie für uns als Betreiber des Dienstes zugänglich sind; wir greifen nur darauf zu, wenn dies erforderlich ist, um den Dienst zu betreiben, auf eine Meldung zu reagieren oder gesetzliche Vorschriften einzuhalten.
 
+5. **Partituren, die Sie zur Verbesserung der PDF-Analyse senden** (iPhone, iPad, Mac; nur, wenn Sie sich dafür entscheiden, eine zu senden)
+   Wenn folino ein PDF schlecht analysiert, können Sie dieses PDF über das PDF-Menü der Partitur oder über die Einstellungen an uns senden, mit oder ohne Konto. Es wird nichts gesendet, bevor Sie gesehen haben, was gesendet wird, und auf „Send“ (Senden) tippen. Wir erhalten das PDF, die Partitur, die folino daraus analysiert hat (falls vorhanden), und ob Sie sie anschließend bearbeitet haben, die App-Version und den Build, den Gerätetyp und seine Betriebssystemversion, die Sprache der App sowie alles, was Sie in die Notiz schreiben. Es werden keine Kontoinformationen beigefügt, auch wenn Sie angemeldet sind. Um zu begrenzen, wie viele Partituren eine Installation pro Tag senden kann, wird eine zufällige Kennung mitgesendet, die nur für diese Funktion erstellt wird; wir speichern sie nur als Einweg-Hash, der automatisch gelöscht wird, sobald seit dem letzten Senden ein Tag vergangen ist, und sie wird weder mit Ihrem Konto noch mit der oben genannten Gerätekennung verknüpft.
+
+   Wir sehen uns die Partituren an, die Sie senden, und verwenden sie, um zu bewerten und zu verbessern, wie folino PDFs analysiert, einschließlich des Trainings der dafür verwendeten Modelle. Wir geben sie nicht an andere weiter und veröffentlichen sie nicht. Bitte senden Sie nur ein PDF, das Sie mit uns teilen dürfen.
+   {: #pdf-parsing-feedback}
+
 folino zeigt keine Werbung an. Wir verkaufen keine personenbezogenen Daten und verwenden sie nicht für das Tracking über Apps oder Websites anderer Unternehmen hinweg.
 
 ## Dienstleister und Weitergabe personenbezogener Daten
 
 Wir geben personenbezogene Daten nicht an Dritte weiter, außer wie in dieser Erklärung beschrieben oder wenn dies gesetzlich vorgeschrieben ist. Die folgenden Dienstleister verarbeiten Daten in unserem Auftrag:
 
-- **Google (Firebase)** – Kontoanmeldung (Firebase Authentication), Cloud-Speicherung synchronisierter und geteilter Daten (Cloud Firestore, Cloud Storage, Realtime Database), Serverfunktionen, Integritätsprüfungen der App (Firebase App Check), Konfiguration, Absturzberichte (Firebase Crashlytics) und Nutzungsanalyse (Google Analytics for Firebase; unter Windows Google Analytics).
+- **Google (Firebase)** – Kontoanmeldung (Firebase Authentication), Cloud-Speicherung synchronisierter und geteilter Daten sowie der Partituren, die Sie zur Verbesserung der PDF-Analyse senden (Cloud Firestore, Cloud Storage, Realtime Database), Serverfunktionen, Integritätsprüfungen der App (Firebase App Check), Konfiguration, Absturzberichte (Firebase Crashlytics) und Nutzungsanalyse (Google Analytics for Firebase; unter Windows Google Analytics).
 - **Sentry** – Absturzberichte unter Windows.
 - **Cloudflare** – Cloud-Speicherung der an Partituren angehängten Audiodateien (Cloudflare R2).
 - **Resend** – Zustellung von Anmelde-E-Mails.
@@ -70,6 +76,7 @@ Ihre Daten können in anderen Ländern als Ihrem eigenen gespeichert und verarbe
 - **Löschen Ihres Kontos.** „Settings → Account → Delete Account…“ (Einstellungen → Konto → Konto löschen…) löscht Ihr Konto zusammen mit den dafür gespeicherten Partituren, Anmerkungen, dem Bearbeitungsverlauf, dem Profil und den Fotos und entfernt Sie aus Ihren Gruppen (eine Gruppe, deren letztes Mitglied Sie waren, wird gelöscht). Partituren, die Sie einer weiterhin bestehenden Gruppe hinzugefügt haben, bleiben für deren andere Mitglieder verfügbar, und Kopien, die bereits auf die Geräte anderer Mitglieder heruntergeladen wurden, können nicht zurückgeholt werden. Daten auf Ihrem eigenen Gerät werden durch das Löschen Ihres Kontos nicht gelöscht.
 - **Die Deinstallation von folino unter Windows** entfernt, was folino in seinem eigenen Speicher auf diesem PC aufbewahrt, etwa Ihre Bibliothek und Ihre Einstellungen. Wenn Sie angemeldet sind, wird Ihre Anmeldung nur in der Windows-Anmeldeinformationsverwaltung auf diesem PC gespeichert und bleibt dort auch nach der Deinstallation erhalten; melden Sie sich vor der Deinstallation in folino ab, oder entfernen Sie sie in der Anmeldeinformationsverwaltung.
 - **Abonnementdatensätze.** Das Löschen Ihres folino-Kontos kündigt Ihr Abonnement beim Store nicht; kündigen Sie es in den Abonnementeinstellungen des App Store, von Google Play bzw. des Microsoft-Kontos. Beim Löschen Ihres Kontos entfernen wir das Kauf-Token und die Verknüpfung des Datensatzes mit Ihrem Konto. Der Abonnementdatensatz selbst wird ohne die Verknüpfung mit Ihnen als Nachweis eines Store-Kaufs für Buchhaltung und Erstattungen aufbewahrt sowie damit „Käufe wiederherstellen“ (Restore Purchases) ein aktives Abonnement später einem neuen Konto wieder zuordnen kann.
+- **Partituren, die Sie zur Verbesserung der PDF-Analyse senden**, werden bis zu 3 Jahre ab dem Senden aufbewahrt und anschließend gelöscht. Wenn eine davon früher gelöscht werden soll, schreiben Sie uns unter der unten angegebenen E-Mail-Adresse und geben Sie die Vorgangsnummer an, die nach dem Senden angezeigt wird.
 - Sie können außerdem Auskunft über die mit Ihrer Nutzung von folino verbundenen Daten, deren Berichtigung oder deren Löschung beantragen, indem Sie uns unter der unten angegebenen E-Mail-Adresse kontaktieren.
 
 ## Änderungen dieser Erklärung

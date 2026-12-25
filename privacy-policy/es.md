@@ -6,11 +6,11 @@ permalink: /privacy-policy/es/
 ---
 # Política de privacidad de folino
 
-Última actualización: 20 de noviembre de 2026
+Última actualización: 26 de diciembre de 2026
 
 Esta Política de privacidad describe cómo folino, la aplicación de partituras proporcionada por Harmolo (en adelante, «nosotros»), gestiona la información en iPhone, iPad, Mac, Android y Windows. Las demás aplicaciones de Harmolo se rigen por la [Política de privacidad de Harmolo](https://harmolo.com/privacy-policy/es/).
 
-folino funciona sin cuenta. Leer, reproducir, editar y anotar partituras no requiere iniciar sesión, y sus partituras permanecen en su dispositivo a menos que inicie sesión. Lo que se describe a continuación en «Cuenta, sincronización y grupos compartidos» solo ocurre si usted decide iniciar sesión.
+folino funciona sin cuenta. Leer, reproducir, editar y anotar partituras no requiere iniciar sesión, y sus partituras permanecen en su dispositivo a menos que inicie sesión o decida enviarnos alguna (consulte «Partituras que envía para mejorar el análisis de PDF» más abajo). Lo que se describe a continuación en «Cuenta, sincronización y grupos compartidos» solo ocurre si usted decide iniciar sesión.
 
 ## Información que recopilamos y finalidad de uso
 
@@ -44,13 +44,19 @@ folino funciona sin cuenta. Leer, reproducir, editar y anotar partituras no requ
 
    Utilizamos esta información únicamente para ofrecer estas funciones: el inicio de sesión, la sincronización, el uso compartido con sus grupos, la aplicación de un plan de suscripción y la gestión de denuncias. Los datos se almacenan en nuestro proveedor de servicios en la nube y no están cifrados de extremo a extremo, por lo que son accesibles para nosotros como operador del servicio; solo accedemos a ellos cuando es necesario para operar el servicio, responder a una denuncia o cumplir la ley.
 
+5. **Partituras que envía para mejorar el análisis de PDF** (iPhone, iPad, Mac; solo si decide enviar alguna)
+   Cuando folino analiza mal un PDF, puede enviarnos ese PDF desde el menú PDF de la partitura o desde los ajustes, con o sin cuenta. No se envía nada hasta que haya visto lo que se enviará y toque «Send» (Enviar). Recibimos el PDF, la partitura que folino obtuvo al analizarlo (si la hay) y si usted la editó después, la versión y la compilación de la aplicación, el tipo de dispositivo y la versión de su sistema operativo, el idioma de la aplicación y lo que escriba en la nota. No se adjunta ninguna información de la cuenta, aunque haya iniciado sesión. Para limitar cuántas partituras puede enviar una instalación al día, se envía con ella un identificador aleatorio creado solo para esta función; lo conservamos únicamente como hash unidireccional, que se elimina automáticamente cuando ha pasado un día desde el último envío, y no se vincula a su cuenta ni al identificador del dispositivo mencionado anteriormente.
+
+   Revisamos las partituras que nos envía y las utilizamos para evaluar y mejorar la forma en que folino analiza los PDF, lo que incluye entrenar los modelos que utiliza para ello. No las compartimos con otros ni las publicamos. Envíe únicamente un PDF que tenga permiso para compartir con nosotros.
+   {: #pdf-parsing-feedback}
+
 folino no muestra anuncios. No vendemos información personal ni la utilizamos para hacer seguimiento a través de aplicaciones o sitios web de otras empresas.
 
 ## Proveedores de servicios y divulgación de información personal a terceros
 
 No compartimos información personal con terceros, salvo en los casos descritos en esta Política o cuando la ley lo exija. Los siguientes proveedores procesan datos en nuestro nombre:
 
-- **Google (Firebase)** — inicio de sesión en la cuenta (Firebase Authentication), almacenamiento en la nube de los datos sincronizados y compartidos (Cloud Firestore, Cloud Storage, Realtime Database), funciones de servidor, comprobaciones de integridad de la aplicación (Firebase App Check), configuración, informes de fallos (Firebase Crashlytics) y analítica de uso (Google Analytics for Firebase; en Windows, Google Analytics).
+- **Google (Firebase)** — inicio de sesión en la cuenta (Firebase Authentication), almacenamiento en la nube de los datos sincronizados y compartidos y de las partituras que envía para mejorar el análisis de PDF (Cloud Firestore, Cloud Storage, Realtime Database), funciones de servidor, comprobaciones de integridad de la aplicación (Firebase App Check), configuración, informes de fallos (Firebase Crashlytics) y analítica de uso (Google Analytics for Firebase; en Windows, Google Analytics).
 - **Sentry** — informes de fallos en Windows.
 - **Cloudflare** — almacenamiento en la nube de los archivos de audio adjuntos a las partituras (Cloudflare R2).
 - **Resend** — envío de los correos electrónicos de inicio de sesión.
@@ -70,6 +76,7 @@ Sus datos pueden almacenarse y procesarse en países distintos del suyo, incluid
 - **Eliminación de su cuenta.** «Settings → Account → Delete Account…» (Ajustes → Cuenta → Eliminar cuenta…) elimina su cuenta junto con las partituras, anotaciones, historial de ediciones, perfil y fotos almacenados para ella, y le retira de sus grupos (un grupo del que usted era el último miembro se elimina). Las partituras que haya añadido a un grupo que siga existiendo permanecen disponibles para sus demás miembros, y las copias ya descargadas en los dispositivos de otros miembros no pueden retirarse. Eliminar su cuenta no elimina los datos de su propio dispositivo.
 - **Desinstalar folino en Windows** elimina lo que folino guarda en su propio almacenamiento en ese PC, como su biblioteca y sus ajustes. Si ha iniciado sesión, su inicio de sesión se guarda únicamente en el Administrador de credenciales de Windows de ese PC y permanece allí después de desinstalar; cierre la sesión en folino antes de desinstalarlo o elimínelo en el Administrador de credenciales.
 - **Registros de suscripción.** Eliminar su cuenta de folino no cancela la suscripción en la tienda; debe cancelarla en los ajustes de suscripciones de App Store, de Google Play o de la cuenta Microsoft. Al eliminar su cuenta, quitamos el token de compra y el vínculo del registro con su cuenta. El registro de suscripción en sí, sin el vínculo con usted, se conserva como constancia de una compra en la tienda, para fines contables y de reembolsos, y para que una posterior restauración de compras (Restore Purchases) pueda volver a asociar una suscripción activa a una cuenta nueva.
+- **Las partituras que envía para mejorar el análisis de PDF** se conservan hasta 3 años desde su envío y luego se eliminan. Para que se elimine alguna antes, escríbanos a la dirección de correo electrónico que figura a continuación indicando el número de envío que se muestra después de enviarla.
 - También puede solicitar el acceso, la rectificación o la eliminación de los datos asociados a su uso de folino poniéndose en contacto con nosotros en la dirección de correo electrónico que figura a continuación.
 
 ## Cambios en esta Política

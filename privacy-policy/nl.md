@@ -6,11 +6,11 @@ permalink: /privacy-policy/nl/
 ---
 # Privacybeleid van folino
 
-Laatst bijgewerkt: 20 november 2026
+Laatst bijgewerkt: 26 december 2026
 
 Dit Privacybeleid beschrijft hoe folino, de bladmuziekapp die door Harmolo (hierna "wij" of "ons") wordt aangeboden, informatie verwerkt op iPhone, iPad, Mac, Android en Windows. Op de andere apps van Harmolo is het [Privacybeleid van Harmolo](https://harmolo.com/privacy-policy/nl/) van toepassing.
 
-folino werkt zonder account. Voor het lezen, afspelen, bewerken en annoteren van partituren hoef je niet in te loggen, en je partituren blijven op je apparaat tenzij je inlogt. Wat hieronder onder "Account, synchronisatie en gedeelde groepen" wordt beschreven, gebeurt alleen als je ervoor kiest in te loggen.
+folino werkt zonder account. Voor het lezen, afspelen, bewerken en annoteren van partituren hoef je niet in te loggen, en je partituren blijven op je apparaat tenzij je inlogt of ervoor kiest er een naar ons te sturen (zie "Partituren die je stuurt om de pdf-analyse te verbeteren" hieronder). Wat hieronder onder "Account, synchronisatie en gedeelde groepen" wordt beschreven, gebeurt alleen als je ervoor kiest in te loggen.
 
 ## Informatie die wij verzamelen en het doel ervan
 
@@ -44,13 +44,19 @@ folino werkt zonder account. Voor het lezen, afspelen, bewerken en annoteren van
 
    Wij gebruiken deze informatie uitsluitend om deze functies te leveren: inloggen, synchroniseren, delen met je groepen, het toepassen van een abonnementsplan en het afhandelen van meldingen. De gegevens worden opgeslagen bij onze cloudaanbieder en zijn niet end-to-end versleuteld, zodat ze voor ons als exploitant van de dienst toegankelijk zijn; wij verschaffen ons alleen toegang tot de gegevens wanneer dat nodig is om de dienst te exploiteren, op een melding te reageren of aan de wet te voldoen.
 
+5. **Partituren die je stuurt om de pdf-analyse te verbeteren** (iPhone, iPad, Mac; alleen als je ervoor kiest er een te sturen)
+   Als folino een pdf slecht analyseert, kun je die pdf naar ons sturen via het pdf-menu van de partituur of via de instellingen, met of zonder account. Er wordt niets verzonden totdat je hebt gezien wat er wordt verzonden en op "Send" (Verstuur) tikt. Wij ontvangen de pdf, de partituur die folino eruit heeft gehaald (als die er is) en of je deze daarna hebt bewerkt, de app-versie en build, het type apparaat en de versie van het besturingssysteem, de taal van de app en alles wat je in de notitie schrijft. Er worden geen accountgegevens meegestuurd, ook niet als je bent ingelogd. Om te beperken hoeveel partituren één installatie per dag kan sturen, wordt er een willekeurige ID meegestuurd die alleen voor deze functie wordt aangemaakt; wij bewaren deze alleen als eenrichtingshash, die automatisch wordt verwijderd zodra er sinds de laatste verzending een dag is verstreken, en deze wordt niet gekoppeld aan je account of aan de bovengenoemde apparaat-ID.
+
+   Wij bekijken de partituren die je stuurt en gebruiken ze om te beoordelen en te verbeteren hoe folino pdf's analyseert, inclusief het trainen van de modellen die het daarvoor gebruikt. Wij delen ze niet met anderen en publiceren ze niet. Stuur alleen een pdf die je met ons mag delen.
+   {: #pdf-parsing-feedback}
+
 folino toont geen advertenties. Wij verkopen geen persoonsgegevens en gebruiken ze niet voor tracking via apps of websites van andere bedrijven.
 
 ## Dienstverleners en verstrekking van persoonsgegevens aan derden
 
 Wij verstrekken geen persoonsgegevens aan derden, behalve zoals beschreven in dit beleid of wanneer de wet dit vereist. De volgende dienstverleners verwerken gegevens namens ons:
 
-- **Google (Firebase)** — accountaanmelding (Firebase Authentication), cloudopslag van gesynchroniseerde en gedeelde gegevens (Cloud Firestore, Cloud Storage, Realtime Database), serverfuncties, integriteitscontroles van de app (Firebase App Check), configuratie, crashrapportage (Firebase Crashlytics) en gebruiksanalyse (Google Analytics for Firebase; op Windows Google Analytics).
+- **Google (Firebase)** — accountaanmelding (Firebase Authentication), cloudopslag van gesynchroniseerde en gedeelde gegevens en van de partituren die je stuurt om de pdf-analyse te verbeteren (Cloud Firestore, Cloud Storage, Realtime Database), serverfuncties, integriteitscontroles van de app (Firebase App Check), configuratie, crashrapportage (Firebase Crashlytics) en gebruiksanalyse (Google Analytics for Firebase; op Windows Google Analytics).
 - **Sentry** — crashrapportage op Windows.
 - **Cloudflare** — cloudopslag van de audiobestanden die aan partituren zijn gekoppeld (Cloudflare R2).
 - **Resend** — bezorging van inlog-e-mails.
@@ -70,6 +76,7 @@ Je gegevens kunnen worden opgeslagen en verwerkt in andere landen dan je eigen l
 - **Je account verwijderen.** "Settings → Account → Delete Account…" (Instellingen → Account → Account verwijderen…) verwijdert je account samen met de partituren, annotaties, bewerkingsgeschiedenis, het profiel en de foto's die ervoor zijn opgeslagen, en verwijdert je uit je groepen (een groep waarvan je het laatste lid was, wordt verwijderd). Partituren die je hebt toegevoegd aan een groep die blijft bestaan, blijven beschikbaar voor de andere leden van die groep, en kopieën die al naar de apparaten van andere leden zijn gedownload, kunnen niet worden teruggehaald. Gegevens op je eigen apparaat worden niet verwijderd door je account te verwijderen.
 - **Het de-installeren van folino op Windows** verwijdert wat folino in zijn eigen opslag op die pc bewaart, zoals je bibliotheek en instellingen. Als je bent ingelogd, worden je inloggegevens alleen in Referentiebeheer van Windows op die pc bewaard en blijven ze daar na het de-installeren staan; log uit in folino voordat je het de-installeert, of verwijder ze in Referentiebeheer.
 - **Abonnementsrecords.** Het verwijderen van je folino-account zegt je abonnement bij de store niet op; zeg het op in de abonnementsinstellingen van de App Store, Google Play of je Microsoft-account. Wanneer je je account verwijdert, verwijderen wij het aankooptoken en de koppeling van het record aan je account. Het abonnementsrecord zelf wordt zonder de koppeling aan jou bewaard als vastlegging van een aankoop bij de store, voor de boekhouding en terugbetalingen en zodat Aankopen herstellen (Restore Purchases) later een actief abonnement weer aan een nieuw account kan koppelen.
+- **Partituren die je stuurt om de pdf-analyse te verbeteren** worden tot 3 jaar na het versturen bewaard en daarna verwijderd. Wil je er een eerder laten verwijderen, stuur ons dan een e-mail via het onderstaande e-mailadres met het inzendingsnummer dat na het versturen wordt getoond.
 - Je kunt ook verzoeken om inzage in, correctie van of verwijdering van gegevens die verband houden met je gebruik van folino door contact met ons op te nemen via het onderstaande e-mailadres.
 
 ## Wijzigingen in dit beleid

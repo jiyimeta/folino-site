@@ -6,11 +6,11 @@ permalink: /privacy-policy/it/
 ---
 # Informativa sulla privacy di folino
 
-Ultimo aggiornamento: 20 novembre 2026
+Ultimo aggiornamento: 26 dicembre 2026
 
 La presente Informativa sulla privacy descrive come folino, l'app per spartiti fornita da Harmolo (di seguito "noi"), tratta le informazioni su iPhone, iPad, Mac, Android e Windows. Le altre app di Harmolo sono disciplinate dall'[Informativa sulla privacy di Harmolo](https://harmolo.com/privacy-policy/it/).
 
-folino funziona senza account. Per leggere, riprodurre, modificare e annotare gli spartiti non è necessario eseguire l'accesso, e i tuoi spartiti restano sul tuo dispositivo a meno che tu non esegua l'accesso. Quanto descritto di seguito in "Account, sincronizzazione e gruppi condivisi" avviene solo se scegli di eseguire l'accesso.
+folino funziona senza account. Per leggere, riprodurre, modificare e annotare gli spartiti non è necessario eseguire l'accesso, e i tuoi spartiti restano sul tuo dispositivo a meno che tu non esegua l'accesso o scelga di inviarcene uno (vedi "Spartiti che invii per migliorare l'analisi dei PDF" di seguito). Quanto descritto di seguito in "Account, sincronizzazione e gruppi condivisi" avviene solo se scegli di eseguire l'accesso.
 
 ## Informazioni che raccogliamo e finalità d'uso
 
@@ -44,13 +44,19 @@ folino funziona senza account. Per leggere, riprodurre, modificare e annotare gl
 
    Utilizziamo queste informazioni esclusivamente per fornire queste funzioni: l'accesso, la sincronizzazione, la condivisione con i tuoi gruppi, l'applicazione di un piano di abbonamento e la gestione delle segnalazioni. I dati sono memorizzati presso il nostro fornitore di servizi cloud e non sono crittografati end-to-end, pertanto sono accessibili a noi in qualità di gestore del servizio; vi accediamo solo quando necessario per gestire il servizio, rispondere a una segnalazione o adempiere agli obblighi di legge.
 
+5. **Spartiti che invii per migliorare l'analisi dei PDF** (iPhone, iPad, Mac; solo se scegli di inviarne uno)
+   Quando folino analizza male un PDF, puoi inviarci quel PDF dal menu PDF dello spartito o dalle impostazioni, con o senza account. Non viene inviato nulla finché non hai visto cosa verrà inviato e toccato "Send" (Invia). Riceviamo il PDF, lo spartito che folino ne ha ricavato analizzandolo (se presente) e se lo hai modificato in seguito, la versione e la build dell'app, il tipo di dispositivo e la versione del suo sistema operativo, la lingua dell'app e tutto ciò che scrivi nella nota. Non viene allegata alcuna informazione sull'account, anche se hai eseguito l'accesso. Per limitare il numero di spartiti che un'installazione può inviare al giorno, insieme all'invio viene trasmesso un identificatore casuale creato solo per questa funzione; lo conserviamo solo come hash unidirezionale, eliminato automaticamente trascorso un giorno dall'ultimo invio, e non è collegato al tuo account né all'identificatore del dispositivo sopra indicato.
+
+   Esaminiamo gli spartiti che invii e li utilizziamo per valutare e migliorare il modo in cui folino analizza i PDF, incluso l'addestramento dei modelli che utilizza a questo scopo. Non li condividiamo con altri né li pubblichiamo. Invia solo un PDF che sei autorizzato a condividere con noi.
+   {: #pdf-parsing-feedback}
+
 folino non mostra annunci pubblicitari. Non vendiamo dati personali e non li utilizziamo per il tracciamento tra app o siti web di altre aziende.
 
 ## Fornitori di servizi e comunicazione dei dati personali a terzi
 
 Non comunichiamo dati personali a terzi, salvo nei casi descritti nella presente Informativa o quando richiesto dalla legge. I seguenti fornitori trattano i dati per nostro conto:
 
-- **Google (Firebase)** — accesso all'account (Firebase Authentication), archiviazione nel cloud dei dati sincronizzati e condivisi (Cloud Firestore, Cloud Storage, Realtime Database), funzioni server, controlli di integrità dell'app (Firebase App Check), configurazione, segnalazione degli arresti anomali (Firebase Crashlytics) e analisi dell'utilizzo (Google Analytics for Firebase; su Windows, Google Analytics).
+- **Google (Firebase)** — accesso all'account (Firebase Authentication), archiviazione nel cloud dei dati sincronizzati e condivisi e degli spartiti che invii per migliorare l'analisi dei PDF (Cloud Firestore, Cloud Storage, Realtime Database), funzioni server, controlli di integrità dell'app (Firebase App Check), configurazione, segnalazione degli arresti anomali (Firebase Crashlytics) e analisi dell'utilizzo (Google Analytics for Firebase; su Windows, Google Analytics).
 - **Sentry** — segnalazione degli arresti anomali su Windows.
 - **Cloudflare** — archiviazione nel cloud dei file audio allegati agli spartiti (Cloudflare R2).
 - **Resend** — invio delle e-mail di accesso.
@@ -70,6 +76,7 @@ I tuoi dati possono essere memorizzati e trattati in paesi diversi dal tuo, tra 
 - **Eliminazione dell'account.** "Settings → Account → Delete Account…" (Impostazioni → Account → Elimina account…) elimina il tuo account insieme agli spartiti, alle annotazioni, alla cronologia delle modifiche, al profilo e alle foto memorizzati per esso, e ti rimuove dai tuoi gruppi (un gruppo di cui eri l'ultimo membro viene eliminato). Gli spartiti che hai aggiunto a un gruppo che continua a esistere restano disponibili per gli altri membri di quel gruppo, e le copie già scaricate sui dispositivi di altri membri non possono essere ritirate. L'eliminazione dell'account non elimina i dati presenti sul tuo dispositivo.
 - **La disinstallazione di folino su Windows** rimuove ciò che folino conserva nel proprio spazio di archiviazione su quel PC, come la tua libreria e le tue impostazioni. Se hai eseguito l'accesso, i tuoi dati di accesso sono conservati solo in Gestione credenziali di Windows su quel PC e vi rimangono dopo la disinstallazione; esci dall'account in folino prima di disinstallarlo, oppure rimuovili in Gestione credenziali.
 - **Registri degli abbonamenti.** L'eliminazione del tuo account folino non annulla l'abbonamento presso lo store; annullalo nelle impostazioni degli abbonamenti dell'App Store, di Google Play o dell'account Microsoft. Quando elimini il tuo account, rimuoviamo il token di acquisto e il collegamento del registro al tuo account. Il registro dell'abbonamento in sé, senza il collegamento a te, viene conservato come documentazione di un acquisto presso lo store, per la contabilità e i rimborsi e affinché un successivo Ripristina acquisti (Restore Purchases) possa ricollegare un abbonamento attivo a un nuovo account.
+- **Gli spartiti che invii per migliorare l'analisi dei PDF** sono conservati per un massimo di 3 anni dall'invio e successivamente eliminati. Per farne eliminare uno prima, scrivici all'indirizzo e-mail indicato di seguito, comunicandoci il numero di invio che compare dopo aver inviato lo spartito.
 - Puoi inoltre richiedere l'accesso ai dati associati al tuo utilizzo di folino, la loro rettifica o la loro eliminazione, contattandoci all'indirizzo e-mail indicato di seguito.
 
 ## Modifiche alla presente Informativa
