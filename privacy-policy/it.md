@@ -10,7 +10,7 @@ Ultimo aggiornamento: 26 dicembre 2026
 
 La presente Informativa sulla privacy descrive come folino, l'app per spartiti fornita da Harmolo (di seguito "noi"), tratta le informazioni su iPhone, iPad, Mac, Android e Windows. Le altre app di Harmolo sono disciplinate dall'[Informativa sulla privacy di Harmolo](https://harmolo.com/privacy-policy/it/).
 
-folino funziona senza account. Per leggere, riprodurre, modificare e annotare gli spartiti non è necessario eseguire l'accesso, e i tuoi spartiti restano sul tuo dispositivo a meno che tu non esegua l'accesso o scelga di inviarcene uno (vedi "Spartiti che invii per migliorare l'analisi dei PDF" di seguito). Quanto descritto di seguito in "Account, sincronizzazione e gruppi condivisi" avviene solo se scegli di eseguire l'accesso.
+folino funziona senza account. Per leggere, riprodurre, modificare e annotare gli spartiti non è necessario eseguire l'accesso, e i tuoi spartiti restano sul tuo dispositivo a meno che tu non esegua l'accesso, usi l'agente IA o scelga di inviarcene uno (vedi "Spartiti che invii per migliorare l'analisi dei PDF" di seguito). Quanto descritto di seguito in "Account, sincronizzazione e gruppi condivisi" avviene solo se scegli di eseguire l'accesso.
 
 ## Informazioni che raccogliamo e finalità d'uso
 
@@ -44,7 +44,12 @@ folino funziona senza account. Per leggere, riprodurre, modificare e annotare gl
 
    Utilizziamo queste informazioni esclusivamente per fornire queste funzioni: l'accesso, la sincronizzazione, la condivisione con i tuoi gruppi, l'applicazione di un piano di abbonamento e la gestione delle segnalazioni. I dati sono memorizzati presso il nostro fornitore di servizi cloud e non sono crittografati end-to-end, pertanto sono accessibili a noi in qualità di gestore del servizio; vi accediamo solo quando necessario per gestire il servizio, rispondere a una segnalazione o adempiere agli obblighi di legge.
 
-5. **Spartiti che invii per migliorare l'analisi dei PDF** (iPhone, iPad, Mac; solo se scegli di inviarne uno)
+5. **Agente IA** (Mac, Windows, solo se lo configuri)
+   Il pannello Agente IA ti permette di chiedere a un agente IA che già usi — Claude Code di Anthropic o Codex di OpenAI — di leggere e modificare i tuoi spartiti. Non fa nulla finché non lo configuri e, prima di usare ciascun agente per la prima volta, folino ti chiede il permesso di inviargli i tuoi dati. Quando lo usi, i tuoi messaggi, l'elenco degli spartiti nella tua libreria, il contenuto dello spartito su cui lavora il pannello e degli altri spartiti che l'agente legge (compresi quelli dei gruppi) e le pagine dei file allegati che l'agente consulta vengono inviati dal programma di quell'agente ad Anthropic o a OpenAI con il tuo account, e si applicano i termini e l'informativa sulla privacy di quella società. Nulla di tutto ciò passa per i nostri server e noi non lo riceviamo. Puoi revocare il permesso in "Settings → Agent" (Impostazioni → Agent).
+
+   Un agente IA che colleghi tu stesso a folino, per esempio da un terminale, legge lo spartito aperto. Legge gli altri spartiti della tua libreria solo finché "Allow reading other scores in the library" è attivo in "Settings → Agent" (Impostazioni → Agent); per impostazione predefinita è disattivato.
+
+6. **Spartiti che invii per migliorare l'analisi dei PDF** (iPhone, iPad, Mac; solo se scegli di inviarne uno)
    Quando folino analizza male un PDF, puoi inviarci quel PDF dal menu PDF dello spartito o dalle impostazioni, con o senza account. Non viene inviato nulla finché non hai visto cosa verrà inviato e toccato "Send" (Invia). Riceviamo il PDF, lo spartito che folino ne ha ricavato analizzandolo (se presente) e se lo hai modificato in seguito, la versione e la build dell'app, il tipo di dispositivo e la versione del suo sistema operativo, la lingua dell'app e tutto ciò che scrivi nella nota. Non viene allegata alcuna informazione sull'account, anche se hai eseguito l'accesso. Per limitare il numero di spartiti che un'installazione può inviare al giorno, insieme all'invio viene trasmesso un identificatore casuale creato solo per questa funzione; lo conserviamo solo come hash unidirezionale, in record che scadono un giorno dopo ogni invio e vengono poi eliminati automaticamente (di solito entro un altro giorno), e non è collegato al tuo account né all'identificatore del dispositivo sopra indicato. Ogni invio porta inoltre un proprio identificatore casuale, conservato insieme a ciò che invii, così che un invio ripetuto dopo una connessione persa venga riconosciuto invece di essere salvato due volte. Come per qualsiasi richiesta via internet, il tuo indirizzo IP raggiunge il nostro server: i log delle richieste del nostro fornitore cloud lo conservano per circa 30 giorni, e non viene salvato insieme a ciò che invii.
    {: #pdf-parsing-feedback}
 
@@ -65,6 +70,8 @@ Non comunichiamo dati personali a terzi, salvo nei casi descritti nella presente
 - **GitHub** — folino scarica suoni di strumenti aggiuntivi, nonché il modello che utilizza per separare una registrazione in tracce (stem), da GitHub, che riceve le informazioni standard della richiesta, come il tuo indirizzo di rete.
 
 I contenuti che aggiungi a un gruppo condiviso sono, per loro natura, condivisi con i membri di quel gruppo.
+
+Se usi l'agente IA, i dati descritti sopra in "Agente IA" vengono inviati ad Anthropic o a OpenAI con il tuo account. Non sono nostri fornitori di servizi e si applicano le loro informative sulla privacy.
 
 I tuoi dati possono essere memorizzati e trattati in paesi diversi dal tuo, tra cui il Giappone, Singapore e gli Stati Uniti.
 

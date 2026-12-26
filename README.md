@@ -13,6 +13,9 @@ Worker keep out of search.
 - **Not found**: an address with no file gets `404.html`, with a 404 (`not_found_handling` in `wrangler.jsonc`).
 - **Privacy policy**: `/privacy-policy/<locale>/` in 13 languages, Markdown in `privacy-policy/`. The App Store, Google
   Play and the app link to it, so its URLs and heading ids are published - don't rename them.
+- **Script guides**: `/scripts/stems/v1/` in English and `…/v1/<locale>/` for `ja`, `ko`, `zh-Hans` and `zh-Hant`,
+  the written contract of the scripts folino on the Mac runs for Separate into Stems. The app's "Open the Spec" button
+  and the skeleton scripts link to these URLs, so a version's address never changes. See below.
 - **Moved from harmolo.com**: the old `harmolo.com/folino/` home, FAQ and privacy-policy URLs redirect here, keeping the
   `#anchor`. Apps already shipped link to the old policy URLs, so those redirects stay for good.
 - **Shared with harmolo.com**: `assets/css/style.css`, the store badges and the locale plumbing came from
@@ -23,6 +26,28 @@ Worker keep out of search.
   them from `_data/home.yml` and those screenshots, in the fonts of folino's store screenshots - run it after changing
   either, and commit the PNGs. It needs Google Chrome and the network (the fonts come from Google Fonts), and stops
   if a font did not load rather than writing a picture in a fallback font.
+
+## Script guides
+
+Each page is `scripts/<guide>/v<N>/<locale>.html` (a thin wrapper, layout `guide`) over its text in
+`scripts/<guide>/v<N>/_src/<locale>.md`. The wrapper renders the text with `markdownify` and writes any `<...>`
+token in its prose (listed in its `escape` front matter; none at the moment, since the guides keep such tokens inside
+code spans) as entities, because Markdown would take them for HTML tags and drop them. The replacement runs over the
+whole text, so list only tokens that never appear in code.
+
+- **`en` is a copy of Folino's bundled guide**, byte for byte: `_src/en.md` is
+  `Packages/Features/Reader/Sources/Reader/Resources/script-guide-<guide>.en.md` in the Folino repo,
+  the English text folino also hands an AI (Add a Script…'s copy and the MCP). Refresh it with a plain copy, and keep
+  the text free of Liquid (`{{`, `{%`), which Jekyll would run.
+- **`ja`, `ko`, `zh-Hans` and `zh-Hant` live only here.** The app bundles English alone (owner, 2026-12-04); these are
+  the pages people read in their language. `ja` is reviewed by the owner; `ko`, `zh-Hans` and `zh-Hant` are machine
+  translations of the English page, made with the labels of folino's own string catalogs. Code blocks, file names,
+  flags, JSON keys and exit codes are identical to the English page.
+- **All five follow when the contract's guide changes**: copy `en`, bring `ja` up to date with it (and have it
+  reviewed), translate the other three again from the English text, and check that every code block still matches the
+  English page.
+- **A new contract version gets a new `v<N>/` beside the old one, which stays**: scripts already written link to the
+  old address.
 
 ## Preview locally
 

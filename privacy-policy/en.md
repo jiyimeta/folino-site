@@ -10,7 +10,7 @@ Last updated: December 26, 2026
 
 This Privacy Policy describes how folino, the sheet-music app provided by Harmolo (hereinafter referred to as “we” or “our”), handles information on iPhone, iPad, Mac, Android and Windows. Harmolo's other apps are covered by the [Harmolo Privacy Policy](https://harmolo.com/privacy-policy/en/).
 
-folino works without an account. Reading, playing, editing and annotating scores need no sign-in, and your scores stay on your device unless you sign in or choose to send one to us (see “Scores You Send to Improve PDF Parsing” below). What is described under “Account, Sync and Shared Groups” below happens only if you choose to sign in.
+folino works without an account. Reading, playing, editing and annotating scores need no sign-in, and your scores stay on your device unless you sign in, use the AI Agent, or choose to send one to us (see “Scores You Send to Improve PDF Parsing” below). What is described under “Account, Sync and Shared Groups” below happens only if you choose to sign in.
 
 ## Information We Collect and Purpose of Use
 
@@ -44,7 +44,12 @@ folino works without an account. Reading, playing, editing and annotating scores
 
    We use this information only to provide these features: signing in, syncing, sharing with your groups, applying a subscription plan, and handling reports. The data is stored with our cloud provider and is not end-to-end encrypted, so it is accessible to us as the operator of the service; we access it only when needed to operate the service, respond to a report, or comply with the law.
 
-5. **Scores You Send to Improve PDF Parsing** (iPhone, iPad, Mac; only if you choose to send one)
+5. **AI Agent** (Mac, Windows, only if you set it up)
+   The AI Agent panel lets you ask an AI agent you already use — Claude Code by Anthropic or Codex by OpenAI — to read and edit your scores. It does nothing until you set it up, and before each agent is used for the first time, folino asks for your permission to send it your data. When you use it, your messages, the list of scores in your library, the contents of the score the panel works on and of the other scores the agent reads (group scores included), and the pages of attached files the agent looks at are sent by that agent's program to Anthropic or OpenAI under your own account, and that company's terms and privacy policy apply. None of this passes through our servers, and we do not receive it. You can withdraw your permission in Settings → Agent.
+
+   An AI agent you connect to folino yourself, for example from a terminal, reads the open score. It reads other scores in your library only while “Allow reading other scores in the library” is on in Settings → Agent, which is off by default.
+
+6. **Scores You Send to Improve PDF Parsing** (iPhone, iPad, Mac; only if you choose to send one)
    When folino parses a PDF poorly, you can send that PDF to us from the score's PDF menu or settings, with or without an account. Nothing is sent until you have seen what will be sent and tap Send. We receive the PDF, the score folino parsed from it (if there is one) and whether you edited it afterwards, the app version and build, the type of device and its OS version, the app's language, and anything you write in the note. No account information is attached, even if you are signed in. To limit how many scores one installation can send per day, a random identifier created only for this feature is sent with it; we keep it only as a one-way hash, in records that expire one day after each send and are then deleted automatically (usually within a further day), and it is not linked to your account or to the device identifier above. Each send also carries a random identifier of its own, kept with what you send, so that a send repeated after a lost connection is recognized rather than stored twice. As with any request over the internet, your IP address reaches our server: our cloud provider's request logs keep it for about 30 days, and it is not stored with what you send.
    {: #pdf-parsing-feedback}
 
@@ -65,6 +70,8 @@ We do not share personal information with third parties, except as described in 
 - **GitHub** — folino downloads additional instrument sounds, and the model it uses to separate a recording into stems, from GitHub, which receives standard request information such as your network address.
 
 Content you add to a shared group is, by design, shared with that group's members.
+
+If you use the AI Agent, the data described under “AI Agent” above is sent to Anthropic or OpenAI under your own account. They are not our service providers, and their own privacy policies apply.
 
 Your data may be stored and processed in countries other than your own, including Japan, Singapore and the United States.
 

@@ -1,0 +1,18 @@
+---
+# The text is _src/ja.md (see the README); `escape` lists the <...> tokens in its prose that
+# Markdown would take for HTML tags, which this page writes as entities before rendering.
+layout: guide
+locale: ja
+kind: guide
+guide: stems/v1
+title: "ステム分離スクリプト（Mac）"
+description: "Mac版folinoでステム分離に使うスクリプトの仕様です。置き場所と名前、引数、出力、進捗、キャンセル、終了コード、PATH、テンプレートをまとめています。"
+escape: []
+permalink: /scripts/stems/v1/ja/
+---
+{%- capture guide_md -%}{%- include_relative _src/ja.md -%}{%- endcapture -%}
+{%- for token in page.escape -%}
+  {%- assign entity = token | replace: '<', '&lt;' | replace: '>', '&gt;' -%}
+  {%- assign guide_md = guide_md | replace: token, entity -%}
+{%- endfor -%}
+{{ guide_md | markdownify }}

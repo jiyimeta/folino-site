@@ -3,13 +3,19 @@
   kind when none is given. The home page is / in English - the store listings' marketing URL needs no language
   in it - and /<code>/ otherwise; the FAQ is /faq/<code>/, the privacy policy /privacy-policy/<code>/ and the
   Terms of Use /terms/<code>/ in every language, English included. The Terms exist only in `terms_locales`
-  (_data/folino.yml), so a caller outside those passes `en`.
+  (_data/folino.yml), so a caller outside those passes `en`. A script guide is /scripts/<guide>/ - `page.guide`
+  is e.g. stems/v1 - in English and /scripts/<guide>/<code>/ in the other languages.
 {%- endcomment -%}
 {%- assign locale_kind = include.kind | default: page.kind -%}
 {%- if locale_kind == 'faq' -%}
   {%- assign locale_url = '/faq/' | append: include.code | append: '/' -%}
 {%- elsif locale_kind == 'privacy' -%}
   {%- assign locale_url = '/privacy-policy/' | append: include.code | append: '/' -%}
+{%- elsif locale_kind == 'guide' -%}
+  {%- assign locale_url = '/scripts/' | append: page.guide | append: '/' -%}
+  {%- if include.code != 'en' -%}
+    {%- assign locale_url = locale_url | append: include.code | append: '/' -%}
+  {%- endif -%}
 {%- elsif locale_kind == 'terms' -%}
   {%- assign locale_url = '/terms/' | append: include.code | append: '/' -%}
 {%- elsif include.code == 'en' -%}

@@ -10,7 +10,7 @@ permalink: /privacy-policy/es/
 
 Esta Política de privacidad describe cómo folino, la aplicación de partituras proporcionada por Harmolo (en adelante, «nosotros»), gestiona la información en iPhone, iPad, Mac, Android y Windows. Las demás aplicaciones de Harmolo se rigen por la [Política de privacidad de Harmolo](https://harmolo.com/privacy-policy/es/).
 
-folino funciona sin cuenta. Leer, reproducir, editar y anotar partituras no requiere iniciar sesión, y sus partituras permanecen en su dispositivo a menos que inicie sesión o decida enviarnos alguna (consulte «Partituras que envía para mejorar el análisis de PDF» más abajo). Lo que se describe a continuación en «Cuenta, sincronización y grupos compartidos» solo ocurre si usted decide iniciar sesión.
+folino funciona sin cuenta. Leer, reproducir, editar y anotar partituras no requiere iniciar sesión, y sus partituras permanecen en su dispositivo a menos que inicie sesión, use el Agente de IA o decida enviarnos alguna (consulte «Partituras que envía para mejorar el análisis de PDF» más abajo). Lo que se describe a continuación en «Cuenta, sincronización y grupos compartidos» solo ocurre si usted decide iniciar sesión.
 
 ## Información que recopilamos y finalidad de uso
 
@@ -44,7 +44,12 @@ folino funciona sin cuenta. Leer, reproducir, editar y anotar partituras no requ
 
    Utilizamos esta información únicamente para ofrecer estas funciones: el inicio de sesión, la sincronización, el uso compartido con sus grupos, la aplicación de un plan de suscripción y la gestión de denuncias. Los datos se almacenan en nuestro proveedor de servicios en la nube y no están cifrados de extremo a extremo, por lo que son accesibles para nosotros como operador del servicio; solo accedemos a ellos cuando es necesario para operar el servicio, responder a una denuncia o cumplir la ley.
 
-5. **Partituras que envía para mejorar el análisis de PDF** (iPhone, iPad, Mac; solo si decide enviar alguna)
+5. **Agente de IA** (Mac, Windows, solo si lo configura)
+   El panel del Agente de IA le permite pedir a un agente de IA que ya utiliza —Claude Code de Anthropic o Codex de OpenAI— que lea y edite sus partituras. No hace nada hasta que usted lo configura, y antes de usar cada agente por primera vez, folino le pide permiso para enviarle sus datos. Cuando lo utiliza, sus mensajes, la lista de partituras de su biblioteca, el contenido de la partitura con la que trabaja el panel y de las demás partituras que lee el agente (incluidas las de grupos) y las páginas de los archivos adjuntos que el agente consulta son enviados por el programa de ese agente a Anthropic o a OpenAI con su propia cuenta, y se aplican las condiciones y la política de privacidad de esa empresa. Nada de esto pasa por nuestros servidores y no lo recibimos. Puede retirar su permiso en «Settings → Agent» (Ajustes → Agent).
+
+   Un agente de IA que usted mismo conecte a folino, por ejemplo desde una terminal, lee la partitura abierta. Solo lee otras partituras de su biblioteca mientras «Allow reading other scores in the library» esté activado en «Settings → Agent» (Ajustes → Agent); está desactivado de forma predeterminada.
+
+6. **Partituras que envía para mejorar el análisis de PDF** (iPhone, iPad, Mac; solo si decide enviar alguna)
    Cuando folino analiza mal un PDF, puede enviarnos ese PDF desde el menú PDF de la partitura o desde los ajustes, con o sin cuenta. No se envía nada hasta que haya visto lo que se enviará y toque «Send» (Enviar). Recibimos el PDF, la partitura que folino obtuvo al analizarlo (si la hay) y si usted la editó después, la versión y la compilación de la aplicación, el tipo de dispositivo y la versión de su sistema operativo, el idioma de la aplicación y lo que escriba en la nota. No se adjunta ninguna información de la cuenta, aunque haya iniciado sesión. Para limitar cuántas partituras puede enviar una instalación al día, se envía con ella un identificador aleatorio creado solo para esta función; lo conservamos únicamente como hash unidireccional, en registros que caducan un día después de cada envío y luego se eliminan automáticamente (normalmente en un día más), y no se vincula a su cuenta ni al identificador del dispositivo mencionado anteriormente. Cada envío lleva además un identificador aleatorio propio, que se conserva junto con lo enviado, para reconocer un envío repetido tras una conexión perdida en lugar de guardarlo dos veces. Como en cualquier solicitud por internet, su dirección IP llega a nuestro servidor: los registros de solicitudes de nuestro proveedor de nube la conservan unos 30 días, y no se guarda junto con lo que envía.
    {: #pdf-parsing-feedback}
 
@@ -65,6 +70,8 @@ No compartimos información personal con terceros, salvo en los casos descritos 
 - **GitHub** — folino descarga sonidos de instrumentos adicionales, así como el modelo que utiliza para separar una grabación en pistas (stems), desde GitHub, que recibe la información estándar de la solicitud, como su dirección de red.
 
 El contenido que añade a un grupo compartido se comparte, por su propia naturaleza, con los miembros de ese grupo.
+
+Si usa el Agente de IA, los datos descritos arriba en «Agente de IA» se envían a Anthropic o a OpenAI con su propia cuenta. No son nuestros proveedores de servicios, y se aplican sus propias políticas de privacidad.
 
 Sus datos pueden almacenarse y procesarse en países distintos del suyo, incluidos Japón, Singapur y los Estados Unidos.
 

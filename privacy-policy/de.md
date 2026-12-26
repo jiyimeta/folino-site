@@ -10,7 +10,7 @@ Zuletzt aktualisiert: 26. Dezember 2026
 
 Diese Datenschutzerklärung beschreibt, wie folino, die von Harmolo (nachfolgend „wir“ oder „uns“) bereitgestellte Noten-App, Informationen auf iPhone, iPad, Mac, Android und Windows verarbeitet. Für die anderen Apps von Harmolo gilt die [Datenschutzerklärung von Harmolo](https://harmolo.com/privacy-policy/de/).
 
-folino funktioniert ohne Konto. Das Lesen, Abspielen und Bearbeiten von Partituren sowie das Hinzufügen von Anmerkungen erfordern keine Anmeldung, und Ihre Partituren verbleiben auf Ihrem Gerät, sofern Sie sich nicht anmelden oder sich dafür entscheiden, uns eine zu senden (siehe „Partituren, die Sie zur Verbesserung der PDF-Analyse senden“ unten). Die unten unter „Konto, Synchronisierung und geteilte Gruppen“ beschriebenen Vorgänge finden nur statt, wenn Sie sich für eine Anmeldung entscheiden.
+folino funktioniert ohne Konto. Das Lesen, Abspielen und Bearbeiten von Partituren sowie das Hinzufügen von Anmerkungen erfordern keine Anmeldung, und Ihre Partituren verbleiben auf Ihrem Gerät, sofern Sie sich nicht anmelden, den KI-Agenten verwenden oder sich dafür entscheiden, uns eine zu senden (siehe „Partituren, die Sie zur Verbesserung der PDF-Analyse senden“ unten). Die unten unter „Konto, Synchronisierung und geteilte Gruppen“ beschriebenen Vorgänge finden nur statt, wenn Sie sich für eine Anmeldung entscheiden.
 
 ## Informationen, die wir erfassen, und Verwendungszweck
 
@@ -44,7 +44,12 @@ folino funktioniert ohne Konto. Das Lesen, Abspielen und Bearbeiten von Partitur
 
    Wir verwenden diese Informationen ausschließlich zur Bereitstellung dieser Funktionen: Anmeldung, Synchronisierung, Teilen mit Ihren Gruppen, Anwendung eines Abonnementplans und Bearbeitung von Meldungen. Die Daten werden bei unserem Cloud-Anbieter gespeichert und sind nicht Ende-zu-Ende-verschlüsselt, sodass sie für uns als Betreiber des Dienstes zugänglich sind; wir greifen nur darauf zu, wenn dies erforderlich ist, um den Dienst zu betreiben, auf eine Meldung zu reagieren oder gesetzliche Vorschriften einzuhalten.
 
-5. **Partituren, die Sie zur Verbesserung der PDF-Analyse senden** (iPhone, iPad, Mac; nur, wenn Sie sich dafür entscheiden, eine zu senden)
+5. **KI-Agent** (Mac, Windows, nur wenn Sie ihn einrichten)
+   Das KI-Agent-Panel lässt Sie einen KI-Agenten, den Sie bereits nutzen – Claude Code von Anthropic oder Codex von OpenAI –, Ihre Partituren lesen und bearbeiten. Es tut nichts, bis Sie es einrichten, und bevor ein Agent zum ersten Mal verwendet wird, bittet folino Sie um Erlaubnis, ihm Ihre Daten zu senden. Wenn Sie ihn verwenden, werden Ihre Nachrichten, die Liste der Partituren in Ihrer Bibliothek, der Inhalt der Partitur, mit der das Panel arbeitet, und der anderen Partituren, die der Agent liest (einschließlich Gruppenpartituren), sowie die Seiten angehängter Dateien, die sich der Agent ansieht, vom Programm dieses Agenten unter Ihrem eigenen Konto an Anthropic oder OpenAI gesendet; es gelten die Bedingungen und die Datenschutzerklärung des jeweiligen Unternehmens. Nichts davon läuft über unsere Server, und wir erhalten es nicht. Sie können Ihre Erlaubnis unter „Settings → Agent“ (Einstellungen → Agent) widerrufen.
+
+   Ein KI-Agent, den Sie selbst mit folino verbinden, zum Beispiel über ein Terminal, liest die geöffnete Partitur. Andere Partituren in Ihrer Bibliothek liest er nur, solange „Allow reading other scores in the library“ unter „Settings → Agent“ (Einstellungen → Agent) aktiviert ist; standardmäßig ist es deaktiviert.
+
+6. **Partituren, die Sie zur Verbesserung der PDF-Analyse senden** (iPhone, iPad, Mac; nur, wenn Sie sich dafür entscheiden, eine zu senden)
    Wenn folino ein PDF schlecht analysiert, können Sie dieses PDF über das PDF-Menü der Partitur oder über die Einstellungen an uns senden, mit oder ohne Konto. Es wird nichts gesendet, bevor Sie gesehen haben, was gesendet wird, und auf „Send“ (Senden) tippen. Wir erhalten das PDF, die Partitur, die folino daraus analysiert hat (falls vorhanden), und ob Sie sie anschließend bearbeitet haben, die App-Version und den Build, den Gerätetyp und seine Betriebssystemversion, die Sprache der App sowie alles, was Sie in die Notiz schreiben. Es werden keine Kontoinformationen beigefügt, auch wenn Sie angemeldet sind. Um zu begrenzen, wie viele Partituren eine Installation pro Tag senden kann, wird eine zufällige Kennung mitgesendet, die nur für diese Funktion erstellt wird; wir speichern sie nur als Einweg-Hash in Einträgen, die einen Tag nach jedem Senden ablaufen und dann automatisch gelöscht werden (meist innerhalb eines weiteren Tages), und sie wird weder mit Ihrem Konto noch mit der oben genannten Gerätekennung verknüpft. Jedes Senden trägt außerdem eine eigene zufällige Kennung, die mit dem Gesendeten gespeichert wird, damit ein nach einem Verbindungsabbruch wiederholtes Senden erkannt und nicht doppelt gespeichert wird. Wie bei jeder Anfrage über das Internet erreicht Ihre IP-Adresse unseren Server: Die Anfrageprotokolle unseres Cloud-Anbieters speichern sie etwa 30 Tage lang, mit dem Gesendeten wird sie nicht gespeichert.
    {: #pdf-parsing-feedback}
 
@@ -65,6 +70,8 @@ Wir geben personenbezogene Daten nicht an Dritte weiter, außer wie in dieser Er
 - **GitHub** – folino lädt zusätzliche Instrumentenklänge sowie das Modell, mit dem es eine Aufnahme in Einzelspuren (Stems) trennt, von GitHub herunter; GitHub erhält dabei standardmäßige Anfrageinformationen wie Ihre Netzwerkadresse.
 
 Inhalte, die Sie einer geteilten Gruppe hinzufügen, werden bestimmungsgemäß mit den Mitgliedern dieser Gruppe geteilt.
+
+Wenn Sie den KI-Agenten verwenden, werden die oben unter „KI-Agent“ beschriebenen Daten unter Ihrem eigenen Konto an Anthropic oder OpenAI gesendet. Diese sind nicht unsere Dienstleister, und es gelten ihre eigenen Datenschutzerklärungen.
 
 Ihre Daten können in anderen Ländern als Ihrem eigenen gespeichert und verarbeitet werden, darunter Japan, Singapur und die Vereinigten Staaten.
 

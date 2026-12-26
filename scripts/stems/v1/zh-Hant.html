@@ -1,0 +1,18 @@
+---
+# The text is _src/zh-Hant.md (see the README); `escape` lists the <...> tokens in its prose that
+# Markdown would take for HTML tags, which this page writes as entities before rendering.
+layout: guide
+locale: zh-Hant
+kind: guide
+guide: stems/v1
+title: "分軌分離指令碼（Mac）"
+description: "Mac 版 folino 分軌分離所用指令碼的規約：存放位置與命名、引數、輸出、進度、取消、結束代碼、PATH，以及可作為起點的範本。"
+escape: []
+permalink: /scripts/stems/v1/zh-Hant/
+---
+{%- capture guide_md -%}{%- include_relative _src/zh-Hant.md -%}{%- endcapture -%}
+{%- for token in page.escape -%}
+  {%- assign entity = token | replace: '<', '&lt;' | replace: '>', '&gt;' -%}
+  {%- assign guide_md = guide_md | replace: token, entity -%}
+{%- endfor -%}
+{{ guide_md | markdownify }}

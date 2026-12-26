@@ -10,7 +10,7 @@ Dernière mise à jour : 26 décembre 2026
 
 La présente Politique de confidentialité décrit la manière dont folino, l'application de partitions fournie par Harmolo (ci-après « nous »), traite les informations sur iPhone, iPad, Mac, Android et Windows. Les autres applications de Harmolo sont couvertes par la [Politique de confidentialité de Harmolo](https://harmolo.com/privacy-policy/fr/).
 
-folino fonctionne sans compte. La consultation, la lecture audio, la modification et l'annotation de partitions ne nécessitent aucune connexion, et vos partitions restent sur votre appareil tant que vous ne vous connectez pas ou ne choisissez pas de nous en envoyer une (voir « Partitions que vous envoyez pour améliorer l'analyse des PDF » ci-dessous). Ce qui est décrit ci-dessous sous « Compte, synchronisation et groupes partagés » n'a lieu que si vous choisissez de vous connecter.
+folino fonctionne sans compte. La consultation, la lecture audio, la modification et l'annotation de partitions ne nécessitent aucune connexion, et vos partitions restent sur votre appareil tant que vous ne vous connectez pas, n'utilisez pas l'agent IA ou ne choisissez pas de nous en envoyer une (voir « Partitions que vous envoyez pour améliorer l'analyse des PDF » ci-dessous). Ce qui est décrit ci-dessous sous « Compte, synchronisation et groupes partagés » n'a lieu que si vous choisissez de vous connecter.
 
 ## Informations que nous collectons et finalité d'utilisation
 
@@ -44,7 +44,12 @@ folino fonctionne sans compte. La consultation, la lecture audio, la modificatio
 
    Nous utilisons ces informations uniquement pour fournir ces fonctions : la connexion, la synchronisation, le partage avec vos groupes, l'application d'une formule d'abonnement et le traitement des signalements. Les données sont stockées chez notre fournisseur de cloud et ne sont pas chiffrées de bout en bout, de sorte qu'elles nous sont accessibles en tant qu'exploitant du service ; nous n'y accédons que lorsque cela est nécessaire pour exploiter le service, répondre à un signalement ou respecter la loi.
 
-5. **Partitions que vous envoyez pour améliorer l'analyse des PDF** (iPhone, iPad, Mac ; uniquement si vous choisissez d'en envoyer une)
+5. **Agent IA** (Mac, Windows, uniquement si vous le configurez)
+   Le panneau Agent IA vous permet de demander à un agent IA que vous utilisez déjà — Claude Code d'Anthropic ou Codex d'OpenAI — de lire et de modifier vos partitions. Il ne fait rien tant que vous ne l'avez pas configuré, et avant la première utilisation de chaque agent, folino vous demande l'autorisation de lui envoyer vos données. Lorsque vous l'utilisez, vos messages, la liste des partitions de votre bibliothèque, le contenu de la partition sur laquelle travaille le panneau et des autres partitions que l'agent lit (y compris celles des groupes), ainsi que les pages des fichiers joints que l'agent consulte, sont envoyés par le programme de cet agent à Anthropic ou à OpenAI avec votre propre compte, et les conditions et la politique de confidentialité de cette société s'appliquent. Rien de tout cela ne transite par nos serveurs, et nous ne le recevons pas. Vous pouvez retirer votre autorisation dans « Settings → Agent » (Réglages → Agent).
+
+   Un agent IA que vous connectez vous-même à folino, par exemple depuis un terminal, lit la partition ouverte. Il ne lit les autres partitions de votre bibliothèque que lorsque « Allow reading other scores in the library » est activé dans « Settings → Agent » (Réglages → Agent) ; cette option est désactivée par défaut.
+
+6. **Partitions que vous envoyez pour améliorer l'analyse des PDF** (iPhone, iPad, Mac ; uniquement si vous choisissez d'en envoyer une)
    Lorsque folino analyse mal un PDF, vous pouvez nous envoyer ce PDF depuis le menu PDF de la partition ou depuis les réglages, avec ou sans compte. Rien n'est envoyé tant que vous n'avez pas vu ce qui sera envoyé et touché « Send » (Envoyer). Nous recevons le PDF, la partition que folino a obtenue en l'analysant (le cas échéant) et le fait que vous l'ayez modifiée ou non par la suite, la version et le build de l'application, le type d'appareil et la version de son système d'exploitation, la langue de l'application et tout ce que vous écrivez dans la note. Aucune information de compte n'y est jointe, même si vous êtes connecté. Pour limiter le nombre de partitions qu'une installation peut envoyer par jour, un identifiant aléatoire créé uniquement pour cette fonction est envoyé avec elle ; nous ne le conservons que sous la forme d'un hachage à sens unique, dans des enregistrements qui expirent un jour après chaque envoi puis sont supprimés automatiquement (généralement dans la journée qui suit), et il n'est associé ni à votre compte ni à l'identifiant de l'appareil mentionné ci-dessus. Chaque envoi porte en outre son propre identifiant aléatoire, conservé avec ce que vous envoyez, afin qu'un envoi répété après une connexion perdue soit reconnu plutôt qu'enregistré deux fois. Comme pour toute requête sur Internet, votre adresse IP parvient à notre serveur : les journaux de requêtes de notre fournisseur cloud la conservent environ 30 jours, et elle n'est pas enregistrée avec ce que vous envoyez.
    {: #pdf-parsing-feedback}
 
@@ -65,6 +70,8 @@ Nous ne communiquons pas de renseignements personnels à des tiers, sauf dans le
 - **GitHub** — folino télécharge des sons d'instruments supplémentaires, ainsi que le modèle qu'il utilise pour séparer un enregistrement en pistes (stems), depuis GitHub, qui reçoit les informations standard de la requête, telles que votre adresse réseau.
 
 Le contenu que vous ajoutez à un groupe partagé est, par nature, partagé avec les membres de ce groupe.
+
+Si vous utilisez l'agent IA, les données décrites ci-dessus sous « Agent IA » sont envoyées à Anthropic ou à OpenAI avec votre propre compte. Ces sociétés ne sont pas nos prestataires de services, et leurs propres politiques de confidentialité s'appliquent.
 
 Vos données peuvent être stockées et traitées dans des pays autres que le vôtre, notamment au Japon, à Singapour et aux États-Unis.
 

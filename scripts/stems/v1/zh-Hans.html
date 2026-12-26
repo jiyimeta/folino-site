@@ -1,0 +1,18 @@
+---
+# The text is _src/zh-Hans.md (see the README); `escape` lists the <...> tokens in its prose that
+# Markdown would take for HTML tags, which this page writes as entities before rendering.
+layout: guide
+locale: zh-Hans
+kind: guide
+guide: stems/v1
+title: "分轨分离脚本（Mac）"
+description: "Mac 版 folino 分轨分离所用脚本的约定：存放位置与命名、参数、输出、进度、取消、退出代码、PATH，以及可作为起点的模板。"
+escape: []
+permalink: /scripts/stems/v1/zh-Hans/
+---
+{%- capture guide_md -%}{%- include_relative _src/zh-Hans.md -%}{%- endcapture -%}
+{%- for token in page.escape -%}
+  {%- assign entity = token | replace: '<', '&lt;' | replace: '>', '&gt;' -%}
+  {%- assign guide_md = guide_md | replace: token, entity -%}
+{%- endfor -%}
+{{ guide_md | markdownify }}
