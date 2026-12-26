@@ -6,7 +6,7 @@ permalink: /privacy-policy/fr/
 ---
 # Politique de confidentialité de folino
 
-Dernière mise à jour : 26 décembre 2026
+Dernière mise à jour : 27 décembre 2026
 
 La présente Politique de confidentialité décrit la manière dont folino, l'application de partitions fournie par Harmolo (ci-après « nous »), traite les informations sur iPhone, iPad, Mac, Android et Windows. Les autres applications de Harmolo sont couvertes par la [Politique de confidentialité de Harmolo](https://harmolo.com/privacy-policy/fr/).
 

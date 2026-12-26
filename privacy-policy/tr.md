@@ -6,7 +6,7 @@ permalink: /privacy-policy/tr/
 ---
 # folino Gizlilik Politikası
 
-Son güncelleme: 26 Aralık 2026
+Son güncelleme: 27 Aralık 2026
 
 Bu Gizlilik Politikası, Harmolo (bundan böyle "biz") tarafından sağlanan nota uygulaması folino'nun iPhone, iPad, Mac, Android ve Windows'ta bilgileri nasıl işlediğini açıklar. Harmolo'nun diğer uygulamaları [Harmolo Gizlilik Politikası](https://harmolo.com/privacy-policy/tr/) kapsamındadır.
 

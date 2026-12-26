@@ -6,7 +6,7 @@ permalink: /privacy-policy/zh-Hant/
 ---
 # folino 隱私政策
 
-最後更新日期: 2026年12月26日
+最後更新日期: 2026年12月27日
 
 本隱私政策說明 Harmolo（以下簡稱「我們」）所提供的樂譜應用程式 folino 在 iPhone、iPad、Mac、Android 與 Windows 上如何處理資訊。Harmolo 的其他應用程式適用 [Harmolo 隱私政策](https://harmolo.com/privacy-policy/zh-Hant/)。
 

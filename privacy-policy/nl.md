@@ -6,7 +6,7 @@ permalink: /privacy-policy/nl/
 ---
 # Privacybeleid van folino
 
-Laatst bijgewerkt: 26 december 2026
+Laatst bijgewerkt: 27 december 2026
 
 Dit Privacybeleid beschrijft hoe folino, de bladmuziekapp die door Harmolo (hierna "wij" of "ons") wordt aangeboden, informatie verwerkt op iPhone, iPad, Mac, Android en Windows. Op de andere apps van Harmolo is het [Privacybeleid van Harmolo](https://harmolo.com/privacy-policy/nl/) van toepassing.
 
