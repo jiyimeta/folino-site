@@ -6,7 +6,7 @@ permalink: /privacy-policy/pt-BR/
 ---
 # Política de Privacidade do folino
 
-Última atualização: 27 de dezembro de 2026
+Última atualização: 29 de dezembro de 2026
 
 Esta Política de Privacidade descreve como o folino, o aplicativo de partituras fornecido pela Harmolo (doravante "nós"), trata as informações no iPhone, iPad, Mac, Android e Windows. Os demais aplicativos da Harmolo são regidos pela [Política de Privacidade da Harmolo](https://harmolo.com/privacy-policy/pt-BR/).
 
@@ -33,7 +33,7 @@ O folino funciona sem conta. Ler, reproduzir, editar e anotar partituras não ex
 4. **Conta, sincronização e grupos compartilhados** (somente se você fizer login)
    Fazer login é opcional e é o que permite sincronizar sua biblioteca entre seus dispositivos e compartilhar com um grupo. Se você fizer login, coletamos o seguinte, e esses dados são vinculados à sua conta:
 
-   - **Informações da conta.** Você pode fazer login com a Apple, com o Google ou com um link de login enviado para o seu endereço de e-mail. Recebemos um identificador de conta, seu endereço de e-mail (com o recurso "Ocultar Meu E-mail" do "Iniciar Sessão com a Apple", um endereço de retransmissão) e, se o serviço de login fornecer um ou se você inserir um, seu nome. Quando você solicita um link de login, seu endereço de e-mail é enviado ao nosso servidor, que cria o link e envia o e-mail por meio do nosso provedor de envio de e-mails; mantemos hashes unidirecionais do endereço e do endereço de rede de onde veio a solicitação, com os horários das solicitações, apenas para limitar solicitações repetidas, e os excluímos automaticamente depois que passa um dia desde a última solicitação.
+   - **Informações da conta.** Você pode fazer login com a Apple, com o Google ou com um link de login enviado para o seu endereço de e-mail. Recebemos um identificador de conta, seu endereço de e-mail (com o recurso "Ocultar Meu E-mail" do "Iniciar Sessão com a Apple", um endereço de retransmissão) e, se o serviço de login fornecer um ou se você inserir um, seu nome. Quando você solicita um link de login, seu endereço de e-mail é enviado ao nosso servidor, que cria o link e envia o e-mail por meio do nosso provedor de envio de e-mails (a página em que você conecta um aplicativo de IA envia, da mesma forma, um código de 6 dígitos em vez de um link); mantemos hashes unidirecionais do endereço e do endereço de rede de onde veio a solicitação, com os horários das solicitações, apenas para limitar solicitações repetidas, e os excluímos automaticamente depois que passa um dia desde a última solicitação.
    - **Perfil.** O nome de exibição que você escolher e, se você adicionar uma, uma foto de perfil. Antes do envio, as fotos são redimensionadas e têm os metadados de localização e de câmera removidos. Seu perfil é mostrado aos membros dos grupos dos quais você participa, e outros usuários do folino que tenham feito login e conheçam seu identificador de conta podem consultá-lo.
    - **Suas partituras e anotações.** Quando a sincronização está ativada (você pode desativá-la a qualquer momento em "Settings" [Configurações]), os arquivos de partitura da sua biblioteca, os dados deles (como título, compositor, tamanho do arquivo e se estão marcados como favoritos), suas anotações, os arquivos de áudio que você anexa às partituras (com o alinhamento deles aos tempos) e um histórico das edições de notas que você faz (incluindo o dispositivo em que foram feitas) são armazenados na nuvem para que seus outros dispositivos os recebam.
    - **Melhoria do reconhecimento de partituras.** Podemos usar os arquivos de partitura sincronizados (os PDFs e a leitura que o folino faz deles) para avaliar e melhorar a precisão com que o folino lê partituras, incluindo o treinamento de modelos de aprendizado de máquina. Esse uso fica restrito ao âmbito interno da Harmolo, é tratado separadamente das informações da conta e nunca é compartilhado com terceiros. Se quiser que deixemos de fazer isso, entre em contato conosco.
@@ -49,6 +49,11 @@ O folino funciona sem conta. Ler, reproduzir, editar e anotar partituras não ex
    O painel do Agente de IA permite que você peça a um agente de IA que você já usa — o Claude Code, da Anthropic, ou o Codex, da OpenAI — para ler e editar suas partituras. Ele não faz nada até você configurá-lo e, antes de cada agente ser usado pela primeira vez, o folino pede sua permissão para enviar seus dados a ele. Quando você o usa, suas mensagens, a lista de partituras da sua biblioteca, o conteúdo da partitura em que o painel trabalha e das outras partituras que o agente lê (inclusive as de grupos) e as páginas dos arquivos anexados que o agente consulta são enviados pelo programa desse agente à Anthropic ou à OpenAI, com a sua própria conta, e os termos e a política de privacidade dessa empresa se aplicam. Nada disso passa pelos nossos servidores, e nós não o recebemos. Você pode retirar sua permissão em "Settings → Agent" (Configurações → Agent).
 
    Um agente de IA que você mesmo conecta ao folino, por exemplo a partir de um terminal, lê a partitura aberta. Ele só lê outras partituras da sua biblioteca enquanto "Allow reading other scores in the library" estiver ativado em "Settings → Agent" (Configurações → Agent); por padrão, está desativado.
+
+6. **Conexão com outros aplicativos de IA** (somente se você conectar algum)
+   Você pode conectar aplicativos de IA, como o Claude ou o Muse, à sua conta do folino. Depois de conectado, o aplicativo de IA obtém a lista das suas próprias partituras sincronizadas e, conforme suas solicitações exigirem, lê o conteúdo dessas partituras. Se você permitir a edição, ele também pode alterar e criar partituras. Esses dados passam pelo nosso servidor até a empresa que fornece o aplicativo de IA, e os termos e a política de privacidade dessa empresa se aplicam. As partituras de grupos não são enviadas.
+
+   Para manter a conexão, armazenamos o nome do aplicativo de IA, o que você permitiu que ele fizesse, quando ele foi conectado e quando foi usado pela última vez, informações de login criptografadas e os identificadores e o número das partituras que ele editou. Uma conexão termina 90 dias após o último uso ou um ano após ter sido estabelecida, e o registro dela é então excluído automaticamente. Os identificadores e o número das partituras editadas são excluídos automaticamente cerca de um mês após a última edição. Para encerrar, remova a conexão com o folino nas configurações do aplicativo de IA. Se você também quiser que o registro da conexão em nosso servidor seja excluído imediatamente, entre em contato conosco pelo e-mail abaixo.
 
 O folino não exibe anúncios. Não vendemos informações pessoais nem as usamos para rastreamento entre aplicativos ou sites de outras empresas.
 
@@ -67,6 +72,8 @@ Não compartilhamos informações pessoais com terceiros, exceto conforme descri
 O conteúdo que você adiciona a um grupo compartilhado é, por natureza, compartilhado com os membros desse grupo.
 
 Se você usar o Agente de IA, os dados descritos acima em "Agente de IA" são enviados à Anthropic ou à OpenAI com a sua própria conta. Elas não são nossos prestadores de serviços, e as próprias políticas de privacidade delas se aplicam.
+
+Se você conectar outro aplicativo de IA, os dados descritos acima em "Conexão com outros aplicativos de IA" são enviados, a seu pedido, à empresa que fornece esse aplicativo. Ela não é nossa prestadora de serviços, e a própria política de privacidade dela se aplica.
 
 Seus dados podem ser armazenados e tratados em países diferentes do seu, incluindo Japão, Singapura e Estados Unidos.
 

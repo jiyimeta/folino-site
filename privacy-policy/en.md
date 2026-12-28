@@ -6,7 +6,7 @@ permalink: /privacy-policy/en/
 ---
 # folino Privacy Policy
 
-Last updated: December 27, 2026
+Last updated: December 29, 2026
 
 This Privacy Policy describes how folino, the sheet-music app provided by Harmolo (hereinafter referred to as “we” or “our”), handles information on iPhone, iPad, Mac, Android and Windows. Harmolo's other apps are covered by the [Harmolo Privacy Policy](https://harmolo.com/privacy-policy/en/).
 
@@ -33,7 +33,7 @@ folino works without an account. Reading, playing, editing and annotating scores
 4. **Account, Sync and Shared Groups** (only if you sign in)
    Signing in is optional and is what enables syncing your library between your devices and sharing with a group. If you sign in, we collect the following, and it is linked to your account:
 
-   - **Account information.** You can sign in with Apple, with Google, or with a sign-in link sent to your e-mail address. We receive an account identifier, your e-mail address (with Sign in with Apple's “Hide My Email”, a relay address) and, if the sign-in service provides one or you enter one, your name. When you ask for a sign-in link, your e-mail address is sent to our server, which creates the link and sends the e-mail through our e-mail delivery provider; we keep one-way hashes of the address and of the network address the request came from, with the times of the requests, only to limit repeated requests, and delete them automatically once a day has passed since the last request.
+   - **Account information.** You can sign in with Apple, with Google, or with a sign-in link sent to your e-mail address. We receive an account identifier, your e-mail address (with Sign in with Apple's “Hide My Email”, a relay address) and, if the sign-in service provides one or you enter one, your name. When you ask for a sign-in link, your e-mail address is sent to our server, which creates the link and sends the e-mail through our e-mail delivery provider (the page where you connect an AI app sends a 6-digit code in the same way instead of a link); we keep one-way hashes of the address and of the network address the request came from, with the times of the requests, only to limit repeated requests, and delete them automatically once a day has passed since the last request.
    - **Profile.** The display name you choose and, if you add one, a profile photo. Photos are resized and stripped of location and camera metadata before upload. Your profile is shown to the members of groups you belong to, and other signed-in folino users who know your account identifier can look it up.
    - **Your scores and annotations.** When sync is on (you can turn it off at any time in Settings), the score files in your library, their details (such as title, composer, file size and whether they are favorites), your annotations, the audio files you attach to scores with their beat alignment, and a history of the note edits you make (including which device made them) are stored in the cloud so that your other devices receive them.
    - **Improving score recognition.** We may use synced score files (PDFs and folino’s reading of them) to evaluate and improve how accurately folino reads scores, including training machine-learning models. This use stays within Harmolo, is handled separately from account information, and is never shared with third parties. Contact us if you’d like us to stop.
@@ -49,6 +49,11 @@ folino works without an account. Reading, playing, editing and annotating scores
    The AI Agent panel lets you ask an AI agent you already use — Claude Code by Anthropic or Codex by OpenAI — to read and edit your scores. It does nothing until you set it up, and before each agent is used for the first time, folino asks for your permission to send it your data. When you use it, your messages, the list of scores in your library, the contents of the score the panel works on and of the other scores the agent reads (group scores included), and the pages of attached files the agent looks at are sent by that agent's program to Anthropic or OpenAI under your own account, and that company's terms and privacy policy apply. None of this passes through our servers, and we do not receive it. You can withdraw your permission in Settings → Agent.
 
    An AI agent you connect to folino yourself, for example from a terminal, reads the open score. It reads other scores in your library only while “Allow reading other scores in the library” is on in Settings → Agent, which is off by default.
+
+6. **Connecting other AI apps** (only if you connect one)
+   You can connect AI apps such as Claude or Muse to your folino account. Once connected, the AI app gets the list of your own synced scores and, as your requests need them, reads the contents of those scores. If you allow editing, it can also change and create scores. This data passes through our server to the company that provides the AI app, and that company's terms and privacy policy apply. Group scores are not sent.
+
+   To keep the connection, we store the AI app's name, what you allowed it to do, when it was connected and last used, encrypted sign-in information, and the identifiers and number of the scores it edited. A connection ends 90 days after its last use or one year after it was made, and its record is then deleted automatically. The identifiers and number of edited scores are deleted automatically about a month after the last edit. To stop, remove the connection to folino in the AI app's settings. If you also want the record of the connection on our server deleted right away, contact us at the e-mail address below.
 
 folino shows no ads. We do not sell personal information, and we do not use it for tracking across other companies' apps or websites.
 
@@ -67,6 +72,8 @@ We do not share personal information with third parties, except as described in 
 Content you add to a shared group is, by design, shared with that group's members.
 
 If you use the AI Agent, the data described under “AI Agent” above is sent to Anthropic or OpenAI under your own account. They are not our service providers, and their own privacy policies apply.
+
+If you connect another AI app, the data described under “Connecting other AI apps” above is sent, at your request, to the company that provides that app. It is not our service provider, and its own privacy policy applies.
 
 Your data may be stored and processed in countries other than your own, including Japan, Singapore and the United States.
 

@@ -6,7 +6,7 @@ permalink: /privacy-policy/tr/
 ---
 # folino Gizlilik Politikası
 
-Son güncelleme: 27 Aralık 2026
+Son güncelleme: 29 Aralık 2026
 
 Bu Gizlilik Politikası, Harmolo (bundan böyle "biz") tarafından sağlanan nota uygulaması folino'nun iPhone, iPad, Mac, Android ve Windows'ta bilgileri nasıl işlediğini açıklar. Harmolo'nun diğer uygulamaları [Harmolo Gizlilik Politikası](https://harmolo.com/privacy-policy/tr/) kapsamındadır.
 
@@ -33,7 +33,7 @@ folino hesap olmadan çalışır. Partisyonları görüntülemek, oynatmak, düz
 4. **Hesap, Eşzamanlama ve Paylaşılan Gruplar** (yalnızca oturum açarsanız)
    Oturum açmak isteğe bağlıdır; kitaplığınızı cihazlarınız arasında eşzamanlamayı ve bir grupla paylaşmayı mümkün kılan budur. Oturum açarsanız aşağıdaki bilgileri toplarız ve bu bilgiler hesabınızla ilişkilendirilir:
 
-   - **Hesap bilgileri.** Apple ile, Google ile veya e-posta adresinize gönderilen bir oturum açma bağlantısıyla oturum açabilirsiniz. Bir hesap tanımlayıcısı, e-posta adresinizi ("Apple ile Giriş Yap" özelliğinin "E-postamı Gizle" seçeneğini kullanırsanız bir yönlendirme adresi) ve oturum açma hizmeti sağlıyorsa veya siz giriyorsanız adınızı alırız. Bir oturum açma bağlantısı istediğinizde e-posta adresiniz sunucumuza gönderilir; sunucumuz bağlantıyı oluşturur ve e-postayı e-posta teslimat sağlayıcımız aracılığıyla gönderir. Adresin ve isteğin geldiği ağ adresinin tek yönlü özetlerini (hash) ve isteklerin zamanlarını yalnızca tekrarlanan istekleri sınırlamak amacıyla saklar, son istekten bir gün geçtiğinde otomatik olarak sileriz.
+   - **Hesap bilgileri.** Apple ile, Google ile veya e-posta adresinize gönderilen bir oturum açma bağlantısıyla oturum açabilirsiniz. Bir hesap tanımlayıcısı, e-posta adresinizi ("Apple ile Giriş Yap" özelliğinin "E-postamı Gizle" seçeneğini kullanırsanız bir yönlendirme adresi) ve oturum açma hizmeti sağlıyorsa veya siz giriyorsanız adınızı alırız. Bir oturum açma bağlantısı istediğinizde e-posta adresiniz sunucumuza gönderilir; sunucumuz bağlantıyı oluşturur ve e-postayı e-posta teslimat sağlayıcımız aracılığıyla gönderir (bir yapay zeka uygulamasını bağladığınız sayfa, aynı şekilde bağlantı yerine 6 haneli bir kod gönderir). Adresin ve isteğin geldiği ağ adresinin tek yönlü özetlerini (hash) ve isteklerin zamanlarını yalnızca tekrarlanan istekleri sınırlamak amacıyla saklar, son istekten bir gün geçtiğinde otomatik olarak sileriz.
    - **Profil.** Seçtiğiniz görünen ad ve, eklerseniz, bir profil fotoğrafı. Fotoğraflar yüklenmeden önce yeniden boyutlandırılır ve konum ile kamera meta verilerinden arındırılır. Profiliniz, üyesi olduğunuz grupların üyelerine gösterilir; hesap tanımlayıcınızı bilen ve oturum açmış diğer folino kullanıcıları da profilinizi sorgulayabilir.
    - **Partisyonlarınız ve ek açıklamalarınız.** Eşzamanlama açıkken (ayarlardan istediğiniz zaman kapatabilirsiniz), kitaplığınızdaki partisyon dosyaları, bunların ayrıntıları (başlık, besteci, dosya boyutu ve favori olup olmadıkları gibi), ek açıklamalarınız, partisyonlara eklediğiniz ses dosyaları ile bunların vuruş hizalaması ve yaptığınız nota düzenlemelerinin geçmişi (düzenlemeyi hangi cihazın yaptığı dahil), diğer cihazlarınızın bunları alabilmesi için bulutta saklanır.
    - **Partisyon tanımanın iyileştirilmesi.** Eşzamanlanan partisyon dosyalarını (PDF'ler ve folino'nun bunlardan okuduğu sonuçlar), folino'nun partisyonları ne kadar doğru okuduğunu değerlendirmek ve iyileştirmek için kullanabiliriz; buna makine öğrenimi modellerinin eğitilmesi de dahildir. Bu kullanım yalnızca Harmolo bünyesinde kalır, hesap bilgilerinden ayrı tutulur ve bu dosyalar hiçbir zaman üçüncü taraflarla paylaşılmaz. Bu kullanımı durdurmamızı isterseniz bizimle iletişime geçin.
@@ -49,6 +49,11 @@ folino hesap olmadan çalışır. Partisyonları görüntülemek, oynatmak, düz
    Yapay Zeka Ajanı paneli, zaten kullandığınız bir yapay zeka ajanından —Anthropic'in Claude Code'u veya OpenAI'ın Codex'i— partisyonlarınızı okumasını ve düzenlemesini istemenizi sağlar. Siz kurana kadar hiçbir şey yapmaz; her ajan ilk kez kullanılmadan önce folino, verilerinizi ona göndermek için izninizi ister. Ajanı kullandığınızda, mesajlarınız, kitaplığınızdaki partisyonların listesi, panelin üzerinde çalıştığı partisyonun ve ajanın okuduğu diğer partisyonların (grup partisyonları dahil) içeriği ile ajanın baktığı ekli dosyaların sayfaları, o ajanın programı tarafından kendi hesabınızla Anthropic'e veya OpenAI'a gönderilir; ilgili şirketin koşulları ve gizlilik politikası geçerlidir. Bunların hiçbiri sunucularımızdan geçmez ve biz bunları almayız. İzninizi "Settings → Agent" (Ayarlar → Agent) bölümünden geri çekebilirsiniz.
 
    folino'ya kendiniz bağladığınız bir yapay zeka ajanı, örneğin bir terminalden, açık olan partisyonu okur. Kitaplığınızdaki diğer partisyonları yalnızca "Settings → Agent" (Ayarlar → Agent) bölümünde "Allow reading other scores in the library" açık olduğu sürece okur; varsayılan olarak kapalıdır.
+
+6. **Diğer Yapay Zeka Uygulamalarını Bağlama** (yalnızca bir uygulama bağlarsanız)
+   Claude veya Muse gibi yapay zeka uygulamalarını folino hesabınıza bağlayabilirsiniz. Bağlandıktan sonra yapay zeka uygulaması, kendi eşzamanlanan partisyonlarınızın listesini alır ve istekleriniz gerektirdikçe bu partisyonların içeriğini okur. Düzenlemeye izin verirseniz partisyonları değiştirebilir ve yeni partisyonlar da oluşturabilir. Bu veriler sunucumuzdan geçerek yapay zeka uygulamasını sağlayan şirkete iletilir; bu şirketin koşulları ve gizlilik politikası geçerlidir. Grup partisyonları gönderilmez.
+
+   Bağlantıyı sürdürmek için yapay zeka uygulamasının adını, ona ne yapma izni verdiğinizi, ne zaman bağlandığını ve en son ne zaman kullanıldığını, şifrelenmiş oturum açma bilgilerini ve düzenlediği partisyonların tanımlayıcılarını ve sayısını saklarız. Bir bağlantı, son kullanımından 90 gün sonra veya kurulmasından bir yıl sonra sona erer ve kaydı bunun ardından otomatik olarak silinir. Düzenlenen partisyonların tanımlayıcıları ve sayısı, son düzenlemeden yaklaşık bir ay sonra otomatik olarak silinir. Bağlantıyı sonlandırmak için yapay zeka uygulamasının ayarlarından folino bağlantısını kaldırın. Sunucumuzdaki bağlantı kaydının da hemen silinmesini istiyorsanız aşağıdaki e-posta adresinden bizimle iletişime geçin.
 
 folino reklam göstermez. Kişisel bilgileri satmayız ve diğer şirketlerin uygulamaları veya web siteleri genelinde takip amacıyla kullanmayız.
 
@@ -67,6 +72,8 @@ Bu politikada açıklanan durumlar veya yasaların gerektirdiği durumlar dış�
 Paylaşılan bir gruba eklediğiniz içerik, tasarımı gereği o grubun üyeleriyle paylaşılır.
 
 Yapay Zeka Ajanı'nı kullanırsanız, yukarıda "Yapay Zeka Ajanı" başlığı altında açıklanan veriler kendi hesabınızla Anthropic'e veya OpenAI'a gönderilir. Bunlar bizim hizmet sağlayıcılarımız değildir ve kendi gizlilik politikaları geçerlidir.
+
+Başka bir yapay zeka uygulaması bağlarsanız, yukarıda "Diğer Yapay Zeka Uygulamalarını Bağlama" başlığı altında açıklanan veriler, isteğiniz üzerine o uygulamayı sağlayan şirkete gönderilir. Bu şirket bizim hizmet sağlayıcımız değildir ve kendi gizlilik politikası geçerlidir.
 
 Verileriniz, Japonya, Singapur ve Amerika Birleşik Devletleri dahil olmak üzere kendi ülkeniz dışındaki ülkelerde saklanabilir ve işlenebilir.
 

@@ -6,7 +6,7 @@ permalink: /privacy-policy/it/
 ---
 # Informativa sulla privacy di folino
 
-Ultimo aggiornamento: 27 dicembre 2026
+Ultimo aggiornamento: 29 dicembre 2026
 
 La presente Informativa sulla privacy descrive come folino, l'app per spartiti fornita da Harmolo (di seguito "noi"), tratta le informazioni su iPhone, iPad, Mac, Android e Windows. Le altre app di Harmolo sono disciplinate dall'[Informativa sulla privacy di Harmolo](https://harmolo.com/privacy-policy/it/).
 
@@ -33,7 +33,7 @@ folino funziona senza account. Per leggere, riprodurre, modificare e annotare gl
 4. **Account, sincronizzazione e gruppi condivisi** (solo se esegui l'accesso)
    L'accesso è facoltativo ed è ciò che consente di sincronizzare la tua libreria tra i tuoi dispositivi e di condividere con un gruppo. Se esegui l'accesso, raccogliamo quanto segue, e questi dati sono collegati al tuo account:
 
-   - **Informazioni sull'account.** Puoi accedere con Apple, con Google o con un link di accesso inviato al tuo indirizzo e-mail. Riceviamo un identificatore dell'account, il tuo indirizzo e-mail (con "Nascondi la mia email" di "Accedi con Apple", un indirizzo di inoltro) e, se il servizio di accesso lo fornisce o se lo inserisci tu, il tuo nome. Quando richiedi un link di accesso, il tuo indirizzo e-mail viene inviato al nostro server, che crea il link e invia l'e-mail tramite il nostro fornitore di servizi di invio e-mail; conserviamo hash unidirezionali dell'indirizzo e dell'indirizzo di rete da cui proviene la richiesta, insieme agli orari delle richieste, al solo scopo di limitare le richieste ripetute, e li eliminiamo automaticamente trascorso un giorno dall'ultima richiesta.
+   - **Informazioni sull'account.** Puoi accedere con Apple, con Google o con un link di accesso inviato al tuo indirizzo e-mail. Riceviamo un identificatore dell'account, il tuo indirizzo e-mail (con "Nascondi la mia email" di "Accedi con Apple", un indirizzo di inoltro) e, se il servizio di accesso lo fornisce o se lo inserisci tu, il tuo nome. Quando richiedi un link di accesso, il tuo indirizzo e-mail viene inviato al nostro server, che crea il link e invia l'e-mail tramite il nostro fornitore di servizi di invio e-mail (la pagina in cui colleghi un'app IA invia allo stesso modo un codice di 6 cifre al posto di un link); conserviamo hash unidirezionali dell'indirizzo e dell'indirizzo di rete da cui proviene la richiesta, insieme agli orari delle richieste, al solo scopo di limitare le richieste ripetute, e li eliminiamo automaticamente trascorso un giorno dall'ultima richiesta.
    - **Profilo.** Il nome visualizzato che scegli e, se ne aggiungi una, una foto del profilo. Prima del caricamento, le foto vengono ridimensionate e private dei metadati relativi alla posizione e alla fotocamera. Il tuo profilo viene mostrato ai membri dei gruppi di cui fai parte, e altri utenti di folino che hanno eseguito l'accesso e conoscono il tuo identificatore dell'account possono consultarlo.
    - **I tuoi spartiti e le tue annotazioni.** Quando la sincronizzazione è attiva (puoi disattivarla in qualsiasi momento in "Settings" [Impostazioni]), i file degli spartiti nella tua libreria, i relativi dettagli (come titolo, compositore, dimensione del file e se sono tra i preferiti), le tue annotazioni, i file audio che alleghi agli spartiti con il relativo allineamento ai battiti e una cronologia delle modifiche alle note che apporti (incluso il dispositivo con cui sono state effettuate) vengono memorizzati nel cloud affinché i tuoi altri dispositivi li ricevano.
    - **Miglioramento del riconoscimento degli spartiti.** Possiamo utilizzare i file degli spartiti sincronizzati (i PDF e la lettura che folino ne ricava) per valutare e migliorare la precisione con cui folino legge gli spartiti, incluso l'addestramento di modelli di machine learning. Questo utilizzo resta interno a Harmolo, è gestito separatamente dalle informazioni sull'account e i dati non vengono mai forniti a terzi. Se desideri che smettiamo, contattaci.
@@ -49,6 +49,11 @@ folino funziona senza account. Per leggere, riprodurre, modificare e annotare gl
    Il pannello Agente IA ti permette di chiedere a un agente IA che già usi — Claude Code di Anthropic o Codex di OpenAI — di leggere e modificare i tuoi spartiti. Non fa nulla finché non lo configuri e, prima di usare ciascun agente per la prima volta, folino ti chiede il permesso di inviargli i tuoi dati. Quando lo usi, i tuoi messaggi, l'elenco degli spartiti nella tua libreria, il contenuto dello spartito su cui lavora il pannello e degli altri spartiti che l'agente legge (compresi quelli dei gruppi) e le pagine dei file allegati che l'agente consulta vengono inviati dal programma di quell'agente ad Anthropic o a OpenAI con il tuo account, e si applicano i termini e l'informativa sulla privacy di quella società. Nulla di tutto ciò passa per i nostri server e noi non lo riceviamo. Puoi revocare il permesso in "Settings → Agent" (Impostazioni → Agent).
 
    Un agente IA che colleghi tu stesso a folino, per esempio da un terminale, legge lo spartito aperto. Legge gli altri spartiti della tua libreria solo finché "Allow reading other scores in the library" è attivo in "Settings → Agent" (Impostazioni → Agent); per impostazione predefinita è disattivato.
+
+6. **Collegamento di altre app IA** (solo se ne colleghi una)
+   Puoi collegare app IA come Claude o Muse al tuo account folino. Una volta collegata, l'app IA ottiene l'elenco dei tuoi spartiti sincronizzati personali e, quando le tue richieste lo rendono necessario, legge il contenuto di tali spartiti. Se consenti la modifica, può anche modificare e creare spartiti. Questi dati passano per il nostro server e raggiungono la società che fornisce l'app IA, e si applicano i termini e l'informativa sulla privacy di quella società. Gli spartiti dei gruppi non vengono inviati.
+
+   Per mantenere il collegamento, conserviamo il nome dell'app IA, ciò che le hai consentito di fare, quando è stata collegata e quando è stata utilizzata l'ultima volta, informazioni di accesso crittografate, nonché gli identificatori e il numero degli spartiti che ha modificato. Un collegamento termina 90 giorni dopo l'ultimo utilizzo o un anno dopo la sua creazione, e la relativa registrazione viene quindi eliminata automaticamente. Gli identificatori e il numero degli spartiti modificati vengono eliminati automaticamente circa un mese dopo l'ultima modifica. Per interrompere l'uso, rimuovi il collegamento a folino nelle impostazioni dell'app IA. Se desideri che anche la registrazione del collegamento sul nostro server venga eliminata subito, contattaci all'indirizzo e-mail indicato di seguito.
 
 folino non mostra annunci pubblicitari. Non vendiamo dati personali e non li utilizziamo per il tracciamento tra app o siti web di altre aziende.
 
@@ -67,6 +72,8 @@ Non comunichiamo dati personali a terzi, salvo nei casi descritti nella presente
 I contenuti che aggiungi a un gruppo condiviso sono, per loro natura, condivisi con i membri di quel gruppo.
 
 Se usi l'agente IA, i dati descritti sopra in "Agente IA" vengono inviati ad Anthropic o a OpenAI con il tuo account. Non sono nostri fornitori di servizi e si applicano le loro informative sulla privacy.
+
+Se colleghi un'altra app IA, i dati descritti sopra in "Collegamento di altre app IA" vengono inviati, su tua richiesta, alla società che fornisce tale app. Non è un nostro fornitore di servizi e si applica la sua informativa sulla privacy.
 
 I tuoi dati possono essere memorizzati e trattati in paesi diversi dal tuo, tra cui il Giappone, Singapore e gli Stati Uniti.
 

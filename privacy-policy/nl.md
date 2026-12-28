@@ -6,7 +6,7 @@ permalink: /privacy-policy/nl/
 ---
 # Privacybeleid van folino
 
-Laatst bijgewerkt: 27 december 2026
+Laatst bijgewerkt: 29 december 2026
 
 Dit Privacybeleid beschrijft hoe folino, de bladmuziekapp die door Harmolo (hierna "wij" of "ons") wordt aangeboden, informatie verwerkt op iPhone, iPad, Mac, Android en Windows. Op de andere apps van Harmolo is het [Privacybeleid van Harmolo](https://harmolo.com/privacy-policy/nl/) van toepassing.
 
@@ -33,7 +33,7 @@ folino werkt zonder account. Voor het lezen, afspelen, bewerken en annoteren van
 4. **Account, synchronisatie en gedeelde groepen** (alleen als je inlogt)
    Inloggen is optioneel en maakt het mogelijk je bibliotheek tussen je apparaten te synchroniseren en met een groep te delen. Als je inlogt, verzamelen wij het volgende, en dit wordt aan je account gekoppeld:
 
-   - **Accountgegevens.** Je kunt inloggen met Apple, met Google of met een inloglink die naar je e-mailadres wordt gestuurd. Wij ontvangen een account-ID, je e-mailadres (bij "Verberg mijn e-mailadres" van "Log in met Apple" een doorstuuradres) en, als de inlogdienst er een verstrekt of je er zelf een invoert, je naam. Wanneer je een inloglink aanvraagt, wordt je e-mailadres naar onze server gestuurd, die de link aanmaakt en de e-mail verstuurt via onze e-mailbezorgdienst; wij bewaren eenrichtingshashes van het adres en van het netwerkadres waar de aanvraag vandaan kwam, met de tijdstippen van de aanvragen, uitsluitend om herhaalde aanvragen te beperken, en verwijderen ze automatisch zodra er sinds de laatste aanvraag een dag is verstreken.
+   - **Accountgegevens.** Je kunt inloggen met Apple, met Google of met een inloglink die naar je e-mailadres wordt gestuurd. Wij ontvangen een account-ID, je e-mailadres (bij "Verberg mijn e-mailadres" van "Log in met Apple" een doorstuuradres) en, als de inlogdienst er een verstrekt of je er zelf een invoert, je naam. Wanneer je een inloglink aanvraagt, wordt je e-mailadres naar onze server gestuurd, die de link aanmaakt en de e-mail verstuurt via onze e-mailbezorgdienst (de pagina waarop je een AI-app verbindt, verstuurt op dezelfde manier een 6-cijferige code in plaats van een link); wij bewaren eenrichtingshashes van het adres en van het netwerkadres waar de aanvraag vandaan kwam, met de tijdstippen van de aanvragen, uitsluitend om herhaalde aanvragen te beperken, en verwijderen ze automatisch zodra er sinds de laatste aanvraag een dag is verstreken.
    - **Profiel.** De weergavenaam die je kiest en, als je er een toevoegt, een profielfoto. Foto's worden vóór het uploaden verkleind en ontdaan van locatie- en camerametadata. Je profiel wordt getoond aan de leden van de groepen waartoe je behoort, en andere ingelogde gebruikers van folino die je account-ID kennen, kunnen het opvragen.
    - **Je partituren en annotaties.** Wanneer synchronisatie is ingeschakeld (je kunt synchronisatie op elk moment uitschakelen in "Settings" [Instellingen]), worden de partituurbestanden in je bibliotheek, de bijbehorende gegevens (zoals titel, componist, bestandsgrootte en of ze als favoriet zijn gemarkeerd), je annotaties, de audiobestanden die je aan partituren koppelt (met hun uitlijning op de tellen) en een geschiedenis van de nootbewerkingen die je uitvoert (inclusief het apparaat waarop ze zijn uitgevoerd) in de cloud opgeslagen, zodat je andere apparaten ze ontvangen.
    - **Verbeteren van de partituurherkenning.** Wij kunnen gesynchroniseerde partituurbestanden (pdf's en wat folino daaruit heeft gelezen) gebruiken om te beoordelen en te verbeteren hoe nauwkeurig folino partituren leest, inclusief het trainen van machinelearningmodellen. Dit gebruik blijft intern bij Harmolo, staat los van je accountgegevens en de gegevens worden nooit aan derden verstrekt. Neem contact met ons op als je wilt dat wij hiermee stoppen.
@@ -49,6 +49,11 @@ folino werkt zonder account. Voor het lezen, afspelen, bewerken en annoteren van
    Met het AI-agentpaneel kun je een AI-agent die je al gebruikt — Claude Code van Anthropic of Codex van OpenAI — je partituren laten lezen en bewerken. Het doet niets totdat je het instelt, en voordat een agent voor het eerst wordt gebruikt, vraagt folino je om toestemming om je gegevens naar die agent te sturen. Wanneer je de agent gebruikt, worden je berichten, de lijst met partituren in je bibliotheek, de inhoud van de partituur waarmee het paneel werkt en van de andere partituren die de agent leest (ook groepspartituren), en de pagina's van bijgevoegde bestanden die de agent bekijkt, door het programma van die agent onder je eigen account naar Anthropic of OpenAI gestuurd; de voorwaarden en het privacybeleid van dat bedrijf zijn van toepassing. Niets hiervan loopt via onze servers, en wij ontvangen het niet. Je kunt je toestemming intrekken in "Settings → Agent" (Instellingen → Agent).
 
    Een AI-agent die je zelf met folino verbindt, bijvoorbeeld vanuit een terminal, leest de geopende partituur. Andere partituren in je bibliotheek leest die alleen zolang "Allow reading other scores in the library" is ingeschakeld in "Settings → Agent" (Instellingen → Agent); dit staat standaard uit.
+
+6. **Andere AI-apps verbinden** (alleen als je er een verbindt)
+   Je kunt AI-apps zoals Claude of Muse met je folino-account verbinden. Zodra de AI-app is verbonden, krijgt die de lijst met je eigen gesynchroniseerde partituren en leest die, voor zover je verzoeken dat vereisen, de inhoud van die partituren. Als je bewerken toestaat, kan de AI-app ook partituren wijzigen en maken. Deze gegevens gaan via onze server naar het bedrijf dat de AI-app aanbiedt; de voorwaarden en het privacybeleid van dat bedrijf zijn van toepassing. Groepspartituren worden niet verstuurd.
+
+   Om de verbinding in stand te houden, bewaren wij de naam van de AI-app, wat je de app hebt toegestaan, wanneer de app is verbonden en voor het laatst is gebruikt, versleutelde inloggegevens, en de ID's en het aantal van de partituren die de app heeft bewerkt. Een verbinding eindigt 90 dagen na het laatste gebruik of één jaar nadat ze tot stand is gebracht, en het record ervan wordt dan automatisch verwijderd. De ID's en het aantal van de bewerkte partituren worden ongeveer een maand na de laatste bewerking automatisch verwijderd. Om te stoppen, verwijder je de verbinding met folino in de instellingen van de AI-app. Als je wilt dat ook het record van de verbinding op onze server meteen wordt verwijderd, neem dan contact met ons op via het onderstaande e-mailadres.
 
 folino toont geen advertenties. Wij verkopen geen persoonsgegevens en gebruiken ze niet voor tracking via apps of websites van andere bedrijven.
 
@@ -67,6 +72,8 @@ Wij verstrekken geen persoonsgegevens aan derden, behalve zoals beschreven in di
 Inhoud die je aan een gedeelde groep toevoegt, wordt uit de aard der zaak gedeeld met de leden van die groep.
 
 Als je de AI-agent gebruikt, worden de gegevens die hierboven onder "AI-agent" zijn beschreven onder je eigen account naar Anthropic of OpenAI gestuurd. Zij zijn niet onze dienstverleners, en hun eigen privacybeleid is van toepassing.
+
+Als je een andere AI-app verbindt, worden de gegevens die hierboven onder "Andere AI-apps verbinden" zijn beschreven op jouw verzoek naar het bedrijf gestuurd dat die app aanbiedt. Dat bedrijf is niet onze dienstverlener, en zijn eigen privacybeleid is van toepassing.
 
 Je gegevens kunnen worden opgeslagen en verwerkt in andere landen dan je eigen land, waaronder Japan, Singapore en de Verenigde Staten.
 
