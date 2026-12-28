@@ -83,7 +83,7 @@ AI App可以使用的工具。如果您仅允许读取，则无法使用标有�
 - `write_notes`, `run_command`, `edit_pattern`（编辑）：写入和更改音符与记号。
 - `set_signature`（编辑）：更改调号、拍号或速度。
 - `write_text`（编辑）：写入歌词、和弦记号和文本。
-- `edit_parts`（编辑）：添加、重命名或移调声部。删除声部和调整顺序需在folino中进行。
+- `edit_parts`（编辑）：添加或重命名声部，或设置其移调。删除声部和调整顺序需在folino中进行。
 - `undo_last_edit`（编辑）：撤销上一次编辑。
 
 没有任何工具可以删除或共享乐谱，也不能进行购买。

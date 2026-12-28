@@ -83,7 +83,7 @@ What the AI app can call. Those marked “Edit” are refused when you allowed r
 - `write_notes`, `run_command`, `edit_pattern` (Edit): write and change notes and markings.
 - `set_signature` (Edit): changes the key, the meter or the tempo.
 - `write_text` (Edit): writes lyrics, chord symbols and text.
-- `edit_parts` (Edit): adds, renames or transposes a part. Parts are removed and reordered in folino.
+- `edit_parts` (Edit): adds or renames a part, or sets its transposition. Parts are removed and reordered in folino.
 - `undo_last_edit` (Edit): takes back the last edit.
 
 Nothing here can delete a score, share one, or buy anything.
