@@ -6,7 +6,7 @@ permalink: /privacy-policy/es/
 ---
 # Política de privacidad de folino
 
-Última actualización: 29 de diciembre de 2026
+Última actualización: 30 de diciembre de 2026
 
 Esta Política de privacidad describe cómo folino, la aplicación de partituras proporcionada por Harmolo (en adelante, «nosotros»), gestiona la información en iPhone, iPad, Mac, Android y Windows. Las demás aplicaciones de Harmolo se rigen por la [Política de privacidad de Harmolo](https://harmolo.com/privacy-policy/es/).
 
@@ -47,6 +47,8 @@ folino funciona sin cuenta. Leer, reproducir, editar y anotar partituras no requ
 
 5. **Agente de IA** (Mac, Windows, solo si lo configura)
    El panel del Agente de IA le permite pedir a un agente de IA que ya utiliza —Claude Code de Anthropic o Codex de OpenAI— que lea y edite sus partituras. No hace nada hasta que usted lo configura, y antes de usar cada agente por primera vez, folino le pide permiso para enviarle sus datos. Cuando lo utiliza, sus mensajes, la lista de partituras de su biblioteca, el contenido de la partitura con la que trabaja el panel y de las demás partituras que lee el agente (incluidas las de grupos) y las páginas de los archivos adjuntos que el agente consulta son enviados por el programa de ese agente a Anthropic o a OpenAI con su propia cuenta, y se aplican las condiciones y la política de privacidad de esa empresa. Nada de esto pasa por nuestros servidores y no lo recibimos. Puede retirar su permiso en «Settings → Agent» (Ajustes → Agent).
+
+   El agente también puede buscar en la web y abrir páginas web para responderle. Lo que busca se envía a Anthropic o a OpenAI. Cuando Claude Code abre una página web, el sitio web recibe la información habitual de una solicitud, como su dirección de red, y el contenido de la página se envía a Anthropic.
 
    Un agente de IA que usted mismo conecte a folino, por ejemplo desde una terminal, lee la partitura abierta. Solo lee otras partituras de su biblioteca mientras «Allow reading other scores in the library» esté activado en «Settings → Agent» (Ajustes → Agent); está desactivado de forma predeterminada.
 

@@ -6,7 +6,7 @@ permalink: /privacy-policy/pt-BR/
 ---
 # Política de Privacidade do folino
 
-Última atualização: 29 de dezembro de 2026
+Última atualização: 30 de dezembro de 2026
 
 Esta Política de Privacidade descreve como o folino, o aplicativo de partituras fornecido pela Harmolo (doravante "nós"), trata as informações no iPhone, iPad, Mac, Android e Windows. Os demais aplicativos da Harmolo são regidos pela [Política de Privacidade da Harmolo](https://harmolo.com/privacy-policy/pt-BR/).
 
@@ -47,6 +47,8 @@ O folino funciona sem conta. Ler, reproduzir, editar e anotar partituras não ex
 
 5. **Agente de IA** (Mac, Windows, somente se você o configurar)
    O painel do Agente de IA permite que você peça a um agente de IA que você já usa — o Claude Code, da Anthropic, ou o Codex, da OpenAI — para ler e editar suas partituras. Ele não faz nada até você configurá-lo e, antes de cada agente ser usado pela primeira vez, o folino pede sua permissão para enviar seus dados a ele. Quando você o usa, suas mensagens, a lista de partituras da sua biblioteca, o conteúdo da partitura em que o painel trabalha e das outras partituras que o agente lê (inclusive as de grupos) e as páginas dos arquivos anexados que o agente consulta são enviados pelo programa desse agente à Anthropic ou à OpenAI, com a sua própria conta, e os termos e a política de privacidade dessa empresa se aplicam. Nada disso passa pelos nossos servidores, e nós não o recebemos. Você pode retirar sua permissão em "Settings → Agent" (Configurações → Agent).
+
+   O agente também pode pesquisar na web e abrir páginas da web para responder a você. O que ele pesquisa é enviado à Anthropic ou à OpenAI. Quando o Claude Code abre uma página da web, o site recebe as informações comuns de uma solicitação, como o seu endereço de rede, e o conteúdo da página é enviado à Anthropic.
 
    Um agente de IA que você mesmo conecta ao folino, por exemplo a partir de um terminal, lê a partitura aberta. Ele só lê outras partituras da sua biblioteca enquanto "Allow reading other scores in the library" estiver ativado em "Settings → Agent" (Configurações → Agent); por padrão, está desativado.
 

@@ -6,7 +6,7 @@ permalink: /privacy-policy/it/
 ---
 # Informativa sulla privacy di folino
 
-Ultimo aggiornamento: 29 dicembre 2026
+Ultimo aggiornamento: 30 dicembre 2026
 
 La presente Informativa sulla privacy descrive come folino, l'app per spartiti fornita da Harmolo (di seguito "noi"), tratta le informazioni su iPhone, iPad, Mac, Android e Windows. Le altre app di Harmolo sono disciplinate dall'[Informativa sulla privacy di Harmolo](https://harmolo.com/privacy-policy/it/).
 
@@ -47,6 +47,8 @@ folino funziona senza account. Per leggere, riprodurre, modificare e annotare gl
 
 5. **Agente IA** (Mac, Windows, solo se lo configuri)
    Il pannello Agente IA ti permette di chiedere a un agente IA che già usi — Claude Code di Anthropic o Codex di OpenAI — di leggere e modificare i tuoi spartiti. Non fa nulla finché non lo configuri e, prima di usare ciascun agente per la prima volta, folino ti chiede il permesso di inviargli i tuoi dati. Quando lo usi, i tuoi messaggi, l'elenco degli spartiti nella tua libreria, il contenuto dello spartito su cui lavora il pannello e degli altri spartiti che l'agente legge (compresi quelli dei gruppi) e le pagine dei file allegati che l'agente consulta vengono inviati dal programma di quell'agente ad Anthropic o a OpenAI con il tuo account, e si applicano i termini e l'informativa sulla privacy di quella società. Nulla di tutto ciò passa per i nostri server e noi non lo riceviamo. Puoi revocare il permesso in "Settings → Agent" (Impostazioni → Agent).
+
+   L'agente può anche cercare sul web e aprire pagine web per risponderti. Ciò che cerca viene inviato ad Anthropic o a OpenAI. Quando Claude Code apre una pagina web, il sito riceve le normali informazioni di una richiesta, come il tuo indirizzo di rete, e il contenuto della pagina viene inviato ad Anthropic.
 
    Un agente IA che colleghi tu stesso a folino, per esempio da un terminale, legge lo spartito aperto. Legge gli altri spartiti della tua libreria solo finché "Allow reading other scores in the library" è attivo in "Settings → Agent" (Impostazioni → Agent); per impostazione predefinita è disattivato.
 

@@ -6,7 +6,7 @@ permalink: /privacy-policy/fr/
 ---
 # Politique de confidentialité de folino
 
-Dernière mise à jour : 29 décembre 2026
+Dernière mise à jour : 30 décembre 2026
 
 La présente Politique de confidentialité décrit la manière dont folino, l'application de partitions fournie par Harmolo (ci-après « nous »), traite les informations sur iPhone, iPad, Mac, Android et Windows. Les autres applications de Harmolo sont couvertes par la [Politique de confidentialité de Harmolo](https://harmolo.com/privacy-policy/fr/).
 
@@ -47,6 +47,8 @@ folino fonctionne sans compte. La consultation, la lecture audio, la modificatio
 
 5. **Agent IA** (Mac, Windows, uniquement si vous le configurez)
    Le panneau Agent IA vous permet de demander à un agent IA que vous utilisez déjà — Claude Code d'Anthropic ou Codex d'OpenAI — de lire et de modifier vos partitions. Il ne fait rien tant que vous ne l'avez pas configuré, et avant la première utilisation de chaque agent, folino vous demande l'autorisation de lui envoyer vos données. Lorsque vous l'utilisez, vos messages, la liste des partitions de votre bibliothèque, le contenu de la partition sur laquelle travaille le panneau et des autres partitions que l'agent lit (y compris celles des groupes), ainsi que les pages des fichiers joints que l'agent consulte, sont envoyés par le programme de cet agent à Anthropic ou à OpenAI avec votre propre compte, et les conditions et la politique de confidentialité de cette société s'appliquent. Rien de tout cela ne transite par nos serveurs, et nous ne le recevons pas. Vous pouvez retirer votre autorisation dans « Settings → Agent » (Réglages → Agent).
+
+   L'agent peut aussi faire des recherches sur le Web et ouvrir des pages web pour vous répondre. Ce qu'il recherche est envoyé à Anthropic ou à OpenAI. Lorsque Claude Code ouvre une page web, le site reçoit les informations habituelles d'une requête, comme votre adresse réseau, et le contenu de la page est envoyé à Anthropic.
 
    Un agent IA que vous connectez vous-même à folino, par exemple depuis un terminal, lit la partition ouverte. Il ne lit les autres partitions de votre bibliothèque que lorsque « Allow reading other scores in the library » est activé dans « Settings → Agent » (Réglages → Agent) ; cette option est désactivée par défaut.
 

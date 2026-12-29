@@ -6,7 +6,7 @@ permalink: /privacy-policy/nl/
 ---
 # Privacybeleid van folino
 
-Laatst bijgewerkt: 29 december 2026
+Laatst bijgewerkt: 30 december 2026
 
 Dit Privacybeleid beschrijft hoe folino, de bladmuziekapp die door Harmolo (hierna "wij" of "ons") wordt aangeboden, informatie verwerkt op iPhone, iPad, Mac, Android en Windows. Op de andere apps van Harmolo is het [Privacybeleid van Harmolo](https://harmolo.com/privacy-policy/nl/) van toepassing.
 
@@ -47,6 +47,8 @@ folino werkt zonder account. Voor het lezen, afspelen, bewerken en annoteren van
 
 5. **AI-agent** (Mac, Windows, alleen als je die instelt)
    Met het AI-agentpaneel kun je een AI-agent die je al gebruikt — Claude Code van Anthropic of Codex van OpenAI — je partituren laten lezen en bewerken. Het doet niets totdat je het instelt, en voordat een agent voor het eerst wordt gebruikt, vraagt folino je om toestemming om je gegevens naar die agent te sturen. Wanneer je de agent gebruikt, worden je berichten, de lijst met partituren in je bibliotheek, de inhoud van de partituur waarmee het paneel werkt en van de andere partituren die de agent leest (ook groepspartituren), en de pagina's van bijgevoegde bestanden die de agent bekijkt, door het programma van die agent onder je eigen account naar Anthropic of OpenAI gestuurd; de voorwaarden en het privacybeleid van dat bedrijf zijn van toepassing. Niets hiervan loopt via onze servers, en wij ontvangen het niet. Je kunt je toestemming intrekken in "Settings → Agent" (Instellingen → Agent).
+
+   De agent kan ook op het web zoeken en webpagina's openen om je te antwoorden. Waarnaar hij zoekt, wordt naar Anthropic of OpenAI gestuurd. Wanneer Claude Code een webpagina opent, ontvangt de website de gebruikelijke verzoekgegevens, zoals je netwerkadres, en wordt de inhoud van de pagina naar Anthropic gestuurd.
 
    Een AI-agent die je zelf met folino verbindt, bijvoorbeeld vanuit een terminal, leest de geopende partituur. Andere partituren in je bibliotheek leest die alleen zolang "Allow reading other scores in the library" is ingeschakeld in "Settings → Agent" (Instellingen → Agent); dit staat standaard uit.
 

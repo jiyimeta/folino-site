@@ -6,7 +6,7 @@ permalink: /privacy-policy/de/
 ---
 # folino Datenschutzerklärung
 
-Zuletzt aktualisiert: 29. Dezember 2026
+Zuletzt aktualisiert: 30. Dezember 2026
 
 Diese Datenschutzerklärung beschreibt, wie folino, die von Harmolo (nachfolgend „wir“ oder „uns“) bereitgestellte Noten-App, Informationen auf iPhone, iPad, Mac, Android und Windows verarbeitet. Für die anderen Apps von Harmolo gilt die [Datenschutzerklärung von Harmolo](https://harmolo.com/privacy-policy/de/).
 
@@ -47,6 +47,8 @@ folino funktioniert ohne Konto. Das Lesen, Abspielen und Bearbeiten von Partitur
 
 5. **KI-Agent** (Mac, Windows, nur wenn Sie ihn einrichten)
    Das KI-Agent-Panel lässt Sie einen KI-Agenten, den Sie bereits nutzen – Claude Code von Anthropic oder Codex von OpenAI –, Ihre Partituren lesen und bearbeiten. Es tut nichts, bis Sie es einrichten, und bevor ein Agent zum ersten Mal verwendet wird, bittet folino Sie um Erlaubnis, ihm Ihre Daten zu senden. Wenn Sie ihn verwenden, werden Ihre Nachrichten, die Liste der Partituren in Ihrer Bibliothek, der Inhalt der Partitur, mit der das Panel arbeitet, und der anderen Partituren, die der Agent liest (einschließlich Gruppenpartituren), sowie die Seiten angehängter Dateien, die sich der Agent ansieht, vom Programm dieses Agenten unter Ihrem eigenen Konto an Anthropic oder OpenAI gesendet; es gelten die Bedingungen und die Datenschutzerklärung des jeweiligen Unternehmens. Nichts davon läuft über unsere Server, und wir erhalten es nicht. Sie können Ihre Erlaubnis unter „Settings → Agent“ (Einstellungen → Agent) widerrufen.
+
+   Der Agent kann außerdem im Web suchen und Webseiten öffnen, um Ihnen zu antworten. Wonach er sucht, wird an Anthropic oder OpenAI gesendet. Wenn Claude Code eine Webseite öffnet, erhält die Website übliche Anfrageinformationen wie Ihre Netzwerkadresse, und der Inhalt der Seite wird an Anthropic gesendet.
 
    Ein KI-Agent, den Sie selbst mit folino verbinden, zum Beispiel über ein Terminal, liest die geöffnete Partitur. Andere Partituren in Ihrer Bibliothek liest er nur, solange „Allow reading other scores in the library“ unter „Settings → Agent“ (Einstellungen → Agent) aktiviert ist; standardmäßig ist es deaktiviert.
 

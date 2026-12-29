@@ -6,7 +6,7 @@ permalink: /privacy-policy/en/
 ---
 # folino Privacy Policy
 
-Last updated: December 29, 2026
+Last updated: December 30, 2026
 
 This Privacy Policy describes how folino, the sheet-music app provided by Harmolo (hereinafter referred to as “we” or “our”), handles information on iPhone, iPad, Mac, Android and Windows. Harmolo's other apps are covered by the [Harmolo Privacy Policy](https://harmolo.com/privacy-policy/en/).
 
@@ -47,6 +47,8 @@ folino works without an account. Reading, playing, editing and annotating scores
 
 5. **AI Agent** (Mac, Windows, only if you set it up)
    The AI Agent panel lets you ask an AI agent you already use — Claude Code by Anthropic or Codex by OpenAI — to read and edit your scores. It does nothing until you set it up, and before each agent is used for the first time, folino asks for your permission to send it your data. When you use it, your messages, the list of scores in your library, the contents of the score the panel works on and of the other scores the agent reads (group scores included), and the pages of attached files the agent looks at are sent by that agent's program to Anthropic or OpenAI under your own account, and that company's terms and privacy policy apply. None of this passes through our servers, and we do not receive it. You can withdraw your permission in Settings → Agent.
+
+   The agent may also search the web and open web pages to answer you. What it searches for is sent to Anthropic or OpenAI. When Claude Code opens a web page, the website receives standard request information such as your network address, and the page's contents are sent to Anthropic.
 
    An AI agent you connect to folino yourself, for example from a terminal, reads the open score. It reads other scores in your library only while “Allow reading other scores in the library” is on in Settings → Agent, which is off by default.
 

@@ -6,7 +6,7 @@ permalink: /privacy-policy/zh-Hans/
 ---
 # folino 隐私政策
 
-最后更新日期: 2026年12月29日
+最后更新日期: 2026年12月30日
 
 本隐私政策说明 Harmolo（以下简称“我们”）所提供的乐谱应用 folino 在 iPhone、iPad、Mac、Android 和 Windows 上如何处理信息。Harmolo 的其他应用适用 [Harmolo 隐私政策](https://harmolo.com/privacy-policy/zh-Hans/)。
 
@@ -47,6 +47,8 @@ folino 无需账户即可使用。阅读、播放、编辑乐谱以及添加批�
 
 5. **AI 代理**（Mac、Windows，仅在您设置后）
    AI 代理面板可让您请已在使用的 AI 代理（Anthropic 的 Claude Code 或 OpenAI 的 Codex）读取和编辑您的乐谱。在您设置之前，它不会执行任何操作；每个代理在首次使用前，folino 都会征求您的许可，询问是否向其发送您的数据。使用时，您输入的消息、资料库中的乐谱列表、面板所处理的乐谱及代理所读取的其他乐谱（包括群组乐谱）的内容，以及代理所查看的附件页面，会由该代理的程序通过您自己的账户发送给 Anthropic 或 OpenAI，并适用该公司的条款和隐私政策。这些内容均不会经过我们的服务器，我们也不会收到。您可在 设置 → AI 代理 中撤回许可。
+
+   为了回答您，代理还可能会搜索网页、打开网页。搜索的内容会发送给 Anthropic 或 OpenAI。Claude Code 打开网页时，该网站会收到您的网络地址等标准请求信息，网页的内容会发送给 Anthropic。
 
    您自己（例如通过终端）连接到 folino 的 AI 代理会读取打开的乐谱。仅当 设置 → AI 代理 中的“允许读取资料库中的其他乐谱”处于开启状态时，它才会读取资料库中的其他乐谱，默认为关闭。
 

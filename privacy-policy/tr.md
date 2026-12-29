@@ -6,7 +6,7 @@ permalink: /privacy-policy/tr/
 ---
 # folino Gizlilik Politikası
 
-Son güncelleme: 29 Aralık 2026
+Son güncelleme: 30 Aralık 2026
 
 Bu Gizlilik Politikası, Harmolo (bundan böyle "biz") tarafından sağlanan nota uygulaması folino'nun iPhone, iPad, Mac, Android ve Windows'ta bilgileri nasıl işlediğini açıklar. Harmolo'nun diğer uygulamaları [Harmolo Gizlilik Politikası](https://harmolo.com/privacy-policy/tr/) kapsamındadır.
 
@@ -47,6 +47,8 @@ folino hesap olmadan çalışır. Partisyonları görüntülemek, oynatmak, düz
 
 5. **Yapay Zeka Ajanı** (Mac, Windows, yalnızca kurarsanız)
    Yapay Zeka Ajanı paneli, zaten kullandığınız bir yapay zeka ajanından —Anthropic'in Claude Code'u veya OpenAI'ın Codex'i— partisyonlarınızı okumasını ve düzenlemesini istemenizi sağlar. Siz kurana kadar hiçbir şey yapmaz; her ajan ilk kez kullanılmadan önce folino, verilerinizi ona göndermek için izninizi ister. Ajanı kullandığınızda, mesajlarınız, kitaplığınızdaki partisyonların listesi, panelin üzerinde çalıştığı partisyonun ve ajanın okuduğu diğer partisyonların (grup partisyonları dahil) içeriği ile ajanın baktığı ekli dosyaların sayfaları, o ajanın programı tarafından kendi hesabınızla Anthropic'e veya OpenAI'a gönderilir; ilgili şirketin koşulları ve gizlilik politikası geçerlidir. Bunların hiçbiri sunucularımızdan geçmez ve biz bunları almayız. İzninizi "Settings → Agent" (Ayarlar → Agent) bölümünden geri çekebilirsiniz.
+
+   Ajan, size yanıt vermek için web'de arama yapabilir ve web sayfaları açabilir. Aradığı şeyler Anthropic'e veya OpenAI'a gönderilir. Claude Code bir web sayfasını açtığında, web sitesi ağ adresiniz gibi standart istek bilgilerini alır ve sayfanın içeriği Anthropic'e gönderilir.
 
    folino'ya kendiniz bağladığınız bir yapay zeka ajanı, örneğin bir terminalden, açık olan partisyonu okur. Kitaplığınızdaki diğer partisyonları yalnızca "Settings → Agent" (Ayarlar → Agent) bölümünde "Allow reading other scores in the library" açık olduğu sürece okur; varsayılan olarak kapalıdır.
 
