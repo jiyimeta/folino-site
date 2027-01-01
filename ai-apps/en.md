@@ -18,7 +18,7 @@ Tell an AI app you already use what you want, and it can look things up in your 
 
 ## What you need
 
-You need a folino account with sync turned on. An AI app can use only your own synced scores. Group scores and scores that aren’t synced are never sent.
+You need a folino account with sync turned on. An AI app can use only synced scores. Scores that aren’t synced are never sent.
 
 ## How to connect
 
@@ -96,7 +96,7 @@ Ask the AI app to undo its last edit. In folino you can also go back to an earli
 
 ## Disconnect
 
-Remove folino in the AI app's settings. A connection also ends 90 days after its last use, or a year after you made it.
+Remove folino in the AI app's settings. You can also disconnect in folino, in Settings → Connect AI Apps. A connection also ends 90 days after its last use, or a year after you made it.
 
 ## What is sent
 
