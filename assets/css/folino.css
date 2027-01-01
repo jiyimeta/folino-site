@@ -748,3 +748,110 @@ html:lang(ko) body {
   background: none;
   font-size: inherit;
 }
+
+/* -------------------------------------------------- connecting an AI app */
+
+.prose--ai-apps h1 {
+  text-wrap: balance;
+}
+
+/* What a user might say to the AI app, drawn as sent messages so that they read as examples, not as steps. */
+.ai-examples {
+  margin: 28px 0 0;
+  padding: 18px 20px 20px;
+  border-radius: var(--radius-card);
+  background: var(--surface);
+}
+
+.ai-examples figcaption {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.prose .ai-examples ul {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.prose .ai-examples li {
+  max-width: 88%;
+  margin: 0;
+  padding: 9px 15px;
+  border-radius: 18px 18px 5px 18px;
+  background: var(--accent);
+  color: var(--accent-contrast);
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+/* One AI app's steps, closed until the reader picks the app they use. */
+.ai-picker {
+  margin: 18px 0 0;
+}
+
+.ai-app,
+.ai-tools {
+  margin: 0 0 10px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.ai-tools {
+  margin-top: 2.4em;
+}
+
+.ai-app > summary,
+.ai-tools > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px;
+  color: var(--text);
+  font-weight: 600;
+  line-height: 1.5;
+  cursor: pointer;
+  list-style: none;
+}
+
+.ai-app > summary::-webkit-details-marker,
+.ai-tools > summary::-webkit-details-marker {
+  display: none;
+}
+
+.ai-app > summary::after,
+.ai-tools > summary::after {
+  content: "";
+  flex: none;
+  width: 9px;
+  height: 9px;
+  margin-top: -5px;
+  border-right: 1.6px solid var(--muted);
+  border-bottom: 1.6px solid var(--muted);
+  transform: rotate(45deg);
+  transition: transform 0.2s ease;
+}
+
+.ai-app[open] > summary::after,
+.ai-tools[open] > summary::after {
+  margin-top: 5px;
+  transform: rotate(-135deg);
+}
+
+.prose--ai-apps .ai-app > :not(summary),
+.prose--ai-apps .ai-tools > :not(summary) {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+/* The message to send and the server's URL wrap: each is copied whole, and a phone has no room to scroll it. */
+.prose--ai-apps pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

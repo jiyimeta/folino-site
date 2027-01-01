@@ -1,52 +1,75 @@
 ---
-layout: policy
+layout: ai-apps
 locale: zh-Hans
 kind: ai-apps
 title: "将AI App连接到folino"
-description: "让Claude、Muse等AI App读取和编辑folino账户中的乐谱的步骤。"
+description: "让Claude、Muse等AI App读取和编辑folino账户中的乐谱的方法。"
 permalink: /ai-apps/zh-Hans/
 ---
 # 将AI App连接到folino
 
-将您常用的AI App连接到folino后，就可以在手机上询问乐谱的内容，或让它编辑乐谱。更改会同步到您所有设备上的folino。
+只需向您常用的AI App提出要求，即可查询或编辑folino中的乐谱。在手机上也可以使用。更改会同步到您所有设备上的folino。
 
-> **把《枯叶》的单簧管声部升高一个全音。**
-
-> **我的这份编曲中，哪些小节有高于高音C的音？**
-
-> **新建一份弦乐四重奏乐谱，D大调，3/4拍，32小节。**
+<figure class="ai-examples" markdown="0">
+  <figcaption>可以这样告诉AI App</figcaption>
+  <ul>
+    <li>把《枯叶》的单簧管声部升高一个全音</li>
+    <li>我的这份编曲中，哪些小节有高于高音C的音？</li>
+    <li>新建一份弦乐四重奏乐谱，D大调，3/4拍，32小节</li>
+  </ul>
+</figure>
 
 ## 准备工作
 
-- 一个folino账户，并开启同步。AI App只能使用您自己的已同步乐谱。群组乐谱和未同步的乐谱不会被发送。
-- 能够通过地址添加自定义连接器的AI App。folino支持Claude和Muse。可添加的连接器数量可能因AI App的方案而异。
+- **folino账户**：请开启同步。AI App只能使用您自己的已同步乐谱。群组乐谱和未同步的乐谱不会被发送。
+- **AI App**：可连接的服务数量可能因其方案而受限。
 
-## 连接
+## 连接方法
 
-folino服务器的地址如下：
+请选择您使用的AI App。
+
+<div class="ai-picker" markdown="1">
+<details class="ai-app" id="claude" name="ai-app" markdown="1">
+<summary>Claude</summary>
+
+1. 打开[Claude连接器目录中的folino页面](https://claude.ai/directory/folino-score-editor)。也可以在目录中搜索“folino”。
+2. 选择连接。folino的授权页面随即打开。
+
+</details>
+<details class="ai-app" id="muse" name="ai-app" markdown="1">
+<summary>Muse</summary>
+
+1. 拷贝下面这句话，在Muse的聊天中发送。
+
+   ```
+   把folino添加为连接器，地址是 https://agent.folino.app/mcp
+   ```
+
+2. 打开Muse给出的链接。folino的授权页面随即打开。
+
+</details>
+<details class="ai-app" id="other" name="ai-app" markdown="1">
+<summary>其他AI App（ChatGPT等）</summary>
+
+**ChatGPT**：我们正在准备以插件形式发布folino。在此之前，如果您的方案支持添加自定义MCP服务器，可以在ChatGPT网页版的插件中添加以下MCP服务器URL进行连接。
 
 ```
 https://agent.folino.app/mcp
 ```
 
-### Claude
+**未列出的AI App**：需要folino先行支持，仅添加URL无法连接。请将您想使用的AI App名称发送至 <contact@harmolo.com>。
 
-1. 在Claude的设置中打开[连接器页面](https://claude.ai/customize/connectors)，添加自定义连接器。
-2. 名称填写“folino”，地址填写上方的地址，然后添加。
-3. 点按连接按钮，folino的页面随即打开。
+</details>
+</div>
 
-### Muse
+### 在folino的授权页面上
 
-1. 在聊天中输入：“把folino添加为连接器，地址是 https://agent.folino.app/mcp ”。
-2. 打开Muse给出的链接，folino的页面随即打开。
+1. 使用您在folino中所用的账户登录。
+2. 选择允许读取和编辑，或仅允许读取。
+3. 允许连接。
+4. 让AI App列出您的folino乐谱。看到乐谱即表示连接完成。
 
-### 在folino的页面上
-
-1. 选择允许AI App执行的操作：仅读取乐谱，或读取和编辑乐谱。
-2. 使用您在folino中所用的同一账户登录：Apple、Google，或发送到邮箱的6位验证码。
-3. 允许连接。然后让AI App列出您的folino乐谱，能看到乐谱即表示已连接。
-
-仅当您自己刚刚发起连接时，才在此页面上继续。
+如果您没有自己发起连接，请不要允许，直接关闭页面。
 
 ## 可编辑的乐谱数量
 
@@ -70,7 +93,8 @@ https://agent.folino.app/mcp
 
 AI App读取的乐谱会经由folino的服务器发送给提供该AI App的公司。详情请参阅[隐私政策](/privacy-policy/zh-Hans/)第6项。
 
-## 工具
+<details class="ai-tools" markdown="1">
+<summary>AI App可以使用的工具</summary>
 
 AI App可以使用的工具。如果您仅允许读取，则无法使用标有“编辑”的工具。
 
@@ -87,6 +111,8 @@ AI App可以使用的工具。如果您仅允许读取，则无法使用标有�
 - `undo_last_edit`（编辑）：撤销上一次编辑。
 
 没有任何工具可以删除或共享乐谱，也不能进行购买。
+
+</details>
 
 ## 遇到问题时
 

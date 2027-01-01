@@ -1,5 +1,5 @@
 ---
-layout: policy
+layout: ai-apps
 locale: ko
 kind: ai-apps
 title: "AI 앱을 folino에 연결하기"
@@ -8,45 +8,68 @@ permalink: /ai-apps/ko/
 ---
 # AI 앱을 folino에 연결하기
 
-사용 중인 AI 앱을 folino에 연결하면 휴대폰에서 악보에 대해 묻거나 편집을 요청할 수 있습니다. 변경 내용은 모든 기기의 folino에 반영됩니다.
+사용 중인 AI 앱에 요청하기만 하면 folino 악보의 내용을 찾아보거나 편집할 수 있습니다. 휴대폰에서도 사용할 수 있습니다. 변경 내용은 모든 기기의 folino에 반영됩니다.
 
-> **‘고엽’의 클라리넷 파트를 온음 올려 줘.**
-
-> **이 편곡에서 높은 도보다 위의 음이 나오는 마디가 어디야?**
-
-> **현악 사중주 악보를 라장조, 3/4박자, 32마디로 새로 만들어 줘.**
+<figure class="ai-examples" markdown="0">
+  <figcaption>AI 앱에 요청하는 예</figcaption>
+  <ul>
+    <li>‘고엽’의 클라리넷 파트를 온음 올려 줘</li>
+    <li>이 편곡에서 높은 도보다 위의 음이 나오는 마디가 어디야?</li>
+    <li>현악 사중주 악보를 라장조, 3/4박자, 32마디로 새로 만들어 줘</li>
+  </ul>
+</figure>
 
 ## 필요한 것
 
-- folino 계정. 동기화를 켜 두세요. AI 앱은 동기화된 본인의 악보만 볼 수 있습니다. 그룹의 악보와 동기화되지 않은 악보는 전송되지 않습니다.
-- 주소로 사용자 지정 커넥터를 추가할 수 있는 AI 앱. folino는 Claude와 Muse를 지원합니다. 추가할 수 있는 커넥터 수는 AI 앱의 요금제에 따라 다를 수 있습니다.
+- **folino 계정**: 동기화를 켜 두세요. AI 앱은 동기화된 본인의 악보만 사용할 수 있습니다. 그룹의 악보와 동기화되지 않은 악보는 전송되지 않습니다.
+- **AI 앱**: 요금제에 따라 연결할 수 있는 서비스 수가 제한될 수 있습니다.
 
-## 연결하기
+## 연결 방법
 
-folino 서버의 주소는 다음과 같습니다.
+사용하는 AI 앱을 선택하세요.
+
+<div class="ai-picker" markdown="1">
+<details class="ai-app" id="claude" name="ai-app" markdown="1">
+<summary>Claude</summary>
+
+1. [Claude 커넥터 디렉터리의 folino 페이지](https://claude.ai/directory/folino-score-editor)를 엽니다. 디렉터리에서 ‘folino’를 검색해도 됩니다.
+2. 연결을 선택합니다. folino의 권한 페이지가 열립니다.
+
+</details>
+<details class="ai-app" id="muse" name="ai-app" markdown="1">
+<summary>Muse</summary>
+
+1. 다음 문장을 복사하여 Muse 채팅에 보냅니다.
+
+   ```
+   folino를 커넥터로 추가해 줘. 주소는 https://agent.folino.app/mcp
+   ```
+
+2. Muse가 알려 주는 링크를 엽니다. folino의 권한 페이지가 열립니다.
+
+</details>
+<details class="ai-app" id="other" name="ai-app" markdown="1">
+<summary>기타 AI 앱(ChatGPT 등)</summary>
+
+**ChatGPT**: 플러그인으로 공개할 준비를 하고 있습니다. 공개 전에도 사용자 지정 MCP 서버를 추가할 수 있는 요금제를 사용 중이라면, ChatGPT 웹의 플러그인에서 다음 MCP 서버 URL을 추가하여 연결할 수 있습니다.
 
 ```
 https://agent.folino.app/mcp
 ```
 
-### Claude
+**여기에 없는 AI 앱**: folino에서 먼저 지원해야 하므로 URL을 추가하는 것만으로는 연결되지 않습니다. 사용하고 싶은 AI 앱의 이름을 <contact@harmolo.com>으로 알려 주세요.
 
-1. Claude 설정에서 [커넥터 페이지](https://claude.ai/customize/connectors)를 열고 사용자 지정 커넥터를 추가합니다.
-2. 이름에 ‘folino’를, 주소에 위의 주소를 입력하고 추가합니다.
-3. 연결 버튼을 누르면 folino 페이지가 열립니다.
+</details>
+</div>
 
-### Muse
+### folino의 권한 페이지에서
 
-1. 채팅에 ‘folino를 커넥터로 추가해 줘. 주소는 https://agent.folino.app/mcp 야’라고 씁니다.
-2. Muse가 알려 주는 링크를 열면 folino 페이지가 열립니다.
+1. folino에서 사용하는 계정으로 로그인합니다.
+2. 읽기와 편집을 모두 허용할지, 읽기만 허용할지 선택합니다.
+3. 연결을 허용합니다.
+4. AI 앱에 ‘folino 악보 목록을 보여 줘’라고 요청합니다. 악보가 표시되면 연결이 완료된 것입니다.
 
-### folino 페이지에서
-
-1. AI 앱에 허용할 범위를 선택합니다. 악보 읽기만 허용하거나, 읽기와 편집을 모두 허용할 수 있습니다.
-2. folino에서 사용하는 계정으로 로그인합니다. Apple, Google 또는 이메일로 받는 6자리 코드를 사용할 수 있습니다.
-3. 연결을 허용합니다. AI 앱에 ‘folino 악보 목록을 보여 줘’라고 요청해 악보가 표시되면 연결된 것입니다.
-
-방금 직접 연결을 시작한 경우에만 이 페이지에서 계속하세요.
+직접 연결을 시작한 기억이 없다면 허용하지 말고 페이지를 닫으세요.
 
 ## 편집할 수 있는 악보 수
 
@@ -70,7 +93,8 @@ AI 앱의 설정에서 folino를 삭제하세요. 마지막 사용 후 90일 또
 
 AI 앱이 읽은 악보는 folino 서버를 거쳐 AI 앱을 제공하는 회사로 전송됩니다. 자세한 내용은 [개인정보 처리방침](/privacy-policy/ko/)의 6번 항목을 참고하세요.
 
-## 도구
+<details class="ai-tools" markdown="1">
+<summary>AI 앱이 사용할 수 있는 도구</summary>
 
 AI 앱이 사용할 수 있는 도구입니다. ‘편집’ 도구는 읽기만 허용한 경우 사용할 수 없습니다.
 
@@ -87,6 +111,8 @@ AI 앱이 사용할 수 있는 도구입니다. ‘편집’ 도구는 읽기만
 - `undo_last_edit` (편집): 마지막 편집을 취소합니다.
 
 악보를 삭제하거나 공유하거나 무언가를 구매할 수 있는 도구는 없습니다.
+
+</details>
 
 ## 문제가 있을 때
 

@@ -1,5 +1,5 @@
 ---
-layout: policy
+layout: ai-apps
 locale: en
 kind: ai-apps
 title: "Connect an AI app to folino"
@@ -8,45 +8,68 @@ permalink: /ai-apps/en/
 ---
 # Connect an AI app to folino
 
-Connect an AI app you already use, and you can ask it about your scores or have it edit them, from your phone. The changes appear in folino on all your devices.
+Tell an AI app you already use what you want, and it can look things up in your folino scores or edit them. It works from your phone, too. Changes appear in folino on all your devices.
 
-> **You: Transpose the clarinet part in “Autumn Leaves” up a whole step.**
-
-> **You: Which measures of my arrangement go above high C?**
-
-> **You: Make a new score for string quartet in D major, 3/4, 32 measures.**
+<figure class="ai-examples" markdown="0">
+  <figcaption>Examples of what to ask</figcaption>
+  <ul>
+    <li>Transpose the clarinet part in “Autumn Leaves” up a whole step</li>
+    <li>Which measures of my arrangement go above high C?</li>
+    <li>Make a new score for string quartet in D major, 3/4, 32 measures</li>
+  </ul>
+</figure>
 
 ## What you need
 
-- A folino account, with sync turned on. The AI app sees only your own synced scores. Scores in groups and scores that aren't synced are never sent.
-- An AI app that can add custom connectors by address. folino works with Claude and Muse. Their own plans may limit how many connectors you can add.
+- **A folino account**, with sync turned on. The AI app can use only your own synced scores. Group scores and scores that aren't synced are never sent.
+- **An AI app.** Its plan may limit how many services you can connect.
 
-## Connect
+## How to connect
 
-The address of folino's server is:
+Choose the AI app you use.
+
+<div class="ai-picker" markdown="1">
+<details class="ai-app" id="claude" name="ai-app" markdown="1">
+<summary>Claude</summary>
+
+1. Open [folino's page in Claude's connectors directory](https://claude.ai/directory/folino-score-editor). You can also search the directory for “folino”.
+2. Select **Connect**. folino's permission page opens.
+
+</details>
+<details class="ai-app" id="muse" name="ai-app" markdown="1">
+<summary>Muse</summary>
+
+1. Copy this message and send it in a chat with Muse.
+
+   ```
+   Add folino as a connector. Its address is https://agent.folino.app/mcp
+   ```
+
+2. Open the link Muse gives you. folino's permission page opens.
+
+</details>
+<details class="ai-app" id="other" name="ai-app" markdown="1">
+<summary>Other AI apps (ChatGPT and more)</summary>
+
+**ChatGPT**: We're preparing to publish folino as a plugin. Until then, if your plan lets you add a custom MCP server, add this MCP server URL under **Plugins** in ChatGPT on the web.
 
 ```
 https://agent.folino.app/mcp
 ```
 
-### Claude
+**AI apps not listed here** need support on folino's side first, so adding the URL alone won't connect them. Tell us which one you'd like to use at <contact@harmolo.com>.
 
-1. Open [the connectors page](https://claude.ai/customize/connectors) in Claude's settings and add a custom connector.
-2. Enter “folino” as the name and the address above, then add it.
-3. Select Connect. folino's page opens.
+</details>
+</div>
 
-### Muse
+### On folino's permission page
 
-1. In a chat, write: “Add folino as a connector. Its address is https://agent.folino.app/mcp”.
-2. Open the link Muse gives you. folino's page opens.
+1. Sign in with the account you use in folino.
+2. Choose **Read and edit** or **Read only**.
+3. Select **Connect**.
+4. Ask the AI app to list your folino scores. If they appear, you’re connected.
 
-### On folino's page
-
-1. Choose whether the AI app may only read your scores, or read and edit them.
-2. Sign in with the same account you use in folino: with Apple, with Google, or with a 6-digit code sent to your email address.
-3. Select Allow. Then ask the AI app to list your folino scores to see that it works.
-
-Continue on that page only if you started connecting yourself just now.
+If you didn't start connecting an app yourself, close the page without allowing it.
 
 ## How many scores
 
@@ -70,7 +93,8 @@ Remove folino in the AI app's settings. A connection also ends 90 days after its
 
 The scores the AI app reads pass through folino's server to the company that provides the AI app. See item 6 of the [privacy policy](/privacy-policy/en/).
 
-## Tools
+<details class="ai-tools" markdown="1">
+<summary>Tools the AI app can use</summary>
 
 What the AI app can call. Those marked “Edit” are refused when you allowed reading only.
 
@@ -87,6 +111,8 @@ What the AI app can call. Those marked “Edit” are refused when you allowed r
 - `undo_last_edit` (Edit): takes back the last edit.
 
 Nothing here can delete a score, share one, or buy anything.
+
+</details>
 
 ## Something doesn't work
 
