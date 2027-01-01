@@ -10,19 +10,15 @@ permalink: /ai-apps/ko/
 
 사용 중인 AI 앱에 요청하기만 하면 folino 악보의 내용을 찾아보거나 편집할 수 있습니다. 휴대폰에서도 사용할 수 있습니다. 변경 내용은 모든 기기의 folino에 반영됩니다.
 
-<figure class="ai-examples" markdown="0">
-  <figcaption>AI 앱에 요청하는 예</figcaption>
-  <ul>
-    <li>‘고엽’의 클라리넷 파트를 온음 올려 줘</li>
-    <li>이 편곡에서 높은 도보다 위의 음이 나오는 마디가 어디야?</li>
-    <li>현악 사중주 악보를 라장조, 3/4박자, 32마디로 새로 만들어 줘</li>
-  </ul>
-</figure>
+<ul class="ai-examples" aria-label="AI 앱에 요청하는 예">
+  <li>클라리넷은 초보자가 불어. 어려운 부분을 찾아서 곡의 느낌은 살린 채 불기 쉽게 바꿔 줘.</li>
+  <li>이 멜로디에 어울리는 코드를 붙이고 피아노 반주도 만들어 줘. 후렴에서 분위기를 끌어올려 줘.</li>
+  <li>보컬의 최고음은 도야. 무리 없이 부를 수 있는 키로 바꾸고, 악기 음역도 어색하지 않게 조정해 줘.</li>
+</ul>
 
 ## 필요한 것
 
-- **folino 계정**: 동기화를 켜 두세요. AI 앱은 동기화된 본인의 악보만 사용할 수 있습니다. 그룹의 악보와 동기화되지 않은 악보는 전송되지 않습니다.
-- **AI 앱**: 요금제에 따라 연결할 수 있는 서비스 수가 제한될 수 있습니다.
+folino 계정이 필요합니다. 동기화를 켜 두세요. AI 앱은 동기화된 본인의 악보만 사용할 수 있습니다. 그룹의 악보와 동기화되지 않은 악보는 전송되지 않습니다.
 
 ## 연결 방법
 
@@ -30,7 +26,7 @@ permalink: /ai-apps/ko/
 
 <div class="ai-picker" markdown="1">
 <details class="ai-app" id="claude" name="ai-app" markdown="1">
-<summary>Claude</summary>
+<summary>Claude / Duet</summary>
 
 1. [Claude 커넥터 디렉터리의 folino 페이지](https://claude.ai/directory/folino-score-editor)를 엽니다. 디렉터리에서 ‘folino’를 검색해도 됩니다.
 2. 연결을 선택합니다. folino의 권한 페이지가 열립니다.
@@ -48,16 +44,29 @@ permalink: /ai-apps/ko/
 2. Muse가 알려 주는 링크를 엽니다. folino의 권한 페이지가 열립니다.
 
 </details>
-<details class="ai-app" id="other" name="ai-app" markdown="1">
-<summary>기타 AI 앱(ChatGPT 등)</summary>
+<details class="ai-app" id="chatgpt" name="ai-app" markdown="1">
+<summary>ChatGPT / dots</summary>
 
-**ChatGPT**: 플러그인으로 공개할 준비를 하고 있습니다. 공개 전에도 사용자 지정 MCP 서버를 추가할 수 있는 요금제를 사용 중이라면, ChatGPT 웹의 플러그인에서 다음 MCP 서버 URL을 추가하여 연결할 수 있습니다.
+1. ChatGPT 웹에서 플러그인을 엽니다.
+2. 다음 URL을 사용자 지정 MCP 서버로 추가합니다. ChatGPT 요금제에 따라 추가하지 못할 수 있습니다.
+
+   ```
+   https://agent.folino.app/mcp
+   ```
+
+3. 연결을 선택합니다. folino의 권한 페이지가 열립니다.
+
+</details>
+<details class="ai-app" id="other" name="ai-app" markdown="1">
+<summary>기타 AI 앱</summary>
+
+MCP 서버를 추가할 수 있는 AI 앱에서 다음 URL을 추가합니다.
 
 ```
 https://agent.folino.app/mcp
 ```
 
-**여기에 없는 AI 앱**: folino에서 먼저 지원해야 하므로 URL을 추가하는 것만으로는 연결되지 않습니다. 사용하고 싶은 AI 앱의 이름을 <contact@harmolo.com>으로 알려 주세요.
+연결되지 않으면 사용하고 싶은 AI 앱의 이름을 <contact@harmolo.com>으로 알려 주세요.
 
 </details>
 </div>

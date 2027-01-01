@@ -10,19 +10,15 @@ permalink: /ai-apps/zh-Hans/
 
 只需向您常用的AI App提出要求，即可查询或编辑folino中的乐谱。在手机上也可以使用。更改会同步到您所有设备上的folino。
 
-<figure class="ai-examples" markdown="0">
-  <figcaption>可以这样告诉AI App</figcaption>
-  <ul>
-    <li>把《枯叶》的单簧管声部升高一个全音</li>
-    <li>我的这份编曲中，哪些小节有高于高音C的音？</li>
-    <li>新建一份弦乐四重奏乐谱，D大调，3/4拍，32小节</li>
-  </ul>
-</figure>
+<ul class="ai-examples" aria-label="可以这样告诉AI App">
+  <li>单簧管由初学者演奏。找出难的地方，在保留乐曲感觉的同时改得更容易吹。</li>
+  <li>给这段旋律配上合适的和弦，再写一份钢琴伴奏，副歌部分要推向高潮。</li>
+  <li>主唱的最高音是C。换成唱起来不吃力的调，并调整各乐器的音域，不要有不自然的地方。</li>
+</ul>
 
 ## 准备工作
 
-- **folino账户**：请开启同步。AI App只能使用您自己的已同步乐谱。群组乐谱和未同步的乐谱不会被发送。
-- **AI App**：可连接的服务数量可能因其方案而受限。
+您需要一个folino账户，并开启同步。AI App只能使用您自己的已同步乐谱。群组乐谱和未同步的乐谱不会被发送。
 
 ## 连接方法
 
@@ -30,7 +26,7 @@ permalink: /ai-apps/zh-Hans/
 
 <div class="ai-picker" markdown="1">
 <details class="ai-app" id="claude" name="ai-app" markdown="1">
-<summary>Claude</summary>
+<summary>Claude / Duet</summary>
 
 1. 打开[Claude连接器目录中的folino页面](https://claude.ai/directory/folino-score-editor)。也可以在目录中搜索“folino”。
 2. 选择连接。folino的授权页面随即打开。
@@ -48,16 +44,29 @@ permalink: /ai-apps/zh-Hans/
 2. 打开Muse给出的链接。folino的授权页面随即打开。
 
 </details>
-<details class="ai-app" id="other" name="ai-app" markdown="1">
-<summary>其他AI App（ChatGPT等）</summary>
+<details class="ai-app" id="chatgpt" name="ai-app" markdown="1">
+<summary>ChatGPT / dots</summary>
 
-**ChatGPT**：我们正在准备以插件形式发布folino。在此之前，如果您的方案支持添加自定义MCP服务器，可以在ChatGPT网页版的插件中添加以下MCP服务器URL进行连接。
+1. 在ChatGPT网页版中打开插件。
+2. 将以下URL添加为自定义MCP服务器。部分ChatGPT方案可能无法添加。
+
+   ```
+   https://agent.folino.app/mcp
+   ```
+
+3. 选择连接。folino的授权页面随即打开。
+
+</details>
+<details class="ai-app" id="other" name="ai-app" markdown="1">
+<summary>其他AI App</summary>
+
+在可以添加MCP服务器的AI App中，添加以下URL。
 
 ```
 https://agent.folino.app/mcp
 ```
 
-**未列出的AI App**：需要folino先行支持，仅添加URL无法连接。请将您想使用的AI App名称发送至 <contact@harmolo.com>。
+如果无法连接，请将您想使用的AI App名称发送至 <contact@harmolo.com>。
 
 </details>
 </div>

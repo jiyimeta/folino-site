@@ -10,19 +10,15 @@ permalink: /ai-apps/en/
 
 Tell an AI app you already use what you want, and it can look things up in your folino scores or edit them. It works from your phone, too. Changes appear in folino on all your devices.
 
-<figure class="ai-examples" markdown="0">
-  <figcaption>Examples of what to ask</figcaption>
-  <ul>
-    <li>Transpose the clarinet part in “Autumn Leaves” up a whole step</li>
-    <li>Which measures of my arrangement go above high C?</li>
-    <li>Make a new score for string quartet in D major, 3/4, 32 measures</li>
-  </ul>
-</figure>
+<ul class="ai-examples" aria-label="Examples of what to ask">
+  <li>A beginner plays the clarinet part. Find the hard spots and make them easier without losing the feel of the piece.</li>
+  <li>Add chords that fit this melody and write a piano accompaniment. Build it up in the chorus.</li>
+  <li>The singer’s highest note is C. Move the song to a comfortable key, and adjust the instruments so nothing sits awkwardly in its range.</li>
+</ul>
 
 ## What you need
 
-- **A folino account**, with sync turned on. The AI app can use only your own synced scores. Group scores and scores that aren't synced are never sent.
-- **An AI app.** Its plan may limit how many services you can connect.
+You need a folino account with sync turned on. An AI app can use only your own synced scores. Group scores and scores that aren’t synced are never sent.
 
 ## How to connect
 
@@ -30,7 +26,7 @@ Choose the AI app you use.
 
 <div class="ai-picker" markdown="1">
 <details class="ai-app" id="claude" name="ai-app" markdown="1">
-<summary>Claude</summary>
+<summary>Claude / Duet</summary>
 
 1. Open [folino's page in Claude's connectors directory](https://claude.ai/directory/folino-score-editor). You can also search the directory for “folino”.
 2. Select **Connect**. folino's permission page opens.
@@ -48,16 +44,29 @@ Choose the AI app you use.
 2. Open the link Muse gives you. folino's permission page opens.
 
 </details>
-<details class="ai-app" id="other" name="ai-app" markdown="1">
-<summary>Other AI apps (ChatGPT and more)</summary>
+<details class="ai-app" id="chatgpt" name="ai-app" markdown="1">
+<summary>ChatGPT / dots</summary>
 
-**ChatGPT**: We're preparing to publish folino as a plugin. Until then, if your plan lets you add a custom MCP server, add this MCP server URL under **Plugins** in ChatGPT on the web.
+1. Open **Plugins** in ChatGPT on the web.
+2. Add this URL as a custom MCP server. Some ChatGPT plans don’t let you add one.
+
+   ```
+   https://agent.folino.app/mcp
+   ```
+
+3. Connect it. folino’s permission page opens.
+
+</details>
+<details class="ai-app" id="other" name="ai-app" markdown="1">
+<summary>Other AI apps</summary>
+
+In an AI app that lets you add MCP servers, add this URL.
 
 ```
 https://agent.folino.app/mcp
 ```
 
-**AI apps not listed here** need support on folino's side first, so adding the URL alone won't connect them. Tell us which one you'd like to use at <contact@harmolo.com>.
+If it won’t connect, tell us which AI app you’d like to use at <contact@harmolo.com>.
 
 </details>
 </div>

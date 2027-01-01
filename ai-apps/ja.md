@@ -10,19 +10,15 @@ permalink: /ai-apps/ja/
 
 お使いのAIアプリに指示するだけで、folinoの楽譜の内容を調べたり、編集したりできます。スマートフォンでも使えます。変更は、お使いのすべてのデバイスのfolinoに反映されます。
 
-<figure class="ai-examples" markdown="0">
-  <figcaption>AIアプリへの指示の例</figcaption>
-  <ul>
-    <li>「枯葉」のクラリネットを全音上げて</li>
-    <li>この編曲で、高いドより上の音があるのは何小節目？</li>
-    <li>弦楽四重奏の楽譜を、ニ長調、3/4拍子、32小節で新しく作って</li>
-  </ul>
-</figure>
+<ul class="ai-examples" aria-label="AIアプリへの指示の例">
+  <li>クラリネットは初心者が吹く。難しい所を探して、曲の感じを残したまま吹きやすくして。</li>
+  <li>このメロディーに合うコードを付け、ピアノ伴奏も作って。サビで盛り上げて。</li>
+  <li>ボーカルの最高音はド。無理なく歌えるキーに変えて、楽器の音域も不自然がないように調整して。</li>
+</ul>
 
 ## 必要なもの
 
-- **folinoアカウント**: 同期をオンにしておきます。AIアプリが使えるのは、同期された自分の楽譜だけです。グループの楽譜と、同期していない楽譜は送信されません。
-- **AIアプリ**: プランによっては、接続できるサービスの数に上限があります。
+folinoアカウントが必要です。同期をオンにしておきます。AIアプリが使えるのは、同期された自分の楽譜だけです。グループの楽譜と、同期していない楽譜は送信されません。
 
 ## 接続方法
 
@@ -30,7 +26,7 @@ permalink: /ai-apps/ja/
 
 <div class="ai-picker" markdown="1">
 <details class="ai-app" id="claude" name="ai-app" markdown="1">
-<summary>Claude</summary>
+<summary>Claude / Duet</summary>
 
 1. [Claudeのコネクタディレクトリにあるfolinoのページ](https://claude.ai/directory/folino-score-editor)を開きます。ディレクトリで「folino」を検索しても見つかります。
 2. 「接続」を選択します。folinoの許可ページが開きます。
@@ -48,16 +44,29 @@ permalink: /ai-apps/ja/
 2. Museから届いたリンクを開きます。folinoの許可ページが開きます。
 
 </details>
-<details class="ai-app" id="other" name="ai-app" markdown="1">
-<summary>その他のAIアプリ（ChatGPTなど）</summary>
+<details class="ai-app" id="chatgpt" name="ai-app" markdown="1">
+<summary>ChatGPT / dots</summary>
 
-**ChatGPT**: プラグインとして公開する準備を進めています。公開前でも、カスタムMCPサーバーを追加できるプランをお使いなら、ChatGPTのWeb版の「プラグイン」で次のMCPサーバーのURLを追加すると接続できます。
+1. ChatGPTのWeb版で「プラグイン」を開きます。
+2. カスタムMCPサーバーとして、次のURLを追加します。ChatGPTのプランによっては、追加できないことがあります。
+
+   ```
+   https://agent.folino.app/mcp
+   ```
+
+3. 接続を選択します。folinoの許可ページが開きます。
+
+</details>
+<details class="ai-app" id="other" name="ai-app" markdown="1">
+<summary>その他のAIアプリ</summary>
+
+MCPサーバーを追加できるAIアプリで、次のURLを追加します。
 
 ```
 https://agent.folino.app/mcp
 ```
 
-**ここにないAIアプリ**: folino側での対応が必要なため、URLを追加するだけでは接続できません。使いたいAIアプリの名前を <contact@harmolo.com> までお知らせください。
+接続できないときは、使いたいAIアプリの名前を <contact@harmolo.com> までお知らせください。
 
 </details>
 </div>
