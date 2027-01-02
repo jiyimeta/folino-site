@@ -6,7 +6,7 @@ permalink: /privacy-policy/ko/
 ---
 # folino 개인정보 처리방침
 
-최종 수정일: 2026년 12월 30일
+최종 수정일: 2027년 1월 2일
 
 본 개인정보 처리방침은 Harmolo(이하 "당사")가 제공하는 악보 앱 folino가 iPhone, iPad, Mac, Android 및 Windows에서 정보를 어떻게 처리하는지 설명합니다. Harmolo의 다른 앱에는 [Harmolo 개인정보 처리방침](https://harmolo.com/privacy-policy/ko/)이 적용됩니다.
 

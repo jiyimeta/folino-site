@@ -6,7 +6,7 @@ permalink: /privacy-policy/de/
 ---
 # folino Datenschutzerklärung
 
-Zuletzt aktualisiert: 30. Dezember 2026
+Zuletzt aktualisiert: 2. Januar 2027
 
 Diese Datenschutzerklärung beschreibt, wie folino, die von Harmolo (nachfolgend „wir“ oder „uns“) bereitgestellte Noten-App, Informationen auf iPhone, iPad, Mac, Android und Windows verarbeitet. Für die anderen Apps von Harmolo gilt die [Datenschutzerklärung von Harmolo](https://harmolo.com/privacy-policy/de/).
 

@@ -6,7 +6,7 @@ permalink: /privacy-policy/it/
 ---
 # Informativa sulla privacy di folino
 
-Ultimo aggiornamento: 30 dicembre 2026
+Ultimo aggiornamento: 2 gennaio 2027
 
 La presente Informativa sulla privacy descrive come folino, l'app per spartiti fornita da Harmolo (di seguito "noi"), tratta le informazioni su iPhone, iPad, Mac, Android e Windows. Le altre app di Harmolo sono disciplinate dall'[Informativa sulla privacy di Harmolo](https://harmolo.com/privacy-policy/it/).
 

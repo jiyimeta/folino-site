@@ -6,7 +6,7 @@ permalink: /privacy-policy/zh-Hans/
 ---
 # folino 隐私政策
 
-最后更新日期: 2026年12月30日
+最后更新日期: 2027年1月2日
 
 本隐私政策说明 Harmolo（以下简称“我们”）所提供的乐谱应用 folino 在 iPhone、iPad、Mac、Android 和 Windows 上如何处理信息。Harmolo 的其他应用适用 [Harmolo 隐私政策](https://harmolo.com/privacy-policy/zh-Hans/)。
 

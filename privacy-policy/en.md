@@ -6,7 +6,7 @@ permalink: /privacy-policy/en/
 ---
 # folino Privacy Policy
 
-Last updated: December 30, 2026
+Last updated: January 2, 2027
 
 This Privacy Policy describes how folino, the sheet-music app provided by Harmolo (hereinafter referred to as “we” or “our”), handles information on iPhone, iPad, Mac, Android and Windows. Harmolo's other apps are covered by the [Harmolo Privacy Policy](https://harmolo.com/privacy-policy/en/).
 
