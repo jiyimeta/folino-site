@@ -92,7 +92,7 @@ https://agent.folino.app/mcp
 
 ## 取消變更
 
-請AI App還原上一次編輯即可。對於每份樂譜，AI App最多可以還原最近10次編輯，一個要求可能包含多次編輯。您可以在folino的變更記錄中查看變更內容。
+請AI App還原上一次編輯即可。一個要求帶來的多次編輯也可以一次全部還原。如果之後您或其他人更改了樂譜，則無法還原。您可以在folino的變更記錄中查看變更內容。
 
 ## 中斷連接
 
@@ -102,8 +102,10 @@ https://agent.folino.app/mcp
 
 AI App讀取的樂譜會經由folino的伺服器傳送給提供該AI App的公司。詳情請參閱[隱私權政策](/privacy-policy/zh-Hant/)第6項。
 
+## AI App可以使用的工具
+
 <details class="ai-tools" markdown="1">
-<summary>AI App可以使用的工具</summary>
+<summary>顯示列表</summary>
 
 AI App可以使用的工具。如果您僅允許讀取，則無法使用標有「編輯」的工具。
 

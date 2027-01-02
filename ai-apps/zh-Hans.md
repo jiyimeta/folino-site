@@ -92,7 +92,7 @@ https://agent.folino.app/mcp
 
 ## 撤销更改
 
-让AI App撤销上一次编辑即可。对于每份乐谱，AI App最多可以撤销最近10次编辑，一个请求可能包含多次编辑。您可以在folino的更改历史记录中查看更改内容。
+让AI App撤销上一次编辑即可。一个请求带来的多次编辑也可以一次全部撤销。如果之后您或其他人更改了乐谱，则无法撤销。您可以在folino的更改历史记录中查看更改内容。
 
 ## 断开连接
 
@@ -102,8 +102,10 @@ https://agent.folino.app/mcp
 
 AI App读取的乐谱会经由folino的服务器发送给提供该AI App的公司。详情请参阅[隐私政策](/privacy-policy/zh-Hans/)第6项。
 
+## AI App可以使用的工具
+
 <details class="ai-tools" markdown="1">
-<summary>AI App可以使用的工具</summary>
+<summary>显示列表</summary>
 
 AI App可以使用的工具。如果您仅允许读取，则无法使用标有“编辑”的工具。
 

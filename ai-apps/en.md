@@ -92,7 +92,7 @@ A score counts once a month, however many times it's edited.
 
 ## Take back a change
 
-Ask the AI app to undo its last edit. An AI app can take back its 10 most recent edits of a score, and one request can take several edits. The score's change history in folino shows what changed.
+Ask the AI app to undo its last edit. It can take back everything one request changed at once. It cannot once you or somebody else has changed the score since. The score's change history in folino shows what changed.
 
 ## Disconnect
 
@@ -102,8 +102,10 @@ Remove folino in the AI app's settings. You can also disconnect in folino, in Se
 
 The scores the AI app reads pass through folino's server to the company that provides the AI app. See item 6 of the [privacy policy](/privacy-policy/en/).
 
+## Tools the AI app can use
+
 <details class="ai-tools" markdown="1">
-<summary>Tools the AI app can use</summary>
+<summary>Show the list</summary>
 
 What the AI app can call. Those marked “Edit” are refused when you allowed reading only.
 
