@@ -96,7 +96,7 @@ https://agent.folino.app/mcp
 
 ## 断开连接
 
-在AI App的设置中移除folino。也可以在folino的 设置 → 连接AI App 中断开连接。最后一次使用90天后，或建立连接一年后，连接也会终止。
+在AI App的设置中移除folino。最后一次使用90天后，或建立连接一年后，连接也会终止。
 
 ## 发送的数据
 

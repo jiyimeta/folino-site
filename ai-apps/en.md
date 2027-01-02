@@ -96,7 +96,7 @@ Ask the AI app to undo its last edit. It can take back everything one request ch
 
 ## Disconnect
 
-Remove folino in the AI app's settings. You can also disconnect in folino, in Settings → Connect AI Apps. A connection also ends 90 days after its last use, or a year after you made it.
+Remove folino in the AI app's settings. A connection also ends 90 days after its last use, or a year after you made it.
 
 ## What is sent
 
