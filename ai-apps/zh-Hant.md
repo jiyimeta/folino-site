@@ -1,52 +1,84 @@
 ---
-layout: policy
+layout: ai-apps
 locale: zh-Hant
 kind: ai-apps
 title: "將AI App連接到folino"
-description: "讓Claude、Muse等AI App讀取和編輯folino帳號中樂譜的步驟。"
+description: "讓Claude、Muse等AI App讀取和編輯folino帳號中樂譜的方法。"
 permalink: /ai-apps/zh-Hant/
 ---
 # 將AI App連接到folino
 
-將您常用的AI App連接到folino後，就能在手機上詢問樂譜的內容，或請它編輯樂譜。變更會同步到您所有裝置上的folino。
+只要向您常用的AI App提出要求，就能查詢或編輯folino中的樂譜。在手機上也能使用。變更會同步到您所有裝置上的folino。
 
-> **把《枯葉》的單簧管聲部升高一個全音。**
-
-> **我的這份編曲中，哪些小節有高於高音C的音？**
-
-> **新增一份弦樂四重奏樂譜，D大調，3/4拍，32小節。**
+<ul class="ai-examples" aria-label="可以這樣告訴AI App">
+  <li>單簧管由初學者吹奏。找出困難的地方，在保留樂曲感覺的同時改得更容易吹。</li>
+  <li>為這段旋律配上合適的和弦，再寫一份鋼琴伴奏，副歌要推向高潮。</li>
+  <li>主唱的最高音是C。換成唱起來不吃力的調，並調整各樂器的音域，不要有不自然的地方。</li>
+</ul>
 
 ## 事前準備
 
-- 一個folino帳號，並開啟同步。AI App只能使用您自己的已同步樂譜。群組樂譜和未同步的樂譜不會傳送。
-- 能透過位址加入自訂連接器的AI App。folino支援Claude和Muse。可加入的連接器數量可能因AI App的方案而異。
+您需要一個folino帳號，並開啟同步。AI App只能使用已同步的樂譜。未同步的樂譜不會傳送。
 
-## 連接
+## 連接方法
 
-folino伺服器的位址如下：
+請選擇您使用的AI App。
+
+<div class="ai-picker" markdown="1">
+<details class="ai-app" id="claude" name="ai-app" markdown="1">
+<summary>Claude / Duet</summary>
+
+1. 打開[Claude連接器目錄中的folino頁面](https://claude.ai/directory/folino-score-editor)。也可以在目錄中搜尋「folino」。
+2. 選擇連接。folino的授權頁面隨即打開。
+
+</details>
+<details class="ai-app" id="muse" name="ai-app" markdown="1">
+<summary>Muse</summary>
+
+1. 拷貝下面這句話，在Muse的聊天中傳送。
+
+   ```
+   把folino加入為連接器，位址是 https://agent.folino.app/mcp
+   ```
+
+2. 打開Muse提供的連結。folino的授權頁面隨即打開。
+
+</details>
+<details class="ai-app" id="chatgpt" name="ai-app" markdown="1">
+<summary>ChatGPT / dots</summary>
+
+1. 在ChatGPT網頁版中打開外掛程式。
+2. 將以下URL加入為自訂MCP伺服器。部分ChatGPT方案可能無法加入。
+
+   ```
+   https://agent.folino.app/mcp
+   ```
+
+3. 選擇連接。folino的授權頁面隨即打開。
+
+</details>
+<details class="ai-app" id="other" name="ai-app" markdown="1">
+<summary>其他AI App</summary>
+
+在可以加入MCP伺服器的AI App中，加入以下URL。
 
 ```
 https://agent.folino.app/mcp
 ```
 
-### Claude
+如果無法連接，請將您想使用的AI App名稱寄至 <contact@harmolo.com>。
 
-1. 在Claude的設定中打開[連接器頁面](https://claude.ai/customize/connectors)，加入自訂連接器。
-2. 名稱填入「folino」，位址填入上方的位址，然後加入。
-3. 點一下連接按鈕，folino的頁面隨即打開。
+</details>
+</div>
 
-### Muse
+### 在folino的授權頁面上
 
-1. 在聊天中輸入：「把folino加入為連接器，位址是 https://agent.folino.app/mcp 」。
-2. 打開Muse提供的連結，folino的頁面隨即打開。
+1. 使用您在folino中所用的帳號登入。
+2. 選擇允許讀取和編輯，或僅允許讀取。
+3. 允許連接。
+4. 請AI App列出您的folino樂譜。看得到樂譜即表示連接完成。
 
-### 在folino的頁面上
-
-1. 選擇允許AI App執行的操作：僅讀取樂譜，或讀取和編輯樂譜。
-2. 使用您在folino中所用的同一帳號登入：Apple、Google，或寄到電子郵件的6位數驗證碼。
-3. 允許連接。接著請AI App列出您的folino樂譜，看得到樂譜即表示已連接。
-
-僅在您自己剛剛開始連接時，才在此頁面上繼續。
+如果您沒有自己開始連接，請不要允許，直接關閉頁面。
 
 ## 可編輯的樂譜數量
 
@@ -60,7 +92,7 @@ https://agent.folino.app/mcp
 
 ## 取消變更
 
-請AI App還原上一次編輯即可。
+請AI App還原上一次編輯即可。一個要求帶來的多次編輯也可以一次全部還原。如果之後您或其他人更改了樂譜，則無法還原。您可以在folino的變更記錄中查看變更內容。
 
 ## 中斷連接
 
@@ -70,7 +102,10 @@ https://agent.folino.app/mcp
 
 AI App讀取的樂譜會經由folino的伺服器傳送給提供該AI App的公司。詳情請參閱[隱私權政策](/privacy-policy/zh-Hant/)第6項。
 
-## 工具
+## AI App可以使用的工具
+
+<details class="ai-tools" markdown="1">
+<summary>顯示列表</summary>
 
 AI App可以使用的工具。如果您僅允許讀取，則無法使用標有「編輯」的工具。
 
@@ -87,6 +122,8 @@ AI App可以使用的工具。如果您僅允許讀取，則無法使用標有�
 - `undo_last_edit`（編輯）：還原上一次編輯。
 
 沒有任何工具可以刪除或分享樂譜，也無法進行購買。
+
+</details>
 
 ## 遇到問題時
 

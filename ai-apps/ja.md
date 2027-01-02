@@ -1,56 +1,88 @@
 ---
-layout: policy
+layout: ai-apps
 locale: ja
 kind: ai-apps
-title: "AIアプリとfolinoをつなぐ"
-description: "ClaudeやMuseなどのAIアプリに、folinoの楽譜の読み取りや編集を指示できるようにする手順です。"
+title: "AIアプリをfolinoに接続"
+description: "ClaudeやMuseなどのAIアプリから、folinoの楽譜を閲覧、編集できるようにする方法です。"
 permalink: /ai-apps/ja/
 ---
-# AIアプリとfolinoをつなぐ
+# AIアプリをfolinoに接続
 
-お使いのAIアプリをfolinoにつなぐと、スマートフォンから楽譜について質問したり、編集を指示したりできます。変更は、お使いのすべての端末のfolinoに反映されます。
+お使いのAIアプリに指示するだけで、folinoの楽譜の内容を調べたり、編集したりできます。スマートフォンでも使えます。変更は、お使いのすべてのデバイスのfolinoに反映されます。
 
-> **「枯葉」のクラリネットを全音上げて。**
-
-> **この編曲で、高いドより上の音があるのは何小節目？**
-
-> **弦楽四重奏の楽譜を、ニ長調、3/4拍子、32小節で新しく作って。**
+<ul class="ai-examples" aria-label="AIアプリへの指示の例">
+  <li>クラリネットは初心者が吹く。難しい所を探して、曲の感じを残したまま吹きやすくして。</li>
+  <li>このメロディーに合うコードを付け、ピアノ伴奏も作って。サビで盛り上げて。</li>
+  <li>ボーカルの最高音はド。無理なく歌えるキーに変えて、楽器の音域も不自然がないように調整して。</li>
+</ul>
 
 ## 必要なもの
 
-- folinoのアカウント。同期をオンにしておきます。AIアプリが扱えるのは、同期されたご自分の楽譜だけです。グループの楽譜と、同期していない楽譜は送信されません。
-- アドレスを指定してカスタムコネクタを追加できるAIアプリ。folinoはClaudeとMuseに対応しています。追加できるコネクタの数は、AIアプリ側のプランによって異なることがあります。
+folinoアカウントが必要です。同期をオンにしておきます。AIアプリが使えるのは、同期された楽譜だけです。同期していない楽譜は送信されません。
 
-## つなぐ
+## 接続方法
 
-folinoのサーバーのアドレスは次のとおりです。
+お使いのAIアプリを選択してください。
+
+<div class="ai-picker" markdown="1">
+<details class="ai-app" id="claude" name="ai-app" markdown="1">
+<summary>Claude / Duet</summary>
+
+1. [Claudeのコネクタディレクトリにあるfolinoのページ](https://claude.ai/directory/folino-score-editor)を開きます。ディレクトリで「folino」を検索しても見つかります。
+2. 「接続」を選択します。folinoの許可ページが開きます。
+
+</details>
+<details class="ai-app" id="muse" name="ai-app" markdown="1">
+<summary>Muse</summary>
+
+1. 次の文をコピーして、Museのチャットに送信します。
+
+   ```
+   folinoをコネクタとして追加して。アドレスは https://agent.folino.app/mcp
+   ```
+
+2. Museから届いたリンクを開きます。folinoの許可ページが開きます。
+
+</details>
+<details class="ai-app" id="chatgpt" name="ai-app" markdown="1">
+<summary>ChatGPT / dots</summary>
+
+1. ChatGPTのWeb版で「プラグイン」を開きます。
+2. カスタムMCPサーバーとして、次のURLを追加します。ChatGPTのプランによっては、追加できないことがあります。
+
+   ```
+   https://agent.folino.app/mcp
+   ```
+
+3. 接続を選択します。folinoの許可ページが開きます。
+
+</details>
+<details class="ai-app" id="other" name="ai-app" markdown="1">
+<summary>その他のAIアプリ</summary>
+
+MCPサーバーを追加できるAIアプリで、次のURLを追加します。
 
 ```
 https://agent.folino.app/mcp
 ```
 
-### Claude
+接続できないときは、使いたいAIアプリの名前を <contact@harmolo.com> までお知らせください。
 
-1. Claudeの設定で[コネクタのページ](https://claude.ai/customize/connectors)を開き、カスタムコネクタを追加します。
-2. 名前に「folino」、アドレスに上のアドレスを入れて追加します。
-3. 接続のボタンを押すと、folinoのページが開きます。
+</details>
+</div>
 
-### Muse
+### folinoの許可ページでの操作
 
-1. チャットに「folinoをコネクタとして追加して。アドレスは https://agent.folino.app/mcp 」と書きます。
-2. Museが返すリンクを開くと、folinoのページが開きます。
+1. folinoで使っているアカウントでサインインします。
+2. 「閲覧と編集」または「閲覧のみ」を選択します。
+3. 「接続」を選択します。
+4. AIアプリに「folinoの楽譜を一覧にして」と指示します。楽譜が表示されたら、接続は完了です。
 
-### folinoのページで
-
-1. AIアプリに許可する内容を選びます。楽譜の読み取りだけか、読み取りと編集です。
-2. folinoで使っているのと同じアカウントでサインインします。Apple、Google、メールで届く6桁のコードのいずれかを使えます。
-3. 接続を許可します。AIアプリに「folinoの楽譜を一覧にして」と指示し、楽譜が表示されればつながっています。
-
-このページで先に進むのは、ご自分でいま接続を始めた場合だけにしてください。
+自分で接続を始めた覚えがない場合は、許可せずにページを閉じてください。
 
 ## 編集できる楽譜の数
 
-読み取りに数の制限はありません。AIアプリが1か月（協定世界時の暦月）に編集・作成できる楽譜の数は、folinoのプランによって異なります。
+閲覧できる楽譜の数に上限はありません。1か月に編集または作成できる楽譜の数は、folinoのプランによって異なります。数は毎月1日（協定世界時）にリセットされます。
 
 - 無料: 3曲
 - folino plus: 15曲
@@ -60,25 +92,28 @@ https://agent.folino.app/mcp
 
 ## 変更を取り消す
 
-AIアプリに「さっきの編集を取り消して」と指示します。
+AIアプリに「さっきの編集を取り消して」と指示します。1つの指示による複数の編集も、まとめて取り消せます。その後に自分やほかの人が楽譜を変更した場合は、取り消せません。変更した内容は、folinoの変更履歴で確認できます。
 
-## 接続をやめる
+## 接続を解除する
 
-AIアプリの設定で、folinoのコネクタを削除します。最後の利用から90日、または接続から1年が過ぎたときも、接続は切れます。
+AIアプリの設定で、folinoの接続を解除します。最後に使用してから90日、または接続してから1年が過ぎると、自動的に解除されます。
 
 ## 送信されるデータ
 
-AIアプリが読み取った楽譜は、folinoのサーバーを経由して、AIアプリの提供元に送信されます。詳しくは[プライバシーポリシー](/privacy-policy/ja/)の6をご覧ください。
+AIアプリが閲覧した楽譜の内容は、folinoのサーバーを経由して、AIアプリの提供元に送信されます。詳しくは[プライバシーポリシー](/privacy-policy/ja/)の6をご覧ください。
 
-## ツール
+## AIアプリが使えるツール
 
-AIアプリが使えるツールの一覧です。「編集」のツールは、読み取りだけを許可した場合は使えません。
+<details class="ai-tools" markdown="1">
+<summary>一覧を表示</summary>
 
-- `list_scores`（読み取り）: 同期された楽譜を一覧にします。
-- `query_score`、`get_state`、`find_pattern`（読み取り）: 楽譜の内容を読み取ります。
-- `select`（読み取り）: 次の操作の対象になる場所を選びます。楽譜は変わりません。
-- `show_score`（読み取り）: 指定した小節を画像にします。
-- `read_skill`（読み取り）: AIアプリ向けのfolinoの使い方を読みます。
+「閲覧のみ」で接続した場合、（編集）のツールは使えません。
+
+- `list_scores`（閲覧）: 同期された楽譜を一覧にします。
+- `query_score`、`get_state`、`find_pattern`（閲覧）: 楽譜の内容を読み取ります。
+- `select`（閲覧）: 次の操作の対象になる場所を選びます。楽譜は変わりません。
+- `show_score`（閲覧）: 指定した小節を画像にします。
+- `read_skill`（閲覧）: AIアプリ向けのfolinoの使い方を読みます。
 - `create_score`（編集）: 新しい空の楽譜を作ります。
 - `write_notes`、`run_command`、`edit_pattern`（編集）: 音符や記号を書き込み、変更します。
 - `set_signature`（編集）: 調、拍子、テンポを変えます。
@@ -88,6 +123,8 @@ AIアプリが使えるツールの一覧です。「編集」のツールは、
 
 楽譜の削除、共有、購入ができるツールはありません。
 
-## うまくいかないとき
+</details>
+
+## お困りのときは
 
 <contact@harmolo.com> までご連絡ください。

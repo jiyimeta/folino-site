@@ -1,0 +1,13 @@
+---
+layout: base
+---
+{%- comment -%}
+  How to connect an AI app to folino, one page per language in ai-apps/<locale>.md. folino's settings open it, and the
+  AI apps' directories name it as folino's documentation, so its URLs are published. A reader uses one AI app: each
+  app's steps are a <details> of their own, and the shared `name` keeps one open at a time.
+{%- endcomment -%}
+<article class="prose prose--guide prose--ai-apps">
+  <div class="container container--narrow">
+    {{ content }}
+  </div>
+</article>

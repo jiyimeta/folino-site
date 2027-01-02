@@ -6,7 +6,7 @@ permalink: /privacy-policy/fr/
 ---
 # Politique de confidentialité de folino
 
-Dernière mise à jour : 30 décembre 2026
+Dernière mise à jour : 2 janvier 2027
 
 La présente Politique de confidentialité décrit la manière dont folino, l'application de partitions fournie par Harmolo (ci-après « nous »), traite les informations sur iPhone, iPad, Mac, Android et Windows. Les autres applications de Harmolo sont couvertes par la [Politique de confidentialité de Harmolo](https://harmolo.com/privacy-policy/fr/).
 
@@ -53,7 +53,7 @@ folino fonctionne sans compte. La consultation, la lecture audio, la modificatio
    Un agent IA que vous connectez vous-même à folino, par exemple depuis un terminal, lit la partition ouverte. Il ne lit les autres partitions de votre bibliothèque que lorsque « Allow reading other scores in the library » est activé dans « Settings → Agent » (Réglages → Agent) ; cette option est désactivée par défaut.
 
 6. **Connexion d'autres applications IA** (uniquement si vous en connectez une)
-   Vous pouvez connecter des applications IA telles que Claude ou Muse à votre compte folino. Une fois connectée, l'application IA obtient la liste de vos propres partitions synchronisées et, selon les besoins de vos demandes, lit le contenu de ces partitions. Si vous autorisez la modification, elle peut également modifier et créer des partitions. Ces données transitent par notre serveur vers la société qui fournit l'application IA, et les conditions et la politique de confidentialité de cette société s'appliquent. Les partitions des groupes ne sont pas envoyées.
+   Vous pouvez connecter des applications IA telles que Claude ou Muse à votre compte folino. Une fois connectée, l'application IA obtient la liste de vos propres partitions synchronisées et, selon les besoins de vos demandes, lit le contenu de ces partitions. Si vous autorisez la modification, elle peut également modifier et créer des partitions. Ces données transitent par notre serveur vers la société qui fournit l'application IA, et les conditions et la politique de confidentialité de cette société s'appliquent. Si vous l'autorisez, il en va de même pour les partitions des groupes dont vous êtes membre. Les partitions que vous partagez avec un groupe peuvent également être envoyées aux applications IA connectées par d'autres membres.
 
    Pour maintenir la connexion, nous conservons le nom de l'application IA, ce que vous l'avez autorisée à faire, les dates et heures de sa connexion et de sa dernière utilisation, des informations de connexion chiffrées, ainsi que les identifiants et le nombre des partitions qu'elle a modifiées. Une connexion prend fin 90 jours après sa dernière utilisation ou un an après son établissement, et son enregistrement est alors supprimé automatiquement. Les identifiants et le nombre des partitions modifiées sont supprimés automatiquement environ un mois après la dernière modification. Pour y mettre fin, supprimez la connexion à folino dans les réglages de l'application IA. Si vous souhaitez également que l'enregistrement de la connexion sur notre serveur soit supprimé immédiatement, contactez-nous à l'adresse e-mail ci-dessous.
 
