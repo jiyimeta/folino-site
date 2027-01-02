@@ -60,7 +60,7 @@ A score counts once a month, however many times it's edited.
 
 ## Take back a change
 
-Ask the AI app to undo its last edit. An AI app can take back its 10 most recent edits of a score, and one request can take several edits. The score's change history in folino shows what changed.
+Ask the AI app to undo its last edit.
 
 ## Disconnect
 
